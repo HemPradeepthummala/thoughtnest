@@ -8,9 +8,9 @@ const Header = () => {
       <p></p>
       </div>
       <div>
-      <button>Publish</button>
-      <p>...</p>
-      <p>profile</p>
+      <button className="publish">Publish</button>
+      <button className="dots">...</button>
+      <button className="profile">profile</button>
       </div>
     </div>
   );
