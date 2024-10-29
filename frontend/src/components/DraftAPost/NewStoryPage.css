@@ -1,0 +1,14 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+.HeaderOfNewStoryPage{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 60px;
+}
+.HeaderOfNewStoryPage div{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
