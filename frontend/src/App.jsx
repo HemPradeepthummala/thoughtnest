@@ -5,8 +5,8 @@ import NewStoryPage from './components/DraftAPost/NewStoryPage';
 function App() {
   return (
     <>
-      {/*<h1>Medium</h1>
-       <Authentication />*/}
+      <h1>Medium</h1>
+       <Authentication />
       <NewStoryPage /> 
     </>
   );
