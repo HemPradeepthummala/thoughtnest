@@ -11,6 +11,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
 }
 .profile{
   border: 2px solid black;
@@ -56,4 +57,15 @@
 }
 .content {
   border: none;
+}
+
+.bellIcon{
+   width: 30px;
+   margin: 0 0 0 0;
+   padding-bottom: 0%;
+   background-color: white;
+}
+
+.threeDots{
+  width: 35px;
 }
