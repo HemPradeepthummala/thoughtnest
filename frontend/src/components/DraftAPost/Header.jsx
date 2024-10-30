@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import  { useState, useRef, useEffect } from 'react';
 import ProfileDropDown from './ProfileDropDown';
 
 const Header = () => {
@@ -15,7 +15,6 @@ const Header = () => {
       document.removeEventListener('mousedown', handleClickOutside);
     };
   }, []);
-
   return (
     <div className="HeaderOfNewStoryPage">
       <div>
