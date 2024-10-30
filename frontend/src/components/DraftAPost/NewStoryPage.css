@@ -11,6 +11,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
 }
 .profile{
   border: 2px solid black;
@@ -47,6 +48,7 @@
   height: 300px;
   width: 500px;
   padding-left: 22px;
+  z-index: 5;
 }
 .main{
   display: flex;
@@ -56,4 +58,27 @@
 }
 .content {
   border: none;
+}
+
+.bellIcon{
+   width: 30px;
+   margin: 0 0 0 0;
+   padding-bottom: 0%;
+   background-color: white;
+}
+
+.threeDots{
+  width: 35px;
+}
+
+.profile-dropdown {
+  width: fit-content;
+  text-align: left;
+  border: 1px solid #ccc;
+  flex-direction: column;
+  position: fixed;
+  top: 150px;
+  right: 30px;
+  background-color: #fff;
+  z-index: 10;
 }
