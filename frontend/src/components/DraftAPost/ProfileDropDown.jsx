@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import Draftstories from './stories';
 const ProfileDropDown = () => {
   const [isDisplayStories, setIsDisplayStories] = useState(false);
