@@ -9,8 +9,8 @@ const Main = () => {
   }
   return (
     <div className="main">
-      <h1 className="Title" contentEditable='true' rows='1' onKeyDown={handleTitleKeyDown}>title</h1>
-      <h3 className="content" contentEditable='true' rows='auto' ref={contentRef}>Tell your Story...</h3>
+      <input className="Title" onKeyDown={handleTitleKeyDown} placeholder='title'></input>
+      <textarea className="content" ref={contentRef} placeholder='Tell your Story...'></textarea>
     </div>
   );
 };
