@@ -1,0 +1,12 @@
+#authentication{
+    text-align: center;
+}
+
+#loginUsingGithub{
+    padding: 10px;
+    background-color: #000000;
+    color: white;
+    cursor:  pointer;
+    border-radius: 5px;
+    user-select: none;
+}
