@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import './AuthenticationStyles.css';
 
 const url = import.meta.env.VITE_API_URL;
 const key = import.meta.env.VITE_API_KEY;
@@ -23,10 +24,7 @@ const Authentication = () => {
   useIsLogin();
   return (
     <div id="authentication">
-      <h1>Welcome page</h1>
-      {
-        <a href={`${url}${key}`}><button>Login using Github</button></a>
-      }
+      <a href={`${url}${key}`}><button id="loginUsingGithub">Login using Github</button></a>
     </div>
   )
 };
