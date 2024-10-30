@@ -1,4 +1,5 @@
 //import React from "react";
+import ProfileDropDown from "./ProfileDropDown";
 const Header = () => {
   return (
     <div className="HeaderOfNewStoryPage">
@@ -12,6 +13,7 @@ const Header = () => {
         <p className="dots"><img src="./src/components/DraftAPost/more.png" className="threeDots"></img></p>
         <p><img src="./src/components/DraftAPost/bell.png" className="bellIcon"></img></p>
         <button className="profile">profile</button>
+        <ProfileDropDown />
       </div>
     </div>
   );

@@ -1,0 +1,19 @@
+.title {
+    font-family: 'Times New Roman';
+    font-weight: bold;
+}
+
+.navBar {
+    display: flex;
+    height: 30px;
+    gap: 10px;
+    justify-content: space-around;
+}
+
+
+.profilePic {
+    height: 40px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid black;
+}

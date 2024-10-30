@@ -48,6 +48,7 @@
   height: 300px;
   width: 500px;
   padding-left: 22px;
+  z-index: 5;
 }
 .main{
   display: flex;
@@ -68,4 +69,16 @@
 
 .threeDots{
   width: 35px;
+}
+
+.profile-dropdown {
+  width: fit-content;
+  text-align: left;
+  border: 1px solid #ccc;
+  flex-direction: column;
+  position: fixed;
+  top: 150px;
+  right: 30px;
+  background-color: #fff;
+  z-index: 10;
 }

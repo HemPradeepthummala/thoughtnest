@@ -6,8 +6,8 @@ function App() {
   return (
     <>
       <h1>Medium</h1>
-      <Authentication />
-      <NewStoryPage />
+       <Authentication />
+      <NewStoryPage /> 
     </>
   );
 }
