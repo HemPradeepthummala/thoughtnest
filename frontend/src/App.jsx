@@ -1,5 +1,5 @@
 import './App.css';
-import Authentication from './components/Authentication/Authentication';
+import Authentication from './Components/Authentication/Authentication';
 import NewStoryPage from './components/DraftAPost/NewStoryPage';
 
 function App() {
