@@ -1,6 +1,8 @@
 //import React from "react";
+import { useState } from 'react';
 import ProfileDropDown from "./ProfileDropDown";
 const Header = () => {
+  const [isDisplayDropDown, setIsDisplayDropDown] = useState(false);
   return (
     <div className="HeaderOfNewStoryPage">
       <div>
@@ -12,8 +14,10 @@ const Header = () => {
         <button className="publish">Publish</button>
         <p className="dots"><img src="./src/components/DraftAPost/more.png" className="threeDots"></img></p>
         <p><img src="./src/components/DraftAPost/bell.png" className="bellIcon"></img></p>
-        <button className="profile">profile</button>
-        <ProfileDropDown />
+        <button className="profile" onClick={() => setIsDisplayDropDown(true)}>profile</button>
+        {
+          isDisplayDropDown && <ProfileDropDown />
+        }
       </div>
     </div>
   );
