@@ -1,5 +1,6 @@
 import  { useState, useRef, useEffect } from 'react';
 import ProfileDropDown from './ProfileDropDown';
+ import Profile from '../../Home/Profile';
 
 const Header = () => {
   const [isDisplayDropDown, setIsDisplayDropDown] = useState(false);
@@ -25,7 +26,7 @@ const Header = () => {
         <button className="publish">Publish</button>
         <p className="dots"><img src="./src/components/DraftAPost/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/components/DraftAPost/bell.png" className="bellIcon" alt="Notification Bell" /></p>
-        <button className="profile" onClick={() => setIsDisplayDropDown(true)}>Profile</button>
+        <Profile className="profile" onClick={() => setIsDisplayDropDown(true)}></Profile>
         {isDisplayDropDown && (<div ref={dropdownRef}><ProfileDropDown /></div>)}
       </div>
     </div>

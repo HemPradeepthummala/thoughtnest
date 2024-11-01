@@ -17,3 +17,13 @@
     border-radius: 50%;
     border: 1px solid black;
 }
+
+.writeImage{
+    width: 25px;
+    height: 25px;
+}
+
+.writeButton{
+    display: flex;
+    gap: 5px;
+}
