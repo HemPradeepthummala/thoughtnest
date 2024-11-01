@@ -1,12 +1,12 @@
 
 import './NewStoryPage.css';
 import Header from './Header'
-import Main from './Main'
+import Editor from './Editor'
 const NewStoryPage =()=>{
   return(
      <>
         <Header />
-        <Main />
+        <Editor />
      </>
   );
 };
