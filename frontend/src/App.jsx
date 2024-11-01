@@ -27,10 +27,9 @@ const useIsLogin = () => {
 function App() {
   const [responseImage, setResponse] = useState(null);
   const isLoggedIn = useIsLogin();
-
   return (
     <>
-      <Data.Provider value={{ responseImage, setResponse }}>
+      <Data.Provider value={{ responseImage, setResponse}}>
         {
           !isLoggedIn ? <Authentication /> : <><Home /><NewStoryPage /></>
         }

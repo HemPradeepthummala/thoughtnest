@@ -6,16 +6,21 @@ import { Data } from "../App";
 
 
 const Home = () => {
-    const {responseImage, setResponse} = useContext(Data)
+    const { responseImage, setResponse } = useContext(Data)
     useEffect(() => {
         const fetchData = async () => {
-            const data = await fetch('http://localhost:8000/user/dashboard');
+            const data = await fetch('http://localhost:8000/user/dashboard',
+                {
+                    method: 'GET',
+                    credentials: 'include'
+                }
+            );
             const response = await data.json();
-            // console.log(responseImage);
+            // console.log(responseImage
             setResponse(response.avatar_url);
         }
         fetchData();
-    },[responseImage, setResponse]);
+    }, [responseImage, setResponse]);
 
     return (
         <>
