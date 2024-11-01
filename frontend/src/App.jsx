@@ -32,7 +32,7 @@ function App() {
       {/* <RouterProvider router={router} /> */}
       <Data.Provider value={{ responseImage, setResponse }}>
         {
-          isLoggedIn ? <><NewStoryPage /><Home /></> : <Authentication />
+          isLoggedIn ? <><Home /><NewStoryPage /></> : <Authentication />
         }
       </Data.Provider>
     </>
