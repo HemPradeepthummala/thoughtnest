@@ -3,6 +3,7 @@ import ProfileDropDown from './ProfileDropDown';
  import Profile from '../../Home/Profile';
 
 const Header = () => {
+  
   const [isDisplayDropDown, setIsDisplayDropDown] = useState(false);
   const dropdownRef = useRef(null);
   const handleClickOutside = (event) => {
@@ -20,7 +21,7 @@ const Header = () => {
     <div className="HeaderOfNewStoryPage">
       <div>
         <h1>Medium</h1>
-        <p>Draft</p>
+        <p>Draft </p>
       </div>
       <div>
         <button className="publish">Publish</button>
