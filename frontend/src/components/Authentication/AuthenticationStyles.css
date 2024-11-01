@@ -1,12 +1,33 @@
-#authentication{
-    text-align: center;
+#authentication {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 50px;
+  width: 30vw;
+  margin: 100px auto;
+  border-radius: 3px;
+  background-color: whitesmoke;
+  box-shadow: 2px 4px 20px 12px rgb(61, 61, 61) ;
 }
 
-#loginUsingGithub{
-    padding: 10px;
-    background-color: #000000;
-    color: white;
-    cursor:  pointer;
-    border-radius: 5px;
-    user-select: none;
+#loginUsingGithub {
+  padding: 10px 15px;
+  margin-top: 80px;
+  background-color: #000000;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  user-select: none;
+}
+
+#authenticationBackground {
+  background-color: black;
+  opacity: 80%;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
 }
