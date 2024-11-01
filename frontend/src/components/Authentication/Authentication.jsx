@@ -3,7 +3,6 @@ import AuthenticationBackground from "./AuthenticationBackground";
 const url = import.meta.env.VITE_API_URL;
 const key = import.meta.env.VITE_API_KEY;
 
-
 const Authentication = () => {
 
   return (
