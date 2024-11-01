@@ -3,7 +3,6 @@ import Header from '@editorjs/header';
 import Paragraph from '@editorjs/paragraph';
 import Code from '@editorjs/code';
 import Delimiter from '@editorjs/delimiter';
-import Embed from '@editorjs/embed';
 import Quote from '@editorjs/quote';
 import ImageTool from '@editorjs/image';
 
@@ -27,7 +26,6 @@ const Editor = () => {
         class: Paragraph,
         config: {
           placeholder: 'Tell your story...',
-          inlineTools: ['bold', 'italic', 'link']
         },
       },
       code: {
@@ -35,9 +33,6 @@ const Editor = () => {
       },
       delimiter: {
         class: Delimiter,
-      },
-      embed: {
-        class: Embed,
       },
       quote: {
         class: Quote,
