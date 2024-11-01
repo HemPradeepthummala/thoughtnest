@@ -1,8 +1,8 @@
 import { useContext } from "react"
-import { ProfilePic } from "./profilecontext";
+import { Data } from "../App";
 
 const Profile = () => {
-    const {responseImage, setResponse} = useContext(ProfilePic)
+    const {responseImage, setResponse} = useContext(Data)
     console.log(responseImage);
     setResponse(responseImage);
     return <img src={responseImage} alt="" className="profilePic" />
