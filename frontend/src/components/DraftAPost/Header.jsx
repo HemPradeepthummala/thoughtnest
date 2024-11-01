@@ -24,8 +24,8 @@ const Header = () => {
       </div>
       <div>
         <button className="publish">Publish</button>
-        <p className="dots"><img src="./src/components/DraftAPost/more.png" className="threeDots" alt="More Options" /></p>
-        <p><img src="./src/components/DraftAPost/bell.png" className="bellIcon" alt="Notification Bell" /></p>
+        <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
+        <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p>
         <Profile className="profile" onClick={() => setIsDisplayDropDown(true)}></Profile>
         {isDisplayDropDown && (<div ref={dropdownRef}><ProfileDropDown /></div>)}
       </div>
