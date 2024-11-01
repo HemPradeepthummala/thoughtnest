@@ -1,5 +1,23 @@
-
+import { useState, useEffect } from 'react';
 const Draftstories = () => {
+  const [drafts, setDrafts] = useState([]);
+  useEffect(() => {
+    const fetchDrafts = async () => {
+      try {
+        const response = await fetch('http://localhost:8000/draft/',{method: "GET", credentials: "include",});
+        if (response.ok) {
+          const data = await response.json();
+          setDrafts(data);
+        } else {
+          console.error('Failed to fetch drafts');
+        }
+      } catch (error) {
+        console.error('Error fetching drafts:', error);
+      }
+    };
+    fetchDrafts();
+  }, []);
+
   return (
     <div className="stories">
       <header className="DraftStoryheader">
@@ -15,7 +33,15 @@ const Draftstories = () => {
         <span>Published</span>
         <span>Responses</span>
       </nav>
-      <hr/>
+      <hr />
+      <div className="draft-list">
+        {drafts.length > 0 ? (drafts.map((draft) => (
+          <div key={draft.id} className="draft-item">
+            <h2>{draft.title}</h2>
+            <p>{draft.content[0]?.data?.text.slice(0, 100)}...</p>
+          </div>))
+          ) : (<p>No drafts available</p>)}
+      </div>
     </div>
   );
 };
