@@ -32,7 +32,7 @@ function App() {
     <>
       <Data.Provider value={{ responseImage, setResponse }}>
         {
-          isLoggedIn ? <Authentication /> : <><Home /><NewStoryPage /></>
+          !isLoggedIn ? <Authentication /> : <><Home /><NewStoryPage /></>
         }
       </Data.Provider>
     </>
