@@ -27,7 +27,6 @@ const Draftstories = () => {
           <button className="import-button">Import a story</button>
         </div>
       </header>
-
       <nav className="DraftStorynav">
         <span>Drafts</span>
         <span>Published</span>
