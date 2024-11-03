@@ -1,0 +1,44 @@
+.dashBoard {
+
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    width: auto;
+}
+
+.author {
+    font-size: 1.3em;
+    font-variant: small-caps;
+}
+
+.storyTitle {
+    font-weight: 700;
+}
+
+.intro {
+    height: 40px;
+    overflow: hidden;
+    margin: 4px;
+}
+
+.Date {
+    font-size: 1.3em;
+}
+
+.Story {
+    margin-left: 20%;
+    margin-right: 30%;
+    border-bottom: 2px solid grey;
+}
+
+.displaystory {
+    margin-left: 10%;
+    margin-right: 10%;
+    height: 800px;
+    width: auto;
+}
+
+.displaystory h1 {
+    font-size: 3em;
+    margin: 3px;
+}

@@ -26,7 +26,6 @@ export const Data = createContext();
 function App() {
   const [responseImage, setResponse] = useState(null);
   const isLoggedIn = useIsLogin();
-
   return (
     <>
       {/* <RouterProvider router={router} /> */}
