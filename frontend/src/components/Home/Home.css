@@ -19,9 +19,8 @@
 height: 30px;
 }
 
-
 .profilePic {
-    height: 40px;
+    height: 45px;
     aspect-ratio: 1;
     border-radius: 50%;
     border: 1px solid black;

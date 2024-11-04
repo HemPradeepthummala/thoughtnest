@@ -4,8 +4,9 @@
 }
 .HeaderOfNewStoryPage{
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   margin: 0 60px;
+  font-size: 20px;
 }
 .HeaderOfNewStoryPage div{
   display: flex;
@@ -13,14 +14,12 @@
   align-items: center;
   gap: 10px;
 }
+
 .profile{
-  border: 2px solid black;
-  border-radius: 50%;
-  height: 30px;
-  width: 60px;
   text-align: center;
   background-color: wh;
 }
+
 .dots{
   border: none;
   background-color: white;
@@ -33,6 +32,7 @@
   border: none;
   color: white;
   border-radius: 10px;
+  font-size: 16px;
 }
 .Title{
   border: none;
@@ -61,8 +61,8 @@
 }
 
 .bellIcon{
-   width: 30px;
-   margin: 0 0 0 0;
+   width: 40px;
+   margin: 0 15px 0 0;
    padding-bottom: 0%;
    background-color: white;
 }
@@ -73,12 +73,18 @@
 
 .profile-dropdown {
   width: fit-content;
-  text-align: left;
+  display: flex;
+  font-size: 16px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
   border: 1px solid #ccc;
+  border-radius: 10px;
   flex-direction: column;
+  position: relative;
   position: fixed;
-  top: 150px;
-  right: 30px;
+  top: 10%;
+  right: 5%;
   background-color: #fff;
   z-index: 10;
 }
@@ -100,6 +106,7 @@
   display: flex;
   justify-content: space-around;
   align-items: center;
+  gap: 30px;
 }
 
 .header h1{
@@ -119,9 +126,11 @@
 
 .DraftStorynav {
   display: flex;
-  gap :10px;
+  gap :20px;
   position: fixed;
   top:10%;
+  margin-top: 20px;
+  border-bottom: 1px solid black;
 }
 .draft-list{
   position: fixed;
