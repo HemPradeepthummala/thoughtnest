@@ -1,7 +1,6 @@
 import './AuthenticationStyles.css';
 import AuthenticationBackground from "./AuthenticationBackground";
-const url = import.meta.env.VITE_API_URL;
-const key = import.meta.env.VITE_API_KEY;
+const clientId = import.meta.env.VITE_CLIENT_ID;
 
 const Authentication = () => {
 
@@ -10,7 +9,7 @@ const Authentication = () => {
       <AuthenticationBackground />
       <div id="authentication">
         <h1>Welcome to Medium!</h1>
-        <a href={`${url}${key}`}><button id="loginUsingGithub">Login using Github</button></a>
+        <a href={`https://github.com/login/oauth/authorize?client_id=${clientId}`}><button id="loginUsingGithub">Login using Github</button></a>
       </div>
     </>
   )
