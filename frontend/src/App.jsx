@@ -16,7 +16,7 @@ function App() {
     <Data.Provider value={{ responseImage, setResponse }}>
       <BrowserRouter>
         <Routes>
-          <Route path='/' element={!isLoggedIn ? <Home /> : <WelcomePage />} />
+          <Route path='/' element={isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path='/write' element={<NewStoryPage />} />
           {/* <Route */}
         </Routes>
