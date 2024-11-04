@@ -6,11 +6,13 @@ import Delimiter from '@editorjs/delimiter';
 import Quote from '@editorjs/quote';
 import { useEffect } from 'react';
 
-const Editor = () => {
+const Editor = ({ setIsSaved }) => {
 
   useEffect(() => {
     const handleSave = async () => {
+      setIsSaved('saving....');
       const savedData = await newEditor.save();
+      setTimeout(() => setIsSaved('saved'), 2000);
       console.log(savedData);
     };
 
