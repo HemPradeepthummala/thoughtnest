@@ -1,6 +1,4 @@
 import './AuthenticationStyles.css';
-import AuthenticationBackground from "./AuthenticationBackground";
-import { Link } from 'react-router-dom';
 const clientId = import.meta.env.VITE_CLIENT_ID;
 
 const Authentication = () => {
