@@ -23,7 +23,7 @@ const Editor = ({ setIsSaved }) => {
       setData(prevData => {
         const updatedData = {
           ...prevData,
-          title: savedData.blocks[0].data.text,  
+          title: savedData.blocks[0],  
           content: savedData.blocks.slice(1)
         };
         dataRef.current = updatedData;
