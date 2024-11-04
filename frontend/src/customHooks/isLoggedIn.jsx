@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 
 const useIsLogin = () => {
-  const [isLoggedIn, setData] = useState(false);
+  const [isLoggedIn, setData] = useState(true);
   console.log(isLoggedIn);
 
   useEffect(() => {
