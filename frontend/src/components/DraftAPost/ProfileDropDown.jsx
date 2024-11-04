@@ -1,4 +1,3 @@
-import  { useState } from 'react';
 import './NewStoryPage.css';
 import { Link } from 'react-router-dom';
 const ProfileDropDown = () => {
