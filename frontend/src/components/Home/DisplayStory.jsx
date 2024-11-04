@@ -1,4 +1,4 @@
-// const DisplayStory = ({ story, setClick }) => {
+// const DisplayStory = ({ story }) => {
 //     const getDate = (date) => {
 //         const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 //         const givenDate = new Date(date);
