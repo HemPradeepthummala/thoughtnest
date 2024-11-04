@@ -1,21 +1,21 @@
 
 
-// const DashBoardStory = ({ story, setClick }) => {
-//     const getDate = (date) => {
-//         const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-//         const givenDate = new Date(date);
-//         const month = givenDate.getMonth();
-//         return (`${months[month + 1]} ${givenDate.getDate()} ${givenDate.getFullYear()}`)
-//     }
+const DashBoardStory = ({ story, setClick }) => {
+    const getDate = (date) => {
+        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        const givenDate = new Date(date);
+        const month = givenDate.getMonth();
+        return (`${months[month + 1]} ${givenDate.getDate()} ${givenDate.getFullYear()}`)
+    }
 
-//     return (
-//         <div className='Story' onClick={()=>{setClick(false)}}>
-//             <p className="author">{story.author}</p>
-//             <h2 className="storyTitle">{story.title}</h2>
-//             {Array.isArray(story.content)?<p className='intro'>{story.content[0].data.text}</p>:null}
-//             <p className='Date'>{getDate(story.published_at)}</p>
-//         </div>
-//     );
-// }
+    return (
+        <div className='Story' onClick={()=>{setClick(false)}}>
+            <p className="author">{story.author}</p>
+            <h2 className="storyTitle">{story.title}</h2>
+            {Array.isArray(story.content)?<p className='intro'>{story.content[0].data.text}</p>:null}
+            <p className='Date'>{getDate(story.published_at)}</p>
+        </div>
+    );
+}
 
-// export default DashBoardStory;
+export default DashBoardStory;

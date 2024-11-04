@@ -1,6 +1,6 @@
 import  { useState, useRef, useEffect } from 'react';
 import ProfileDropDown from './ProfileDropDown';
-import Profile from '../../Home/Profile';
+import Profile from '../Home/Profile'
 
 const Header = () => {
   
