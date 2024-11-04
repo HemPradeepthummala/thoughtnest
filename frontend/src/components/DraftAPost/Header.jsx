@@ -4,7 +4,7 @@ const Header = ({isSaved}) => {
   return (
     <div className="HeaderOfNewStoryPage">
       <div>
-        <h1>Medium</h1>
+        <h1>MEDIUM</h1>
         <p>Draft {isSaved}</p>
       </div>
       <div>

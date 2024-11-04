@@ -17,8 +17,7 @@ const Profile = () => {
         };
     }, []);
     const [isDisplayDropDown, setIsDisplayDropDown] = useState(false);
-    const { responseImage } = useContext(Data)
-    // setResponse(responseImage);
+    const { responseImage } = useContext(Data);
     console.log(responseImage);
     return <div onClick={() => setIsDisplayDropDown(true)} className="profile">
         <img src={responseImage} alt="" className="profilePic" />
