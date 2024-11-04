@@ -88,23 +88,11 @@
   z-index: 10;
 
 }
-.stories {
-  position: fixed;
-  width: 100%;
-  height: 100%;
-  top: 0%;
-  left: 0%;
-  border: 1px solid #ddd;
-  padding: 20px;
-  background-color: #f9f9f9;
-  z-index: 20;
-  display: flex;
-  flex-direction: column;
-}
 
 .DraftStoryheader {
   display: flex;
-  margin: 2px 80px;
+  margin: 30px 80px;
+  /* padding: 10px; */
   justify-content: space-between;
   align-content: center;
 }

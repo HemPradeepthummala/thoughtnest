@@ -21,7 +21,7 @@ function App() {
           <Route path='/' element={isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path='/write' element={<NewStoryPage />} />
           <Route path='displayStory' element={<><NavBar /><DisplayStory /></>} />
-          <Route path='/stories' element={<Stories />} />
+          <Route path='/stories' element={<><NavBar /><Stories /></>} />
         </Routes>
       </BrowserRouter>
     </Data.Provider >
