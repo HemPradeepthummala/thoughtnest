@@ -37,7 +37,7 @@ const Draftstories = () => {
       <div className="draft-list">
         {drafts.length > 0 ? (drafts.map((draft) => (
           <div key={draft.id} className="draft-item">
-            <h2>{draft.title}</h2>
+            <h2>{draft.title === '' ? 'untitled' : draft.title}</h2>
           </div>))
           ) : (<p>No drafts available</p>)}
       </div>
