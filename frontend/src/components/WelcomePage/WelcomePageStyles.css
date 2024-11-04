@@ -1,0 +1,44 @@
+#welcomePageHeader{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid;
+  padding: 10px;
+}
+
+#mainHeading{
+  padding-left: 40px;
+}
+
+#loginUsingGithub{
+  margin-right: 40px;
+  padding: 5px 15px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+}
+
+#welcomePageBody{
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+#contentHeading{
+  font-size: 5rem;
+}
+
+button{
+  cursor: pointer;
+}
+
+#footer{
+  display: flex;
+  justify-content: center;
+  margin-top: 175px;
+  padding: 10px;
+  font-size: 20px;
+  border-top: 1px solid;
+}

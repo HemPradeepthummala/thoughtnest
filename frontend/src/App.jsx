@@ -1,14 +1,14 @@
 import './App.css';
-import Authentication from './components/Authentication/Authentication';
 import NewStoryPage from './components/DraftAPost/NewStoryPage';
+import Stories from './components/DraftAPost/stories'
 import Home from './components/Home/Home';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { createContext, useState } from "react";
 import useIsLogin from './customHooks/isLoggedIn';
 import NavBar from './components/Home/NavBar';
 import DisplayStory from './components/Home/DisplayStory';
+import WelcomePage from './components/WelcomePage/WelcomePage';
 export const Data = createContext();
-
 
 function App() {
   const [responseImage, setResponse] = useState();
@@ -18,9 +18,10 @@ function App() {
     <Data.Provider value={{ responseImage, setResponse }}>
       <BrowserRouter>
         <Routes>
-          <Route path='/' element={isLoggedIn ? <Home /> : <Authentication />} />
+          <Route path='/' element={isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path='/write' element={<NewStoryPage />} />
           <Route path='displayStory' element={<><NavBar /><DisplayStory /></>} />
+          <Route path='/stories' element={<Stories />} />
         </Routes>
       </BrowserRouter>
     </Data.Provider >

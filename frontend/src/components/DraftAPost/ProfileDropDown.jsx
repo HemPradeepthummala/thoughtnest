@@ -1,25 +1,22 @@
-import  { useState } from 'react';
-import Draftstories from './stories';
-import './NewStoryPage.css'
+import './NewStoryPage.css';
+import { Link } from 'react-router-dom';
 const ProfileDropDown = () => {
-  const [isDisplayStories, setIsDisplayStories] = useState(false);
   return (
     <>
       <div className="profile-dropdown">
-        <p>Write</p>
+        {/* <Link to={'/Write'}><p className='Abc'>Write</p></Link> */}
         <p>Profile</p>
         <p>Library</p>
-        <p onClick={() => setIsDisplayStories(true)}>Stories</p>
-        <p>Stats</p>
+        <Link to={'/stories'} className='write_path'>Stories</Link>
+        {/* <p>Stats</p>
         <p>Settings</p>
         <p>Refine recommendations</p>
         <p>Manage publications</p>
         <p>Help</p>
         <p>Apply to the Partner Program</p>
         <p>Become a member</p>
-        <p>Sign out</p>
+        <p>Sign out</p> */}
       </div>
-      {isDisplayStories && <Draftstories />}
     </>
   );
 };

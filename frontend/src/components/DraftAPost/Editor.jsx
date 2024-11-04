@@ -23,7 +23,7 @@ const Editor = ({ setIsSaved }) => {
       setData(prevData => {
         const updatedData = {
           ...prevData,
-          title: savedData.blocks[0].data.text,  
+          title: savedData.blocks[0],  
           content: savedData.blocks.slice(1)
         };
         dataRef.current = updatedData;
@@ -75,16 +75,17 @@ const Editor = ({ setIsSaved }) => {
     });
 
     return async() => {
-      await fetch('http://localhost:8000/story',{
-        method: 'PUT',
-        credentials: 'include',
-        headers: {
-          'accept': 'application/json',
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(dataRef.current)
-      });
-  
+      if (dataRef.current.title !== '' || dataRef.current.content.length > 0) {
+        await fetch('http://localhost:8000/story',{
+          method: 'PUT',
+          credentials: 'include',
+          headers: {
+            'accept': 'application/json',
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(dataRef.current)
+        });
+      }
     };
   }, [setIsSaved]);
 

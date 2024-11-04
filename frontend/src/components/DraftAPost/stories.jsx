@@ -1,4 +1,6 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import './NewStoryPage.css';
 const Draftstories = () => {
   const [drafts, setDrafts] = useState([]);
   useEffect(() => {
@@ -22,22 +24,20 @@ const Draftstories = () => {
   return (
     <div className="stories">
       <header className="DraftStoryheader">
-        <h1>Draft stories</h1>
+        <h1>Your stories</h1>
         <div className="buttons">
-          <button className="write-button">Write a story</button>
-          <button className="import-button">Import a story</button>
+          <Link to= {'/write'} className="write-button">Write a story</Link>
+          <Link to= {''} className="import-button">Import a story</Link>
         </div>
       </header>
       <nav className="DraftStorynav">
         <span>Drafts</span>
-        <span>Published</span>
-        <span>Responses</span>
       </nav>
       <hr />
       <div className="draft-list">
         {drafts.length > 0 ? (drafts.map((draft) => (
           <div key={draft.id} className="draft-item">
-            <h2>{draft.title}</h2>
+            <h2>{draft.title === '' ? 'untitled' : draft.title}</h2>
           </div>))
           ) : (<p>No drafts available</p>)}
       </div>
