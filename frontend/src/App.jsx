@@ -5,6 +5,8 @@ import Home from './components/Home/Home';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { createContext, useState } from "react";
 import useIsLogin from './customHooks/isLoggedIn';
+import NavBar from './components/Home/NavBar';
+import DisplayStory from './components/Home/DisplayStory';
 export const Data = createContext();
 
 
@@ -18,7 +20,7 @@ function App() {
         <Routes>
           <Route path='/' element={isLoggedIn ? <Home /> : <Authentication />} />
           <Route path='/write' element={<NewStoryPage />} />
-          {/* <Route */}
+          <Route path='displayStory' element={<><NavBar /><DisplayStory /></>} />
         </Routes>
       </BrowserRouter>
     </Data.Provider >

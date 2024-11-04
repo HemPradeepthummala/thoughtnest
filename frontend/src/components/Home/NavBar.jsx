@@ -1,10 +1,13 @@
 import Profile from "./Profile";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 const NavBar = () => {
-
+  const navigate = useNavigate()
+  const handleClick = () => {
+    navigate('/')
+  }
   return (
     <div className="navBar">
-      <h1 className="title">MEDIUM</h1>
+      <h1 className="title" onClick={handleClick}>MEDIUM</h1>
       <input type="search" className="searchBox" placeholder="search" />
       <Link to={'/write'} className="writeButton"><img className="writeImage" src="./src/assects/images/edit.png" />write</Link>
       < Profile />
