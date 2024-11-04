@@ -1,10 +1,10 @@
 import './App.css';
-import Authentication from './components/Authentication/Authentication';
 import NewStoryPage from './components/DraftAPost/NewStoryPage';
 import Home from './components/Home/Home';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { createContext, useState } from "react";
 import useIsLogin from './customHooks/isLoggedIn';
+import WelcomePage from './components/WelcomePage/WelcomePage';
 export const Data = createContext();
 
 
@@ -16,7 +16,7 @@ function App() {
     <Data.Provider value={{ responseImage, setResponse }}>
       <BrowserRouter>
         <Routes>
-          <Route path='/' element={isLoggedIn ? <Home /> : <Authentication />} />
+          <Route path='/' element={!isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path='/write' element={<NewStoryPage />} />
           {/* <Route */}
         </Routes>
