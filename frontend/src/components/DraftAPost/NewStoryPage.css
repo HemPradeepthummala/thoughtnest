@@ -74,19 +74,19 @@
 .profile-dropdown {
   width: fit-content;
   display: flex;
-  font-size: 16px;
+  font-size: 18px;
+  padding:20px 40px;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
   border: 1px solid #ccc;
   border-radius: 10px;
   flex-direction: column;
-  position: relative;
   position: fixed;
-  top: 10%;
+  top: 70px;
   right: 5%;
-  background-color: #fff;
   z-index: 10;
+
 }
 .stories {
   position: fixed;
@@ -134,4 +134,10 @@
 
 .draft-item{
    margin: 30px 0 30px 90px;
+}
+
+
+.write_path{
+  text-decoration: none;
+  color: black;
 }

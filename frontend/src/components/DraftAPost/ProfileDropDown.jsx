@@ -4,18 +4,18 @@ const ProfileDropDown = () => {
   return (
     <>
       <div className="profile-dropdown">
-        <Link to={'/Write'}><p className='Abc'>Write</p></Link>
+        {/* <Link to={'/Write'}><p className='Abc'>Write</p></Link> */}
         <p>Profile</p>
         <p>Library</p>
-        <Link to={'/stories'}>Stories</Link>
-        <p>Stats</p>
+        <Link to={'/stories'} className='write_path'>Stories</Link>
+        {/* <p>Stats</p>
         <p>Settings</p>
         <p>Refine recommendations</p>
         <p>Manage publications</p>
         <p>Help</p>
         <p>Apply to the Partner Program</p>
         <p>Become a member</p>
-        <p>Sign out</p>
+        <p>Sign out</p> */}
       </div>
     </>
   );
