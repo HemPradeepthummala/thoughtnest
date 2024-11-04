@@ -13,15 +13,11 @@ const Editor = ({ setIsSaved }) => {
   });
 
   const dataRef = useRef(data);
-  const editorInstance = useRef(null);
-  const didInitializeRef = useRef(false);
 
   useEffect(() => {
-    if (didInitializeRef.current) return;
-    didInitializeRef.current = true;
     const handleSave = async () => {
       setIsSaved('saving....');
-      const savedData = await editorInstance.current.save();
+      const savedData = await newEditor.save();
       setTimeout(() => setIsSaved('saved'), 2000);
       
       setData(prevData => {
@@ -31,11 +27,9 @@ const Editor = ({ setIsSaved }) => {
           content: savedData.blocks.slice(1)
         };
         dataRef.current = updatedData;
-        return updatedData;
       });
     };
-
-    editorInstance.current = new EditorJS({
+    const newEditor = new EditorJS({
       holder: 'editorjs',
       autofocus: true,
       tools: {
@@ -80,21 +74,17 @@ const Editor = ({ setIsSaved }) => {
       onChange: handleSave,
     });
 
-    return async () => {
+    return async() => {
       if (dataRef.current.title !== '' || dataRef.current.content.length > 0) {
-        await fetch('http://localhost:8000/story', {
+        await fetch('http://localhost:8000/story',{
           method: 'PUT',
           credentials: 'include',
           headers: {
             'accept': 'application/json',
             'Content-Type': 'application/json',
           },
-          body: JSON.stringify(dataRef.current),
+          body: JSON.stringify(dataRef.current)
         });
-      }
-      if (editorInstance.current) {
-        editorInstance.current.destroy();
-        editorInstance.current = null;
       }
     };
   }, [setIsSaved]);
