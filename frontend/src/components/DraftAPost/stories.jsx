@@ -10,7 +10,6 @@ const Draftstories = () => {
         if (response.ok) {
           const data = await response.json();
           setDrafts(data.drafts);
-          console.log(data)
         } else {
           console.error('Failed to fetch drafts');
         }

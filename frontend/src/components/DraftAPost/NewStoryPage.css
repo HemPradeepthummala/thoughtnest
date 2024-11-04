@@ -92,7 +92,6 @@
 .DraftStoryheader {
   display: flex;
   margin: 30px 80px;
-  /* padding: 10px; */
   justify-content: space-between;
   align-content: center;
 }
