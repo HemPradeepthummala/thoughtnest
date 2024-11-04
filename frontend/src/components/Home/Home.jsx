@@ -2,7 +2,7 @@ import NavBar from "./NavBar";
 import DashBoard from "./DashBoard";
 import './Home.css';
 import { useContext, useEffect } from "react";
-import { Data } from "../App";
+import { Data } from "../../App";
 
 
 const Home = () => {

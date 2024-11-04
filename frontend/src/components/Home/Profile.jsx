@@ -1,5 +1,5 @@
 import { useContext } from "react"
-import { Data } from "../App";
+import { Data } from "../../App";
 
 const Profile = () => {
     const {responseImage} = useContext(Data)
