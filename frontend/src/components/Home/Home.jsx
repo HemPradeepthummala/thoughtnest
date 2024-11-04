@@ -16,7 +16,6 @@ const Home = () => {
                 }
             );
             const response = await data.json();
-            // console.log(responseImage
             setResponse(response.avatar_url);
         }
         fetchData();

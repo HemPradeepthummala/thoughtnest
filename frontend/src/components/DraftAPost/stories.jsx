@@ -4,10 +4,11 @@ const Draftstories = () => {
   useEffect(() => {
     const fetchDrafts = async () => {
       try {
-        const response = await fetch('http://localhost:8000/draft/',{method: "GET", credentials: "include",});
+        const response = await fetch('http://localhost:8000/user/stories/',{method: "GET", credentials: "include",});
         if (response.ok) {
           const data = await response.json();
-          setDrafts(data);
+          setDrafts(data.drafts);
+          console.log(data)
         } else {
           console.error('Failed to fetch drafts');
         }
@@ -37,7 +38,6 @@ const Draftstories = () => {
         {drafts.length > 0 ? (drafts.map((draft) => (
           <div key={draft.id} className="draft-item">
             <h2>{draft.title}</h2>
-            <p>{draft.content[0]?.data?.text.slice(0, 100)}...</p>
           </div>))
           ) : (<p>No drafts available</p>)}
       </div>
