@@ -3,9 +3,9 @@ import Authentication from './components/Authentication/Authentication';
 import NewStoryPage from './components/DraftAPost/NewStoryPage';
 import Home from './components/Home/Home';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import { useState } from "react";
+import { createContext, useState } from "react";
 import useIsLogin from './customHooks/isLoggedIn';
-import Data from './contexts/dataContext';
+export const Data = createContext();
 
 
 function App() {

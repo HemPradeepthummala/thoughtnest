@@ -1,7 +1,8 @@
 import { useContext, useState, useRef, useEffect } from "react"
 import { Data } from "../../App";
 import ProfileDropDown from "../DraftAPost/ProfileDropDown";
-import '../DraftAPost/newStoryPage.css'
+import '../DraftAPost/newStoryPage.css';
+
 const Profile = () => {
     const dropdownRef = useRef(null);
     const handleClickOutside = (event) => {
