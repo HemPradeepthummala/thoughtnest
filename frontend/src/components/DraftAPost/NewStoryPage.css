@@ -14,10 +14,6 @@
   gap: 10px;
 }
 .profile{
-  border: 2px solid black;
-  border-radius: 50%;
-  height: 30px;
-  width: 60px;
   text-align: center;
   background-color: wh;
 }
@@ -73,7 +69,10 @@
 
 .profile-dropdown {
   width: fit-content;
-  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
   border: 1px solid #ccc;
   flex-direction: column;
   position: fixed;
