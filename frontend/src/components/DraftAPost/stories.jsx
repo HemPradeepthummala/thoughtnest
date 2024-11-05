@@ -25,8 +25,8 @@ const Draftstories = () => {
       <header className="DraftStoryheader">
         <h1>Your stories</h1>
         <div className="buttons">
-          <Link to= {'/write'} className="write-button">Write a story</Link>
-          <Link to= {''} className="import-button">Import a story</Link>
+          <Link to = {'/write'} className="write-button">Write a story</Link>
+          <Link to = {''} className="import-button">Import a story</Link>
         </div>
       </header>
       <nav className="DraftStorynav">
@@ -36,8 +36,12 @@ const Draftstories = () => {
       <hr />
       <div className="draft-list">
         {drafts.length > 0 ? (drafts.map((draft) => (
-          <div key={draft.id} className="draft-item">
-            <h2>{draft.title === '' ? 'untitled' : draft.title}</h2>
+          <div 
+            key={draft.id} 
+            className="draft-item">
+            <Link to = {'/write'} state = {draft}>
+              <h2>{draft.title === '' ? 'untitled' : draft.title}</h2>
+            </Link>
           </div>))
           ) : (<p>No drafts available</p>)}
       </div>

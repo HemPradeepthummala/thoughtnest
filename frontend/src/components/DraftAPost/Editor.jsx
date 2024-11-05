@@ -6,9 +6,11 @@ import Delimiter from '@editorjs/delimiter';
 import Quote from '@editorjs/quote';
 import { useEffect, useState, useRef, useContext } from 'react';
 import { PublishStory } from './NewStoryPage';
+import { useLocation } from 'react-router-dom';
 
 const Editor = () => {
   const { storyData, setStoryData, setIsSaved } = useContext(PublishStory);
+  const location = useLocation();
   const [data, setData] = useState({
     title: "",
     content: []
@@ -70,15 +72,10 @@ const Editor = () => {
           {
             type: "header",
             data: {
-              text: "",
+              text: location.state.title,
             }
           },
-          {
-            type: "paragraph",
-            data: {
-              text: "",
-            }
-          }
+          ...location.state.content
         ]
       },
       onChange: handleSave,
