@@ -4,8 +4,8 @@
 }
 .HeaderOfNewStoryPage{
   display: flex;
-  justify-content: space-around;
-  margin: 0 60px;
+  justify-content: space-between;
+  margin: 0 200px;
   font-size: 20px;
 }
 .HeaderOfNewStoryPage div{
@@ -125,6 +125,10 @@
 
 
 .write_path{
+  text-decoration: none;
+  color: black;
+}
+.writePageHeading{
   text-decoration: none;
   color: black;
 }

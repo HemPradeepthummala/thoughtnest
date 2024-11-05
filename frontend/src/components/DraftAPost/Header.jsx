@@ -1,10 +1,11 @@
 import Profile from '../Home/Profile';
+import { Link } from 'react-router-dom';
 
 const Header = ({isSaved}) => {
   return (
     <div className="HeaderOfNewStoryPage">
       <div>
-        <h1>MEDIUM</h1>
+        <Link to={'/'} className='writePageHeading'><h1>Medium</h1></Link>
         <p>Draft {isSaved}</p>
       </div>
       <div>
