@@ -33,10 +33,10 @@ const Editor = () => {
         const updatedData = {
           ...prevData,
           storyId: location.state.id,
-
           title: savedData.blocks[0].data.text,
           content: savedData.blocks.slice(1)
         };
+        console.log(location.state.id)
         dataRef.current = updatedData;
         setTimeout(()=>{setStoryData(updatedData);
           console.log(storyData);
