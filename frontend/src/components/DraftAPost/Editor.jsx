@@ -5,8 +5,10 @@ import Code from '@editorjs/code';
 import Delimiter from '@editorjs/delimiter';
 import Quote from '@editorjs/quote';
 import { useEffect, useState, useRef } from 'react';
+import { useLocation } from 'react-router-dom';
 
-const Editor = ({ setIsSaved, title, content }) => {
+const Editor = ({ setIsSaved }) => {
+  const location = useLocation();
   const [data, setData] = useState({
     title: "",
     content: []
@@ -60,15 +62,10 @@ const Editor = ({ setIsSaved, title, content }) => {
           {
             type: "header",
             data: {
-              text: title,
+              text: location.state.title,
             }
           },
-          {
-            type: "paragraph",
-            data: {
-              text: content,
-            }
-          }
+          ...location.state.content
         ]
       },
       onChange: handleSave,

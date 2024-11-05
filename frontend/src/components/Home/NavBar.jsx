@@ -4,12 +4,25 @@ const NavBar = () => {
   const navigate = useNavigate()
   const handleClick = () => {
     navigate('/')
-  }
+  };
   return (
     <div className="navBar">
       <h1 className="title" onClick={handleClick}>Medium</h1>
       <input type="search" className="searchBox" placeholder="search" />
-      <Link to={'/write'} className="writeButton"><img className="writeImage" src="./src/assects/images/edit.png" />write</Link>
+      <Link
+        to={'/write'}
+        className="writeButton"
+        state={{
+          title: '', content: [
+            {
+              type: "paragraph",
+              data: {
+                text: '',
+              }
+            }
+          ]
+        }}>
+        <img className="writeImage" src="./src/assects/images/edit.png" />write</Link>
       < Profile />
     </div>
   );

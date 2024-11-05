@@ -7,8 +7,8 @@ const NewStoryPage = () => {
 
   return (
     <>
-      <Header isSaved={isSaved}/>
-      <Editor setIsSaved={setIsSaved} title='' content=''/>
+      <Header isSaved={isSaved} />
+      <Editor setIsSaved={setIsSaved} />
     </>
   );
 };
