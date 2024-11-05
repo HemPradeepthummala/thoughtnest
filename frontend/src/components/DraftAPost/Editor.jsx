@@ -6,7 +6,7 @@ import Delimiter from '@editorjs/delimiter';
 import Quote from '@editorjs/quote';
 import { useEffect, useState, useRef } from 'react';
 
-const Editor = ({ setIsSaved }) => {
+const Editor = ({ setIsSaved, title, content }) => {
   const [data, setData] = useState({
     title: "",
     content: []
@@ -60,13 +60,13 @@ const Editor = ({ setIsSaved }) => {
           {
             type: "header",
             data: {
-              text: "",
+              text: title,
             }
           },
           {
             type: "paragraph",
             data: {
-              text: "",
+              text: content,
             }
           }
         ]
