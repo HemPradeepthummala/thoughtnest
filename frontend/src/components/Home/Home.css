@@ -1,37 +1,55 @@
 .navBar {
-    display: flex;
-    height: 30px;
-    gap: 10px;
-    margin: 2px;
-    width: auto;
-    justify-content: space-around;
-    border-bottom: 1px solid grey;
-    height: 50px;
-    align-items: center;
+  display: flex;
+  height: 30px;
+  gap: 10px;
+  margin: 2px;
+  width: auto;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid grey;
+  height: 50px;
+  align-items: center;
 }
 
-.searchBox{
-height: 30px;
+.leftNavBar,.rightNavBar{
+  display: flex;
+  align-items: center;
+}
+
+.searchBox {
+  border-radius: 30px;
+  padding: 5px;
+  display: flex;
+  margin-left: 30px;
+  background-color: #f8f8f8;
+}
+
+#searchBoxInput{
+  background-color: #f8f8f8;
+  outline: none;
+  border: none;
 }
 
 .profilePic {
-    height: 45px;
-    aspect-ratio: 1;
-    cursor: pointer;
-    border-radius: 50%;
-    border: 1px solid black;
+  height: 45px;
+  aspect-ratio: 1;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 1px solid black;
+  margin-right: 20px;
 }
 
-.writeImage{
-    width: 25px;
-    height: 25px;
+.writeImage {
+  width: 20px;
+  height: 20px;
 }
 
-.writeButton{
-    display: flex;
-    cursor: pointer;
-    font-size: 22px;
-    color: black;
-    text-decoration: none;
-    gap: 5px;
+.writeButton {
+  display: flex;
+  cursor: pointer;
+  font-size: 18px;
+  color: black;
+  text-decoration: none;
+  padding-right: 50px;
+  gap: 5px;
 }

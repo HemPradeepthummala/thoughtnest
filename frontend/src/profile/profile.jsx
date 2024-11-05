@@ -41,15 +41,20 @@ const Profile = () => {
     <div className="profileContainer">
       <div className="options">
         <h2>{userProfileData.username}</h2>
+        <div className="followersAndFollowing">
         <p>
           {userProfileData.following.length} Following
         </p>
+        <p>
+          {userProfileData.followers.length} Followers
+        </p>
+        </div>
       </div>
       <div className="userProfileBio">
         <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
         <h2>{userProfileData.username}</h2>
       </div>
-      <div className="followingList">
+      {/* <div className="followingList">
         <ul>
           {userProfileData.following.map((follow, index) => (
             <li key={index}>
@@ -58,7 +63,7 @@ const Profile = () => {
             </li>
           ))}
         </ul>
-      </div>
+      </div> */}
     </div>
   )
 };
