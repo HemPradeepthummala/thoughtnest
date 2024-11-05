@@ -35,9 +35,9 @@ const Profile = () => {
     }
   }, [userData]);
 
+  if (!userProfileData) return null;
+
   return (
-
-
     <>
       <div>
         <h2>{userProfileData.username}</h2>
