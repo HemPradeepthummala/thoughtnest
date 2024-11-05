@@ -25,7 +25,7 @@ const Draftstories = () => {
       <header className="DraftStoryheader">
         <h1>Your stories</h1>
         <div className="buttons">
-          <Link to = {'/write'} className="write-button">Write a story</Link>
+          {/* <Link to = {'/write'} className="write-button">Write a story</Link> */}
           <Link to = {''} className="import-button">Import a story</Link>
         </div>
       </header>

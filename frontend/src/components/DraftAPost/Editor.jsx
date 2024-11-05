@@ -4,18 +4,19 @@ import Paragraph from '@editorjs/paragraph';
 import Code from '@editorjs/code';
 import Delimiter from '@editorjs/delimiter';
 import Quote from '@editorjs/quote';
-import { useEffect, useState, useRef, useContext } from 'react';
+import { useEffect, useRef, useContext } from 'react';
 import { PublishStory } from './NewStoryPage';
 import { useLocation } from 'react-router-dom';
 
 const Editor = () => {
   const { storyData, setStoryData, setIsSaved } = useContext(PublishStory);
   const location = useLocation();
-  const [data, setData] = useState({
+  const data = {
     title: "",
     content: [],
     storyId: location.state.id
-  });
+  };
+
   const dataRef = useRef(data);
 
   useEffect(() => {
@@ -27,9 +28,21 @@ const Editor = () => {
           block.data.text = block.data.text.replace(/&nbsp;/g, ' ');
         }
       });
+
       setTimeout(() => setIsSaved('saved'), 1000);
 
-      setData(prevData => {
+      dataRef.current = {
+        storyId: location.state.id,
+        title: savedData.blocks[0].data.text,
+        content: savedData.blocks.slice(1)
+      };
+
+      setTimeout(() => {
+        setStoryData(dataRef.current);
+        console.log(storyData);
+      }, 0);
+      console.log(storyData)
+      setStoryData(prevData => {
         const updatedData = {
           ...prevData,
           storyId: location.state.id,
