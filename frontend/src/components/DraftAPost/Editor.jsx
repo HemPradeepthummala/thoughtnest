@@ -13,7 +13,8 @@ const Editor = () => {
   const location = useLocation();
   const [data, setData] = useState({
     title: "",
-    content: []
+    content: [],
+    storyId: location.state.id
   });
   const dataRef = useRef(data);
 
@@ -31,6 +32,8 @@ const Editor = () => {
       setData(prevData => {
         const updatedData = {
           ...prevData,
+          storyId: location.state.id,
+
           title: savedData.blocks[0].data.text,
           content: savedData.blocks.slice(1)
         };
