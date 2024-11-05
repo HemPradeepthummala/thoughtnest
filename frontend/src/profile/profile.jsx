@@ -43,9 +43,17 @@ const Profile = () => {
         <h2>{userProfileData.username}</h2>
         <img src={userProfileData.avatar_url} alt="Avatar" />
       </div>
+      <h3>{userProfileData.following.length} Following</h3>
+
+      <ul>
+        {userProfileData.following.map((follow, index) => (
+          <li key={index}>
+            <p>{follow.username}</p>
+            <img src={follow.avatar_url} alt={follow.username} />
+          </li>
+        ))}
+      </ul>
     </>
-
-
   );
 };
 
