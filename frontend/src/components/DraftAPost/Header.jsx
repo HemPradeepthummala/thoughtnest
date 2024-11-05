@@ -1,22 +1,25 @@
 import Profile from '../Home/Profile';
-import { Link } from 'react-router-dom';
 import { useState, useContext } from 'react';
 import Publish from '../Publishing/publish';
 import { PublishStory } from './NewStoryPage';
+import { useNavigate } from 'react-router-dom';
 
 const Header = () => {
   const [click, setClick] = useState(false);
   const { isSaved } = useContext(PublishStory);
-  const handleClick = ()=>{
+  const navigate = useNavigate();
+
+  const handleClick = () => {
     setClick(true);
-    setTimeout(()=>{
+    setTimeout(() => {
       setClick(false);
-    },0);
+    }, 0);
   }
+
   return (
     <div className="HeaderOfNewStoryPage">
       <div>
-        <Link to={'/'} className='writePageHeading'><h1>Medium</h1></Link>
+        <h1 className='mainHeading' onClick={() => navigate('/')}>Medium</h1>
         <p>Draft {isSaved}</p>
       </div>
       <div>

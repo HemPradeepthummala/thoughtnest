@@ -1,13 +1,15 @@
 import Profile from "./Profile";
 import { Link, useNavigate } from "react-router-dom";
+
 const NavBar = () => {
   const navigate = useNavigate()
-  const handleClick = () => {
-    navigate('/')
+  const handleOnClick = () => {
+    navigate('/');
   };
+
   return (
     <div className="navBar">
-      <h1 className="title" onClick={handleClick}>Medium</h1>
+      <h1 className="mainHeading" onClick={handleOnClick}>Medium</h1>
       <input type="search" className="searchBox" placeholder="search" />
       <Link
         to={'/write'}
