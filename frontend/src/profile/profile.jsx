@@ -1,19 +1,43 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 const Profile = () => {
-useEffect( () => {
-  const fetchData = async () => {
-  const response = await fetch('http://localhost:8000/user/profile/172028805',{
-    method: "GET",
-    credentials: "include",
-  })
-  const data = await response.json();
-  console.log(data);
-  }
-  fetchData();
-},[])
+  const [userData, setUserData] = useState(null);
+  const [userProfileData, setUserProfileData] = useState(null);
+  useEffect(() => {
+    const fetchUserData = async () => {
+      const response = await fetch('http://localhost:8000/user/dashboard', {
+        method: 'GET',
+        credentials: 'include',
+      });
+      if (response.ok) {
+        const data = await response.json();
+        setUserData(data);
+      }
+    };
 
-}
+    fetchUserData();
+  }, []);
 
+  useEffect(() => {
+    if (userData && userData.id) {
+      const fetchProfileData = async () => {
+        const response = await fetch(`http://localhost:8000/user/profile/${userData.id}`, {
+          method: 'GET',
+          credentials: 'include',
+        });
+        if (response.ok) {
+          const data = await response.json();
+          setUserProfileData(data);
+        }
+      };
+
+      fetchProfileData();
+    }
+  }, [userData]);
+
+  return (
+    <h2>{userProfileData.username}</h2>
+  )
+};
 
 export default Profile;
