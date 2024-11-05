@@ -1,4 +1,6 @@
 .mainHeading {
+  cursor:pointer;
+  user-select: none;
   font-family: serif;
   padding-left: 40px;
 }

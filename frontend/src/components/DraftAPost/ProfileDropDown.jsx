@@ -6,7 +6,7 @@ const ProfileDropDown = () => {
       <div className="profile-dropdown">
         {/* <Link to={'/Write'}><p className='Abc'>Write</p></Link> */}
         <Link to = {'/profile'}>Profile</Link>
-        <p>Library</p>
+        {/* <p>Library</p> */}
         <Link to={'/stories'} className='write_path'>Stories</Link>
         {/* <p>Stats</p>
         <p>Settings</p>

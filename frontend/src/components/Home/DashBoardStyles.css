@@ -26,6 +26,8 @@
 }
 
 .Story {
+    cursor: pointer;
+    user-select: none;
     margin-left: 20%;
     margin-right: 30%;
     border-bottom: 2px solid grey;
