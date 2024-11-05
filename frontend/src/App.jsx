@@ -8,6 +8,7 @@ import useIsLogin from './customHooks/isLoggedIn';
 import NavBar from './components/Home/NavBar';
 import DisplayStory from './components/Home/DisplayStory';
 import WelcomePage from './components/WelcomePage/WelcomePage';
+import Profile from './profile/profile';
 export const Data = createContext();
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
           <Route path='/write' element={<NewStoryPage />} />
           <Route path='displayStory' element={<><NavBar /><DisplayStory /></>} />
           <Route path='/stories' element={<><NavBar /><Stories /></>} />
+          <Route path='/profile' element={<><NavBar /><Profile /></>} />
         </Routes>
       </BrowserRouter>
     </Data.Provider >
