@@ -36,8 +36,17 @@ const Profile = () => {
   }, [userData]);
 
   return (
-    <h2>{userProfileData.username}</h2>
-  )
+
+
+    <>
+      <div>
+        <h2>{userProfileData.username}</h2>
+        <img src={userProfileData.avatar_url} alt="Avatar" />
+      </div>
+    </>
+
+
+  );
 };
 
 export default Profile;
