@@ -1,46 +1,49 @@
 .dashBoard {
-
-    display: flex;
-    flex-direction: column;
-    height: fit-content;
-    width: auto;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  color: grey;
+  width: 70vw;
 }
 
 .author {
-    font-size: 1.3em;
-    font-variant: small-caps;
+  color: black;
+  font-size: 0.8em;
+  text-transform: capitalize;
 }
 
 .storyTitle {
-    font-weight: 700;
+  color: black;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 8px 0px;
 }
 
 .intro {
-    height: 40px;
-    overflow: hidden;
-    margin: 4px;
+  height: 40px;
+  overflow: hidden;
+  margin: 8px 0px;
 }
 
 .Date {
-    font-size: 1.3em;
+  font-size: 0.8em;
 }
 
 .Story {
-    cursor: pointer;
-    user-select: none;
-    margin-left: 20%;
-    margin-right: 30%;
-    border-bottom: 2px solid grey;
+  cursor: pointer;
+  user-select: none;
+  margin: 5%;
+  border-bottom: 2px solid grey;
 }
 
 .displaystory {
-    margin-left: 10%;
-    margin-right: 10%;
-    height: 800px;
-    width: auto;
+  margin-left: 10%;
+  margin-right: 10%;
+  height: 800px;
+  width: auto;
 }
 
 .displaystory h1 {
-    font-size: 3em;
-    margin: 3px;
+  font-size: 3em;
+  margin: 3px;
 }

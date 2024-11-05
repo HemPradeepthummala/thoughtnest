@@ -23,4 +23,5 @@ const Profile = () => {
     {isDisplayDropDown && (<div ref={dropdownRef}><ProfileDropDown /></div>)}
   </div>
 }
+
 export default Profile;
