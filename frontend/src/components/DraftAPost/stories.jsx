@@ -31,6 +31,7 @@ const Draftstories = () => {
       </header>
       <nav className="DraftStorynav">
         <span>Drafts</span>
+        <span>Published</span>
       </nav>
       <hr />
       <div className="draft-list">

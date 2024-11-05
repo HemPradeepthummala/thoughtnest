@@ -1,7 +1,12 @@
 import Profile from '../Home/Profile';
 import { Link } from 'react-router-dom';
+import { useState,useContext } from 'react';
+import Publish from '../Publishing/publish';
+import { PublishStory } from './NewStoryPage';
 
-const Header = ({isSaved}) => {
+const Header = () => {
+  const [click, setClick] = useState(false);
+  const {isSaved} = useContext(PublishStory);
   return (
     <div className="HeaderOfNewStoryPage">
       <div>
@@ -9,10 +14,12 @@ const Header = ({isSaved}) => {
         <p>Draft {isSaved}</p>
       </div>
       <div>
-        <button className="publish">Publish</button>
+        <button className="publish" onClick={() => setClick(true)}>Publish</button>
+        {click && <Publish setClick={setClick}/>}
         <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p>
         <Profile></Profile>
+
       </div>
     </div>
   );
