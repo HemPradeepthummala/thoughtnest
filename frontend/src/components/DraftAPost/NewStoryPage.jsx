@@ -9,10 +9,9 @@ const NewStoryPage = () => {
   const [isSaved, setIsSaved] = useState('');
   const [storyData, setStoryData] = useState();
 
-
   return (
     <>
-      <PublishStory.Provider value={{ storyData, setStoryData,isSaved,setIsSaved }} >
+      <PublishStory.Provider value={{ storyData, setStoryData, isSaved, setIsSaved }} >
         <Header />
         <Editor />
       </PublishStory.Provider>

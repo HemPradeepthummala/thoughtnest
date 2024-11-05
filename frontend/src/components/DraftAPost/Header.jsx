@@ -1,12 +1,18 @@
 import Profile from '../Home/Profile';
 import { Link } from 'react-router-dom';
-import { useState,useContext } from 'react';
+import { useState, useContext } from 'react';
 import Publish from '../Publishing/publish';
 import { PublishStory } from './NewStoryPage';
 
 const Header = () => {
   const [click, setClick] = useState(false);
-  const {isSaved} = useContext(PublishStory);
+  const { isSaved } = useContext(PublishStory);
+  const handleClick = ()=>{
+    setClick(true);
+    setTimeout(()=>{
+      setClick(false);
+    },0);
+  }
   return (
     <div className="HeaderOfNewStoryPage">
       <div>
@@ -14,8 +20,8 @@ const Header = () => {
         <p>Draft {isSaved}</p>
       </div>
       <div>
-        <button className="publish" onClick={() => setClick(true)}>Publish</button>
-        {click && <Publish setClick={setClick}/>}
+        <button className="publish" onClick={() => handleClick()}>Publish</button>
+        {click && <Publish />}
         <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p>
         <Profile></Profile>
