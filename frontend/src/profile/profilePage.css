@@ -1,0 +1,26 @@
+#profileContainer {
+  display: flex;
+  align-items: center;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 960px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.profileImage {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid black;
+
+}
+
+.userProfileBio {
+  display: flex;
+
+}
+
+.userProfileBio h2 {
+  margin: 6px;
+}
