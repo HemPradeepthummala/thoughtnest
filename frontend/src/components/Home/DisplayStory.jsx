@@ -15,7 +15,7 @@ const DisplayStory = () => {
             <h1 className="StoryDisplayTitle">{story.title}</h1>
             <h3 >{getDate(story.published_at)}</h3>
             <h3>{story.author}</h3>
-            <p>{story.content[0].data.text}</p>
+            {Array.isArray(story.content) && story.content.length>0 && <p>{story.content[0].data.text}</p>}
         </div>
     )
 }

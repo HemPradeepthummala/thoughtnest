@@ -15,7 +15,7 @@ const DashBoardStory = ({ story }) => {
         <div className='Story' onClick={() => { handleOnClick(story) }}>
             <p className="author">{story.author}</p>
             <h2 className="storyTitle">{story.title}</h2>
-            {Array.isArray(story.content) ? <p className='intro'>{story.content[0].data.text}</p> : null}
+            {Array.isArray(story.content)&&story.content.length>0 ? <p className='intro'>{story.content[0].data.text}</p> : null}
             <p className='Date'>{getDate(story.published_at)}</p>
         </div>
     );
