@@ -49,12 +49,7 @@ const Editor = () => {
           title: savedData.blocks[0].data.text,
           content: savedData.blocks.slice(1)
         };
-        console.log(location.state.id)
         dataRef.current = updatedData;
-        setTimeout(()=>{setStoryData(updatedData);
-          console.log(storyData);
-        },0);
-        console.log(storyData)
       });
     };
     const newEditor = new EditorJS({
