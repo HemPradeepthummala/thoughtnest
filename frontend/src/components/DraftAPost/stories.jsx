@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import './NewStoryPage.css';
 const Draftstories = () => {
   const [drafts, setDrafts] = useState([]);
+  const [published, setPublished] = useState([])
   useEffect(() => {
     const fetchDrafts = async () => {
       try {
@@ -10,6 +11,7 @@ const Draftstories = () => {
         if (response.ok) {
           const data = await response.json();
           setDrafts(data.drafts);
+          setPublished(data.published);
         } else {
           console.error('Failed to fetch drafts');
         }
@@ -44,6 +46,14 @@ const Draftstories = () => {
             </Link>
           </div>))
           ) : (<p>No drafts available</p>)}
+      </div>
+      <h2>stories</h2>
+      <div className="draft-list">
+        {published.length > 0 ? (published.map((published) => (
+          <div  key={published.id}  className="draft-item">
+            <h2>{published.title === '' ? 'untitled' : published.title}</h2>
+          </div>))
+          ) : (<p>No stories Published</p>)}
       </div>
     </div>
   );
