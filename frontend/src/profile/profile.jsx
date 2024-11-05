@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
+import './profilePage.css'
 
 const Profile = () => {
   const [userData, setUserData] = useState(null);
   const [userProfileData, setUserProfileData] = useState(null);
+  const [showFollowing, setShowFollowing] = useState(false);
   useEffect(() => {
     const fetchUserData = async () => {
       const response = await fetch('http://localhost:8000/user/dashboard', {
@@ -35,26 +37,37 @@ const Profile = () => {
     }
   }, [userData]);
 
+  const handleShowFollowing = () => {
+    setShowFollowing(true);
+  };
+
   if (!userProfileData) return null;
 
   return (
-    <>
-      <div>
+    <div className="profileContainer">
+      <div className="userProfileBio">
+      <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
         <h2>{userProfileData.username}</h2>
-        <img src={userProfileData.avatar_url} alt="Avatar" />
       </div>
-      <h3>{userProfileData.following.length} Following</h3>
-
-      <ul>
-        {userProfileData.following.map((follow, index) => (
-          <li key={index}>
-            <p>{follow.username}</p>
-            <img src={follow.avatar_url} alt={follow.username} />
-          </li>
-        ))}
-      </ul>
-    </>
-  );
+      <div className="options">
+        <button onClick={handleShowFollowing}>
+          {userProfileData.following.length} Following
+        </button>
+      </div>
+      {showFollowing && (
+        <div className="followingList">
+          <ul>
+            {userProfileData.following.map((follow, index) => (
+              <li key={index}>
+                <p>{follow.username}</p>
+                <img src={follow.avatar_url} alt={follow.username} className="profileImage" />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  )
 };
 
 export default Profile;
