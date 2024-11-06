@@ -13,6 +13,8 @@ import Publish from './components/Publishing/publish';
 import ProfileImage from './customHooks/useProfile';
 import Follower from './profile/followers';
 import Following from './profile/following';
+import PublishedStories from './components/DraftAPost/stories/Published';
+import DraftStories from './components/DraftAPost/stories/Drafts';
 export const Data = createContext();
 
 function App() {
@@ -26,7 +28,10 @@ function App() {
           <Route path='/' element={isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path='/write' element={<NewStoryPage />} />
           <Route path='displayStory/:storyId/:formStatus' element={<><NavBar /><DisplayStory /></>} />
-          <Route path='/stories' element={<><NavBar /><Stories /></>} />
+          <Route path='/stories/' element={<><NavBar /><Stories /></>} >
+            <Route path='drafts' element={<DraftStories/>}></Route>
+            <Route path='published' element={<PublishedStories/>}></Route>
+          </Route>
           <Route path='/profile/' element={<><NavBar /><Profile /></>}>
             <Route path='following' element={<Following />}></Route>
             <Route path='followers' element={<Follower />}></Route>
