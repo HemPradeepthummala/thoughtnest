@@ -11,7 +11,7 @@ const ProfileDropDown = () => {
         {/* <Link to={'/Write'}><p className='Abc'>Write</p></Link> */}
         <NavLink to={'/profile'} className={isActiveFunction} >Profile</NavLink>
         {/* <p>Library</p> */}
-        <NavLink to={'/stories/drafts'} className={isActiveFunction}>Stories</NavLink>
+        <NavLink to={'/stories'} className={isActiveFunction}>Stories</NavLink>
         {/* <p>Stats</p>
         <p>Settings</p>
         <p>Refine recommendations</p>
