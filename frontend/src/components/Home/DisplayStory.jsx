@@ -19,9 +19,17 @@ const DisplayForm = ({ storyId }) => {
   }
 
   return (
-    <div className="LocationCopy">
-      <button onClick={handleCopy}>Copy Link</button>
-    </div>
+    <>
+      <div className="locationCopyBackground"></div>
+      <div className="locationCopy">
+        <button className="closeButton"><svg width="29" height="29" ><path fillRule="evenodd" d="m20.13 8.11-5.61 5.61-5.609-5.61-.801.801 5.61 5.61-5.61 5.61.801.8 5.61-5.609 5.61 5.61.8-.801-5.609-5.61 5.61-5.61"></path></svg></button>
+        <h2 className="locationCopyHeading">Your Story is Published!</h2>
+        <button onClick={handleCopy} className="copyLinkButton">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" fillRule="evenodd" d="m12.505 9.678.59-.59a5 5 0 0 1 1.027 7.862l-2.829 2.83a5 5 0 0 1-7.07-7.072l2.382-2.383q.002.646.117 1.298l-1.793 1.792a4 4 0 0 0 5.657 5.657l2.828-2.828a4 4 0 0 0-1.046-6.411q.063-.081.137-.155m-1.01 4.646-.589.59a5 5 0 0 1-1.027-7.862l2.828-2.83a5 5 0 0 1 7.071 7.072l-2.382 2.383a7.7 7.7 0 0 0-.117-1.297l1.792-1.793a4 4 0 1 0-5.657-5.657l-2.828 2.828a4 4 0 0 0 1.047 6.411 2 2 0 0 1-.138.155" clipRule="evenodd"></path></svg>
+          Copy Link
+        </button>
+      </div>
+    </>
   )
 }
 

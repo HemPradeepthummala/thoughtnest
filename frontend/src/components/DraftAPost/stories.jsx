@@ -45,25 +45,6 @@ const Draftstories = () => {
       </nav>
       <hr />
       <Outlet context={{storiesData}} className='stories' />
-      {/* <div className="draft-list">
-        {drafts.length > 0 ? (drafts.map((draft) => (
-          <div
-            key={draft.id}
-            className="draft-item">
-            <Link to={'/write'} state={draft}>
-              <h2>{draft.title === '' ? 'untitled' : draft.title}</h2>
-            </Link>
-          </div>))
-        ) : (<p>No drafts available</p>)}
-      </div>
-      <h2>stories</h2>
-      <div className="draft-list">
-        {published.length > 0 ? (published.map((published) => (
-          <div key={published.id} className="draft-item">
-            <h2>{published.title === '' ? 'untitled' : published.title}</h2>
-          </div>))
-        ) : (<p>No stories Published</p>)}
-      </div> */}
     </div>
   );
 };

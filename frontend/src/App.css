@@ -1,11 +1,23 @@
 .mainHeading {
-  cursor:pointer;
+  cursor: pointer;
   user-select: none;
   font-family: serif;
   padding-left: 40px;
 }
 
-.leftNavBar,.rightNavBar{
+.leftNavBar,
+.rightNavBar {
   display: flex;
   align-items: center;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.Date {
+  font-size: 0.8em;
+  margin-top: 10px;
+  color: grey;
 }
