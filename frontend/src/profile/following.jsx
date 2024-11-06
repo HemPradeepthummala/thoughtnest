@@ -7,6 +7,7 @@ const Following = () => {
 
   return (
     <div className="following">
+      {userProfileData.following !== null ?
       <ul>
         {userProfileData.following.map((follow, index) => (
           <li key={index}>
@@ -14,7 +15,7 @@ const Following = () => {
             <p>{follow.username}</p>
           </li>
         ))}
-      </ul>
+      </ul> : <p style={{color:'red'}}>0 Following!</p> }
     </div>
   )
 };
