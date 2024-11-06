@@ -37,8 +37,6 @@
 .displaystory {
   width: 60vw;
   margin: auto;
-  /* margin-left: 10%;
-  margin-right: 10%; */
   height: 800px;
 }
 
@@ -49,4 +47,9 @@
 .storyContent{
   margin-top: 10px;
   font-size: 15px;
+}
+
+.authorData {
+  display:flex;
+  align-items:center;
 }

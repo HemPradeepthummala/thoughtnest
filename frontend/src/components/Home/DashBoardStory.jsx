@@ -1,26 +1,34 @@
 import { useNavigate } from "react-router-dom";
 
+export const getDate = (date) => {
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const givenDate = new Date(date);
+  const month = givenDate.getMonth();
+  return (`${months[month]} ${givenDate.getDate()} ${givenDate.getFullYear()}`)
+}
 const DashBoardStory = ({ story }) => {
-  const getDate = (date) => {
-    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const givenDate = new Date(date);
-    const month = givenDate.getMonth();
-    return (`${months[month + 1]} ${givenDate.getDate()} ${givenDate.getFullYear()}`)
-  }
-
   const navigate = useNavigate();
   const handleOnClick = (story) => {
-    navigate('/displayStory', { state: story })
+    navigate(`/displayStory/${story.id}/${false}`)
   }
 
   return (
     <div className='Story' onClick={() => { handleOnClick(story) }}>
-      <p className="author">{story.author}</p>
       <h2 className="storyTitle">{story.title}</h2>
       {Array.isArray(story.content) && story.content.length > 0 ? <p className='intro'>{story.content[0].data.text}</p> : null}
-      <p className='Date'>{getDate(story.published_at)}</p>
+      <AuthorData  data={story}/>
     </div>
   );
 };
+export const AuthorData = ({ data }) => {
+  const url = `https://avatars.githubusercontent.com/u/${data.authorId}?v=4`
+  return <div className='authorData'>
+    <img src={data.avatar_url || url} alt='' className="profilePic" />
+    <div>
+      <h3 className="Date">{getDate(data.published_at)}</h3>
+      <h3 className="author">{data.author}</h3>
+    </div>
+  </div>
+}
 
 export default DashBoardStory;
