@@ -11,11 +11,6 @@
   align-items: center;
 }
 
-.leftNavBar,.rightNavBar{
-  display: flex;
-  align-items: center;
-}
-
 .searchBox {
   border-radius: 30px;
   padding: 5px;
