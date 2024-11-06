@@ -32,14 +32,17 @@ padding: 40px;
   justify-content: space-between;
   width: 300px;
 }
-.followingList {
+.followingAndFollower {
   display: flex;
-  flex-direction: column;
+  gap: 60px;
+
 }
 
 .noOfFollowing, .noOfFollower{
   color: green;
   cursor: pointer;
+  text-decoration: none;
+  border-bottom: 1px solid black;
 }
 
 li {

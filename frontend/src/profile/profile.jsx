@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Outlet, Link } from "react-router-dom";
 import './profilePage.css'
 
 const Profile = () => {
@@ -42,27 +43,17 @@ const Profile = () => {
       <h2 id="userName">{userProfileData.username}</h2>
       <div className="profileContainer">
         <div className="options">
-          <div className="followingList">
-            <p className="noOfFollowing">{userProfileData.following.length} Following</p>
-            <ul>
-            {userProfileData.following.map((follow, index) => (
-              <li key={index}>
-                <img src={follow.avatar_url} alt={follow.username} className="profileImage" />
-                <p>{follow.username}</p>
-              </li>
-            ))}
-          </ul>
+          <div className="followingAndFollower">
+            <Link to = {'following'} className="noOfFollowing">{userProfileData.following.length} Following</Link>
+            <Link to = {'followers'} className="noOfFollower">{userProfileData.followers.length} Followers</Link>
+            <Outlet context={{ userProfileData }} />
+          </div>
         </div>
-        <div className="follower">
-          <p className="noOfFollower">{userProfileData.followers.length} Followers</p>
-
+        <div className="userProfileBio">
+          <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
+          <h2>{userProfileData.username}</h2>
         </div>
-      </div>
-      <div className="userProfileBio">
-        <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
-        <h2>{userProfileData.username}</h2>
-      </div>
-    </div >
+      </div >
     </>
   );
 };
