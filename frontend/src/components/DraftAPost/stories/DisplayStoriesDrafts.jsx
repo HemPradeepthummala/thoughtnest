@@ -7,8 +7,8 @@ export const DisplayDrafts = ({ stories, message }) => {
   return (
     stories.map(story => {
       return (
-        <Link to={'/write'} state={story}>
-          <div className="story" key={story.id}>
+        <Link to={'/write'} state={story} key={story.id}>
+          <div className="story">
             <h3 className="storyTitle">{story.title || 'No Title'}</h3>
             {(story.content.length > 0) && <p className="intro">{story.content[0].data.text}</p>}
             <p className="Date">{message}{getDate(story.published_at || story.last_modified)}</p>
