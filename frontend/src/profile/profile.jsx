@@ -38,34 +38,33 @@ const Profile = () => {
   if (!userProfileData) return null;
 
   return (
-    <div className="profileContainer">
-      <div className="options">
-        <h2>{userProfileData.username}</h2>
-        <div className="followersAndFollowing">
-        <p>
-          {userProfileData.following.length} Following
-        </p>
-        <p>
-          {userProfileData.followers.length} Followers
-        </p>
+    <>
+      <h2 id="userName">{userProfileData.username}</h2>
+      <div className="profileContainer">
+        <div className="options">
+          <div className="followingList">
+            <p className="noOfFollowing">{userProfileData.following.length} Following</p>
+            <ul>
+            {userProfileData.following.map((follow, index) => (
+              <li key={index}>
+                <img src={follow.avatar_url} alt={follow.username} className="profileImage" />
+                <p>{follow.username}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="follower">
+          <p className="noOfFollower">{userProfileData.followers.length} Followers</p>
+
         </div>
       </div>
       <div className="userProfileBio">
         <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
         <h2>{userProfileData.username}</h2>
       </div>
-      {/* <div className="followingList">
-        <ul>
-          {userProfileData.following.map((follow, index) => (
-            <li key={index}>
-              <p>{follow.username}</p>
-              <img src={follow.avatar_url} alt={follow.username} className="profileImage" />
-            </li>
-          ))}
-        </ul>
-      </div> */}
-    </div>
-  )
+    </div >
+    </>
+  );
 };
 
 export default Profile;
