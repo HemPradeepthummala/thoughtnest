@@ -125,10 +125,17 @@
 
 .profile-dropdown a {
   text-decoration: none;
-  color: grey;
 }
 
 .writePageHeading {
   text-decoration: none;
   color: black;
+}
+
+.black{
+  color: black;
+  font-weight: 550;
+}
+.grey{
+  color: grey;
 }
