@@ -3,7 +3,6 @@ export const DisplayEmpty = ({message}) => {
 return (<h1>{message}</h1>)
 }
 const DisplayStories = ({stories, message}) => {
-  console.log('called',stories[0])
   return (
     stories.map(story=>{
       return(<div className="story" key={story.id}>

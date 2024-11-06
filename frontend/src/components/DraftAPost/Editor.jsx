@@ -98,7 +98,6 @@ const Editor = () => {
           },
           body: JSON.stringify(dataRef.current)
         });
-        console.log('done')
       }
     };
   }, [setIsSaved]);
