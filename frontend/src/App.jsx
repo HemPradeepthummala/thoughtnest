@@ -23,7 +23,7 @@ function App() {
         <Routes>
           <Route path='/' element={isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path='/write' element={<NewStoryPage />} />
-          <Route path='displayStory' element={<><NavBar /><DisplayStory /></>} />
+          <Route path='displayStory/:storyId/:formStatus' element={<><NavBar /><DisplayStory /></>} />
           <Route path='/stories' element={<><NavBar /><Stories /></>} />
           <Route path='/profile' element={<><NavBar /><Profile /></>} />
           <Route path='/Publish' element={<><NavBar /><Publish /></>} />

@@ -11,6 +11,7 @@ const Publish = () => {
           credentials:'include'
         });
         const data =  (await (await response).json());
+        setStoryData(data.drafts[0]);
         const responseData = await fetch(`http://localhost:8000/story/${data.drafts[0].id}/publish`, {
         method: 'POST',
         headers: {
@@ -20,18 +21,12 @@ const Publish = () => {
         body: JSON.stringify(tags)
       });
       console.log(responseData);
-      const story =  await fetch(`http://localhost:8000/story/${data.drafts[0].id}`,{
-        method:'Get',
-        credentials:'include'
-      })
-      const storyResponse = await (await story).json();
-      setStoryData(storyResponse.story);
     }
     fetchApi();
   }, [])
   if (storyData)
   {
-    navigate('/displayStory', {state:storyData});
+    navigate(`/displayStory/${storyData.id}/${true}`);
   }
   return (
     <>
