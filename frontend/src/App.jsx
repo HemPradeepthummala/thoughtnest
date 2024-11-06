@@ -9,6 +9,8 @@ import NavBar from './components/Home/NavBar';
 import DisplayStory from './components/Home/DisplayStory';
 import WelcomePage from './components/WelcomePage/WelcomePage';
 import Profile from './profile/profile';
+import Publish from './components/Publishing/publish';
+import ProfileImage from './customHooks/useProfile';
 export const Data = createContext();
 
 function App() {
@@ -24,8 +26,10 @@ function App() {
           <Route path='displayStory' element={<><NavBar /><DisplayStory /></>} />
           <Route path='/stories' element={<><NavBar /><Stories /></>} />
           <Route path='/profile' element={<><NavBar /><Profile /></>} />
+          <Route path='/Publish' element={<><NavBar /><Publish /></>} />
         </Routes>
       </BrowserRouter>
+      <ProfileImage />
     </Data.Provider >
   )
 }
