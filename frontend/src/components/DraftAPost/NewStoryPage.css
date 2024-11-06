@@ -114,8 +114,11 @@
 }
 
 .DraftStorynav {
+  display: flex;
+  gap: 5px;
   margin: 10px 0 1px 90px;
-  font-size: 22px;
+  font-size: 15px;
+  color: grey;
 }
 
 .draft-item {
@@ -138,4 +141,8 @@
 }
 .grey{
   color: grey;
+}
+
+.storiesHeading{
+  font-size: 2em;
 }
