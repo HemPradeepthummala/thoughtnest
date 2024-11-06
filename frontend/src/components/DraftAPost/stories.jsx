@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import './NewStoryPage.css';
 import { Outlet } from 'react-router-dom';
-import DraftStories from './stories/Drafts';
+import DisplayDraftStories from './stories/Drafts';
 import PublishedStories from './stories/Published';
 
 const Header = () => {
@@ -40,7 +40,7 @@ const Draftstories = () => {
     <div className="stories">
       <Header />
       <nav className="DraftStorynav">
-        <Link to='drafts' element={<DraftStories/>} >Drafts</Link>
+        <Link to='drafts' element={<DisplayDraftStories/>} >Drafts</Link>
         <Link to='published' element={<PublishedStories/>} > Published</Link>
       </nav>
       <hr />
