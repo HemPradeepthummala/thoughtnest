@@ -46,8 +46,8 @@ const Profile = () => {
           <div className="followingAndFollower">
             <Link to = {'following'} className="noOfFollowing">{userProfileData.following.length} Following</Link>
             <Link to = {'followers'} className="noOfFollower">{userProfileData.followers.length} Followers</Link>
-            <Outlet context={{ userProfileData }} />
           </div>
+          <Outlet context={{ userProfileData }} />
         </div>
         <div className="userProfileBio">
           <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
