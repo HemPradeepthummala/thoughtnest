@@ -8,16 +8,15 @@ const Header = () => {
   const navigate=useNavigate();
   return (
     <div className="HeaderOfNewStoryPage">
-      <div>
+      <div className='leftNavBar'>
         <h1 className='mainHeading' onClick={() => navigate('/')}>Medium</h1>
-        <p>Draft {isSaved}</p>
+        <p className='draftStatus'>Draft {isSaved}</p>
       </div>
-      <div>
+      <div className='rightNavBar'>
         <Link to={'/Publish'}><button className="publish" >Publish</button></Link>
         <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p>
         <Profile></Profile>
-
       </div>
     </div>
   );

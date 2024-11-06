@@ -6,20 +6,14 @@
 .HeaderOfNewStoryPage {
   display: flex;
   justify-content: space-between;
-  margin: 0 200px;
-  font-size: 20px;
-}
-
-.HeaderOfNewStoryPage div {
-  display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 10px;
+  margin: 10px 15px;
 }
 
-.profile {
-  text-align: center;
-  background-color: wh;
+.draftStatus {
+  margin: 10px 10px 0;
+  color: grey;
+  font-weight: 600;
 }
 
 .dots {
@@ -30,12 +24,13 @@
 }
 
 .publish {
-  background-color: rgb(37, 170, 37);
-  padding: 5px;
+  background-color: rgb(45, 194, 45);
+  padding: 8px 12px;
   border: none;
   color: white;
-  border-radius: 10px;
+  border-radius: 15px;
   font-size: 16px;
+  font-weight: 600;
 }
 
 /* .Title{
@@ -62,29 +57,27 @@
   gap: 20px;
 }
 
-.content {
-  border: none;
-}
-
 .bellIcon {
-  width: 40px;
+  width: 30px;
   margin: 0 15px 0 0;
   padding-bottom: 0%;
   background-color: white;
+  opacity: 0.6;
 }
 
 .threeDots {
-  width: 35px;
+  width: 25px;
+  opacity: 0.6;
 }
 
 .profile-dropdown {
   display: flex;
   flex-direction: column;
   text-align: left;
-  font-size: 14px;
-  padding: 10px 15px;
+  font-size: 18px;
+  padding: 15px ;
   width: 150px;
-  gap: 10px;
+  gap: 20px;
   border-radius: 5px;
   position: fixed;
   top: 60px;
@@ -132,10 +125,17 @@
 
 .profile-dropdown a {
   text-decoration: none;
-  color: grey;
 }
 
 .writePageHeading {
   text-decoration: none;
   color: black;
+}
+
+.black{
+  color: black;
+  font-weight: 550;
+}
+.grey{
+  color: grey;
 }

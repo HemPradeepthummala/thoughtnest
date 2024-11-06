@@ -4,3 +4,8 @@
   font-family: serif;
   padding-left: 40px;
 }
+
+.leftNavBar,.rightNavBar{
+  display: flex;
+  align-items: center;
+}

@@ -11,16 +11,16 @@
 }
 
 .userProfileBio {
-height: 80vh;
+height: auto;
 padding: 40px;
 }
 
 .options{
   border-right: 0.2px solid rgba(0, 0, 0, 0.1);
-  height: 80vh;
   padding-top: 50px;
   padding-left: 100px;
   display: flex;
+  flex-direction: column;
   gap: 30%;
 }
 
@@ -32,20 +32,26 @@ padding: 40px;
   justify-content: space-between;
   width: 300px;
 }
-.followingList {
+.followingAndFollower {
   display: flex;
-  flex-direction: column;
+  gap: 130px;
+  height: auto;
+  border-bottom: 0.2px solid rgba(0, 0, 0, 0.3);
 }
 
 .noOfFollowing, .noOfFollower{
   color: green;
   cursor: pointer;
+  text-decoration: none;
+  height: auto;
+  border-bottom:  0.2px solid rgba(0, 0, 0, 0.1);
 }
 
 li {
   list-style: none;
   margin-top: 20px;
-  margin-left: -6px;
+  padding: 5px;
+  /* margin-left: 66px; */
   display: flex;
 }
 
@@ -58,4 +64,5 @@ li p {
   margin-left: 90px;
   margin-top: 80px;
 }
+
 
