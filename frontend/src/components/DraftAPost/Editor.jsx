@@ -9,7 +9,7 @@ import { PublishStory } from './NewStoryPage';
 import { useLocation } from 'react-router-dom';
 
 const Editor = () => {
-  const { storyData, setStoryData, setIsSaved } = useContext(PublishStory);
+  const { setStoryData, setIsSaved } = useContext(PublishStory);
   const location = useLocation();
   const data = {
     title: "",
@@ -37,11 +37,6 @@ const Editor = () => {
         content: savedData.blocks.slice(1)
       };
 
-      setTimeout(() => {
-        setStoryData(dataRef.current);
-        console.log(storyData);
-      }, 0);
-      console.log(storyData)
       setStoryData(prevData => {
         const updatedData = {
           ...prevData,
@@ -94,7 +89,7 @@ const Editor = () => {
 
     return async () => {
       if (dataRef.current.title !== '' || dataRef.current.content.length > 0) {
-        await fetch('http://localhost:8000/story', {
+         await fetch('http://localhost:8000/story', {
           method: 'PUT',
           credentials: 'include',
           headers: {
@@ -103,6 +98,7 @@ const Editor = () => {
           },
           body: JSON.stringify(dataRef.current)
         });
+        console.log('done')
       }
     };
   }, [setIsSaved]);

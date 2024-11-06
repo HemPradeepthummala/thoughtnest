@@ -6,10 +6,11 @@ const DisplayStory = () => {
     const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     const givenDate = new Date(date);
     const month = givenDate.getMonth();
-    return (`${months[month + 1]} ${givenDate.getDate()}, ${givenDate.getFullYear()}`)
+    return (`${months[month]} ${givenDate.getDate()}, ${givenDate.getFullYear()}`)
   }
   const location = useLocation();
   const story = location.state;
+  console.log(story)
 
   useEffect(() => {
     document.title = story.title;
