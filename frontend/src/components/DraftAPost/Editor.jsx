@@ -54,6 +54,8 @@ const Editor = () => {
           class: Header,
           config: {
             placeholder: 'Title',
+            levels:[1,2,3,4],
+            defaultLevel:1
           },
         },
         paragraph: {
@@ -75,6 +77,7 @@ const Editor = () => {
             type: "header",
             data: {
               text: location.state.title,
+              level:1
             }
           },
           ...location.state.content
