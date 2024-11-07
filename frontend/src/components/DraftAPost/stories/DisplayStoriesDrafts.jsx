@@ -29,7 +29,7 @@ export const DisplayPublishedStories = ({stories,message}) => {
   return (
     stories.map(story => {
       return (
-        <div className="story" key={story.id} onClick={() => navigate(`/displayStory/${story.id}/false`)}>
+        <div className="story" key={story.id} onClick={() => navigate(`/displayStory/${story.id}`)}>
           <h3 className="storyTitle">{story.title || 'No Title'}</h3>
           {(story.content.length > 0) && <p className="intro"><DOMParserReact source={story.content[0].data.text} /></p>}
           <p className="Date">{message}{getDate(story.published_at || story.last_modified)}</p>
