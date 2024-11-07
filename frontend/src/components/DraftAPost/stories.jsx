@@ -35,9 +35,17 @@ const Draftstories = () => {
     };
     fetchDrafts();
   }, []);
-
+  // console.log(storiesData);
+  // const navigate = useNavigate();
+  // useEffect(() => {
+  //   setTimeout(() => {
+  //     navigate('drafts');
+  //   }, 1000);
+  // },[])
+  
   return (
     <div className="stories">
+      
       <Header />
       <nav className="DraftStorynav">
         <Link to='drafts' id='draftsHeading' element={<DisplayDraftStories/>} >Drafts</Link>
