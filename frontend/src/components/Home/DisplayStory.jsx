@@ -1,13 +1,12 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { AuthorData } from "./DashBoardStory";
-import DOMPurify from 'dompurify';
-
+import DOMParserReact from 'dom-parser-react';
 
 const Content = ({ content }) => {
   console.log(content)
    return content.map(contentData => <div key={content.index} className={`storycontent ${contentData.type}`}>
-    <DOMParserReact source={contentData.data.text||(contentData.type==='delimiter'&&'***')||(contentData.type==='code'&&`<code>${contentData.data.code}</code>`)}/>
+    <DOMParserReact source={contentData.data.text||(contentData.type==='delimiter'&&'***')||(contentData.type==='code'&&`<pre><code class='code'>${contentData.data.code}</code></pre>`)}/>
     </div>)
 }
 
