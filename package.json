@@ -17,6 +17,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "dom-parser-react": "^0.3.0",
     "react-router-dom": "^6.27.0"
   }
 }
