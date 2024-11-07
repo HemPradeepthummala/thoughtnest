@@ -8,6 +8,7 @@ export const getDate = (date) => {
 }
 const DashBoardStory = ({ story }) => {
   const navigate = useNavigate();
+
   const handleOnClick = (story) => {
     navigate(`/displayStory/${story.id}/${false}`)
   }

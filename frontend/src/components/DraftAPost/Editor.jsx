@@ -89,7 +89,7 @@ const Editor = () => {
 
     return async () => {
       if (dataRef.current.title !== '' || dataRef.current.content.length > 0) {
-         await fetch('http://localhost:8000/story', {
+        await fetch('http://localhost:8000/story', {
           method: 'PUT',
           credentials: 'include',
           headers: {
