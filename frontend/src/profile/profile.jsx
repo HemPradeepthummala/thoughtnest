@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Outlet, Link } from "react-router-dom";
+// import { Outlet, Link } from "react-router-dom";
 import './profilePage.css'
 
 const Profile = () => {
@@ -44,10 +44,10 @@ const Profile = () => {
       <div className="profileContainer">
         <div className="options">
           <div className="followingAndFollower">
-            <Link to = {'following'} className="noOfFollowing">{userProfileData.following.length} Following</Link>
-            <Link to = {'followers'} className="noOfFollower">{userProfileData.followers.length} Followers</Link>
+            <p className="noOfFollowing">{userProfileData.following.length} Following</p>
+            <p className="noOfFollower">{userProfileData.followers.length} Followers</p>
           </div>
-          <Outlet context={{ userProfileData }} />
+          {/* <Outlet context={{ userProfileData }} /> */}
         </div>
         <div className="userProfileBio">
           <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />

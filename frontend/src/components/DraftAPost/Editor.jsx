@@ -3,7 +3,6 @@ import Header from '@editorjs/header';
 import Paragraph from '@editorjs/paragraph';
 import Code from '@editorjs/code';
 import Delimiter from '@editorjs/delimiter';
-import Quote from '@editorjs/quote';
 import { useEffect, useRef, useContext } from 'react';
 import { PublishStory } from './NewStoryPage';
 import { useLocation } from 'react-router-dom';
@@ -68,10 +67,7 @@ const Editor = () => {
         },
         delimiter: {
           class: Delimiter,
-        },
-        quote: {
-          class: Quote,
-        },
+        }
       },
       data: {
         blocks: [

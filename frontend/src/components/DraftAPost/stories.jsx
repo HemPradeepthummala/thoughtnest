@@ -44,7 +44,7 @@ const Draftstories = () => {
         <Link to='published' element={<PublishedStories/>} > Published</Link>
       </nav>
       <hr />
-      <Outlet context={{storiesData}} className='stories' />
+      <Outlet context={{storiesData}} className='stories'><DisplayDraftStories/></Outlet>
     </div>
   );
 };
