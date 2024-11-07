@@ -1,25 +1,22 @@
 import './NewStoryPage.css';
+import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-
+import LogoutPopUp from './LogoutpopUp';
 
 const ProfileDropDown = () => {
-  const isActiveFunction = (event) => event.isActive ? 'black' : 'grey';
-
+  
+  const [DisplayLogout, setDisplayLogout] = useState(false);
+  const isActiveFunction = (event) => event.isActive ?  'grey':'black';
+  const logout=()=>{
+    setDisplayLogout(true);
+  }
   return (
-    <>
+     <>
       <div className="profile-dropdown">
-        {/* <Link to={'/Write'}><p className='Abc'>Write</p></Link> */}
         <NavLink to={'/profile'} className={isActiveFunction} >Profile</NavLink>
-        {/* <p>Library</p> */}
         <NavLink to={'/stories'} className={isActiveFunction}>Stories</NavLink>
-        {/* <p>Stats</p>
-        <p>Settings</p>
-        <p>Refine recommendations</p>
-        <p>Manage publications</p>
-        <p>Help</p>
-        <p>Apply to the Partner Program</p>
-        <p>Become a member</p>
-        <p>Sign out</p> */}
+        <button onClick={logout}>Logout</button>
+         {DisplayLogout && <LogoutPopUp setLogout={setDisplayLogout}/>}
       </div>
     </>
   );
