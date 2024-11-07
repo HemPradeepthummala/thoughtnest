@@ -19,27 +19,40 @@
 }
 
 #welcomePageBody{
-  height: 50vh;
+  /* height: 50vh; */
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-direction: column;
+  gap: 10px;
 }
 
 #contentHeading{
   font-family: serif;
-  font-size: 5rem;
+  font-size: 7em;
+  padding: 50px;
 }
 
 button{
   cursor: pointer;
 }
 
-#footer{
+.footer{
   display: flex;
   justify-content: center;
   margin-top: 175px;
   padding: 10px;
   font-size: 20px;
   border-top: 1px solid;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+
+}
+
+#content {
+  font-size: 2em;
+  font-weight: 100px;
+  padding: 30px;
+  /* margin-bottom: 20px; */
 }

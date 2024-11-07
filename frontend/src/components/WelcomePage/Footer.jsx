@@ -1,6 +1,6 @@
 const Footer = () => {
   return (
-    <footer id='footer'>
+    <footer className='footer'>
         Help Status About Careers Press Blog Privacy Terms Text-to-speech Teams
     </footer>
   )
