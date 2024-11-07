@@ -37,7 +37,7 @@ function App() {
           <Route element={<LayoutWithNavBar />}>
             <Route path="displayStory/:storyId/:formStatus" element={<DisplayStory />} />
             <Route path="stories" element={<Stories />}>
-              <Route path="drafts" element={<DisplayDraftStories />} />
+              <Route index  element={<DisplayDraftStories />} />
               <Route path="published" element={<PublishedStories />} />
             </Route>
             <Route path="profile" element={<Profile />} />

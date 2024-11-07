@@ -48,7 +48,7 @@ const Draftstories = () => {
       
       <Header />
       <nav className="DraftStorynav">
-        <Link to='drafts' id='draftsHeading' element={<DisplayDraftStories/>} >Drafts</Link>
+        <Link to='' id='draftsHeading' element={<DisplayDraftStories/>} >Drafts</Link>
         <Link to='published' element={<PublishedStories/>} > Published</Link>
       </nav>
       <hr />
