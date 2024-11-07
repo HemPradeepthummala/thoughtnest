@@ -10,7 +10,7 @@ const DashBoardStory = ({ story }) => {
   const navigate = useNavigate();
 
   const handleOnClick = (story) => {
-    navigate(`/displayStory/${story.id}/${false}`);
+    navigate(`/displayStory/${story.id}`);
   };
 
   return (
