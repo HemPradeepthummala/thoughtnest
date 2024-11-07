@@ -26,11 +26,10 @@ const Publish = () => {
   }, [])
   if (storyData)
   {
-    navigate(`/displayStory/${storyData.id}/${true}`);
+    navigate(`/displayStory/${storyData.id}`,{state: {text:true}});
   }
   return (
     <>
-
     </>
   );
 }

@@ -9,7 +9,6 @@ import NavBar from './components/Home/NavBar';
 import DisplayStory from './components/Home/DisplayStory';
 import WelcomePage from './components/WelcomePage/WelcomePage';
 import Profile from './profile/profile';
-import Publish from './components/Publishing/publish';
 import ProfileImage from './customHooks/useProfile';
 import DisplayDraftStories from './components/DraftAPost/stories/Drafts';
 import PublishedStories from './components/DraftAPost/stories/Published';
@@ -35,13 +34,12 @@ function App() {
           <Route path="/" element={isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path="write" element={<NewStoryPage />} />
           <Route element={<LayoutWithNavBar />}>
-            <Route path="displayStory/:storyId/:formStatus" element={<DisplayStory />} />
+            <Route path="displayStory/:storyId" element={<DisplayStory />} />
             <Route path="stories" element={<Stories />}>
               <Route index  element={<DisplayDraftStories />} />
               <Route path="published" element={<PublishedStories />} />
             </Route>
             <Route path="profile" element={<Profile />} />
-            <Route path="publish" element={<Publish />} />
           </Route>
         </Routes>
       </BrowserRouter>

@@ -1,10 +1,12 @@
 import Profile from '../Home/Profile';
-import {  useContext } from 'react';
+import {  useContext,useState } from 'react';
 import { PublishStory } from './NewStoryPage';
-import { Link, useNavigate } from 'react-router-dom';
+import {  useNavigate } from 'react-router-dom';
+import Publish from './publish.jsx'
 
 const Header = () => {
   const { isSaved } = useContext(PublishStory);
+  const [click,setClick] = useState(false);
   const navigate=useNavigate();
   return (
     <div className="HeaderOfNewStoryPage">
@@ -13,7 +15,8 @@ const Header = () => {
         <p className='draftStatus'>Draft {isSaved}</p>
       </div>
       <div className='rightNavBar'>
-        <Link to={'/Publish'}><button className="publish" >Publish</button></Link>
+        <button className="publish" onClick={()=>setClick(true)}>Publish</button>
+        {click && <Publish />}
         {/* <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p> */}
         <Profile></Profile>
