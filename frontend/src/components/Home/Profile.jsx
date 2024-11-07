@@ -14,13 +14,13 @@ const Profile = () => {
   useEffect(() => {
     document.addEventListener('mousedown', handleClickOutside);
     return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('mouseup', handleClickOutside);
     };
   }, []);
   const { responseImage } = useContext(Data);
-  return <div onClick={() => setIsDisplayDropDown(!isDisplayDropDown)} className="profile">
+  return <div onClick={() => setIsDisplayDropDown(!isDisplayDropDown)} className="profile" ref={dropdownRef}>
     <img src={responseImage} alt="" className="profilePic" />
-    {isDisplayDropDown && (<div ref={dropdownRef}><ProfileDropDown /></div>)}
+    {isDisplayDropDown && (<div><ProfileDropDown /></div>)}
   </div>
 }
 
