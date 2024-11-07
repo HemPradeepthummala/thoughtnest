@@ -8,7 +8,7 @@ import PublishedStories from './stories/Published';
 const Header = () => {
   return (
     <header className="DraftStoryheader">
-      <h1>Your stories</h1>
+      <h1 className='yourStories'>Your stories</h1>
       <div className="buttons">
         {/* <Link to = {'/write'} className="write-button">Write a story</Link> */}
         {/* <Link to={''} className="import-button">Import a story</Link> */}
@@ -40,7 +40,7 @@ const Draftstories = () => {
     <div className="stories">
       <Header />
       <nav className="DraftStorynav">
-        <Link to='drafts' element={<DisplayDraftStories/>} >Drafts</Link>
+        <Link to='drafts' id='draftsHeading' element={<DisplayDraftStories/>} >Drafts</Link>
         <Link to='published' element={<PublishedStories/>} > Published</Link>
       </nav>
       <hr />

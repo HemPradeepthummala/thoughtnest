@@ -148,3 +148,29 @@
 .storiesHeading{
   font-size: 2em;
 }
+
+.story {
+  margin-left:66px;
+  padding: 12px;
+  border-bottom: 0.2px solid rgba(0, 0, 0, 0.1);
+}
+
+.stories {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.DraftStorynav {
+  font-size: 1.5em;
+}
+
+.yourStories {
+  font-size: 3em;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
