@@ -3,7 +3,8 @@
   flex-direction: column;
   height: fit-content;
   color: grey;
-  width: 70vw;
+  justify-content: center;
+  align-items: center;
 }
 
 .author {
@@ -14,15 +15,19 @@
 
 .storyTitle {
   color: black;
-  font-size: 18px;
+  font-size: 28px;
   font-weight: 700;
-  margin: 8px 0px;
+  /* margin: 8px 0px; */
+  margin-left: 15px;
 }
 
 .intro {
-  height: 40px;
+  height: 47px;
+  /* height: auto; */
   overflow: hidden;
-  margin: 8px 0px;
+  margin: 9px 0px;
+  margin: 10px;
+  font-size: 20px;
 }
 
 
@@ -30,13 +35,23 @@
 .Story {
   cursor: pointer;
   user-select: none;
-  margin: 5%;
-  border-bottom: 2px solid grey;
+  margin: 20px;
+  margin-bottom: 10px;
+  border-bottom: 0.2px solid rgba(0, 0, 0, 0.1);
+  /* box-shadow: rgba(0, 0, 0, 0.4) 0px 4px 12px; */
+  width: 60%;
+  /* height: 170px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* align-items: center; */
+  gap: 5px;
+
 }
 
 .displaystory {
   width: 60vw;
-  margin: auto;
+  /* margin: auto; */
   height: 800px;
 }
 
@@ -45,11 +60,35 @@
 }
 
 .storyContent{
-  margin-top: 10px;
+  /* margin-top: 10px; */
   font-size: 15px;
 }
 
 .authorData {
   display:flex;
   align-items:center;
+  /* margin-bottom: 5px; */
+}
+
+/* .authorDetails {
+  margin-left:15px ;
+} */
+
+.Date {
+  margin-left: 10px;
+}
+
+.author {
+  margin-left: 5px;
+  margin-top: 5px;
+}
+
+.profilePi{
+
+  margin: 3px 17px ;
+  width: 35px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  /* margin-top: 3px; */
+  /* margin-left: 2px; */
 }
