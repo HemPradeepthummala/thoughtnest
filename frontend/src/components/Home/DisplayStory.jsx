@@ -1,16 +1,15 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { AuthorData } from "./DashBoardStory";
-import DOMPurify from 'dompurify';
+import DOMParserReact from "dom-parser-react";
+
 
 
 const Content = ({ content }) => {
-   return content.map(contentData => <p key={content.index} className="storyContent">{contentData.data.text}</p>)
+   return content.map(contentData => <p key={content.index} className={`storycontent`}><DOMParserReact source={contentData.data.text}/></p>)
 }
 
 const Display = ({ story }) => {
-  console.log(DOMPurify.sanitize(story.content[0].data.text));
-
   return <div className="displaystory">
     <h1 className="storyTitle">{story.title}</h1>
     <AuthorData data={story} />

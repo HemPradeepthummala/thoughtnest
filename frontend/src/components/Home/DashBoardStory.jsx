@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import moment from 'moment';
+import DOMParserReact from 'dom-parser-react'
 
 export const getDate = (date) => {
   return moment(date).fromNow();
@@ -17,7 +18,7 @@ const DashBoardStory = ({ story }) => {
       <AuthorData data={story} />
       <h2 className="storyTitle">{story.title}</h2>
       {Array.isArray(story.content) && story.content.length > 0 ? (
-        <p className='intro'>{story.content[0].data.text}</p>
+        <p className='intro'><DOMParserReact source={story.content[0].data.text} /></p>
       ) : null}
       <h3 className="Date">{getDate(story.published_at)}</h3>
     </div>

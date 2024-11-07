@@ -2,16 +2,16 @@ import { Link, useNavigate } from "react-router-dom"
 import { getDate } from "../../Home/DashBoardStory"
 import DOMParserReact from "dom-parser-react";
 
-
-export const DisplayEmpty = ({ message }) => {
-  return (<h1>{message}</h1>)
-}
-export const DisplayDrafts = ({ stories, message }) => {
-
-  return (
-    stories.map(story => {
-      return (
-        <Link to={'/write'} state={story} key={story.id}>
+  export const DisplayEmpty = ({message}) => {
+    return (<h1>{message}</h1>)
+  }
+  
+  export const DisplayDrafts = ({stories,message}) => {
+    
+    return (
+      stories.map(story => {
+        return (
+          <Link to={'/write'} state={story} key={story.id}>
           <div className="story">
             <h3 className="storyTitle">{story.title || 'No Title'}</h3>
             {(story.content.length > 0) && <p className="intro"><DOMParserReact source={story.content[0].data.text} /></p>}
@@ -23,9 +23,9 @@ export const DisplayDrafts = ({ stories, message }) => {
   )
 };
 
-export const DisplayPublishedStories = ({ stories, message }) => {
+export const DisplayPublishedStories = ({stories,message}) => {
   const navigate = useNavigate();
-
+  
   return (
     stories.map(story => {
       return (
@@ -38,7 +38,3 @@ export const DisplayPublishedStories = ({ stories, message }) => {
     })
   )
 }
-
-
-
-// export default DisplayStories;
