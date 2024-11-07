@@ -30,7 +30,7 @@ const NavBar = () => {
               }
             ]
           }}>
-          <img className="writeImage" src="./src/assects/images/edit.png" />write</Link>
+          write</Link>
         < Profile />
       </div>
     </div>

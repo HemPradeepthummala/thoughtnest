@@ -4,7 +4,7 @@ import { DisplayEmpty, DisplayPublishedStories }  from "./DisplayStoriesDrafts";
 const PublishedStories = () => {
   const { storiesData } = useOutletContext();
   return (<>
-    {(storiesData.published)? <DisplayPublishedStories stories={storiesData.published} message='published on: '/>:<DisplayEmpty message='No Stories Published' />}
+    {(storiesData.published.length)? <DisplayPublishedStories stories={storiesData.published} message='published on: '/>:<DisplayEmpty message='No Stories Published' />}
   </>);
 }
 export default PublishedStories
