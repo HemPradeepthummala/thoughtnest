@@ -16,9 +16,9 @@
 .storyTitle {
   color: black;
   font-size: 28px;
-  font-weight: 700;
-
-  margin-left: 15px;
+  font-weight: 600;
+  margin: 10px 15px ;
+  /* margin-left: 15px; */
 }
 
 .intro {
@@ -42,25 +42,31 @@
   flex-direction: column;
   justify-content: center;
   padding: 5px;
-
 }
 
 .displaystory {
-  width: 60vw;
-  height: 800px;
+  margin-left: 18%;
+  margin-top: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 60%;
+  padding: 5px;
+  line-height: 25px;
+  gap: 4px;
+  cursor: pointer;
+  border-bottom: 0.2px solid rgba(0, 0, 0, 0.2);
 }
 
 .displaystory h1 {
   font-size: 2.5em;
 }
 
-.storyContent{
-  font-size: 15px;
-}
 
 .authorData {
   display:flex;
   align-items:center;
+  font-size: 1.1em;
 }
 
 
@@ -77,7 +83,13 @@
 .profilePi{
 
   margin: 3px 17px ;
-  width: 35px;
+  width: 45px;
   aspect-ratio: 1;
   border-radius: 50%;
+}
+
+.storyContent {
+  margin-left:1.7%;
+  margin-top: 1%;
+  font-size: 1em;
 }

@@ -36,6 +36,7 @@ const Profile = () => {
       fetchProfileData();
     }
   }, [userData]);
+
   if (!userProfileData) return null;
 
   return (
@@ -51,6 +52,7 @@ const Profile = () => {
         </div>
         <div className="userProfileBio">
           <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
+          <p>User Id : {userProfileData.id}</p>
           <h2>{userProfileData.username}</h2>
         </div>
       </div >
