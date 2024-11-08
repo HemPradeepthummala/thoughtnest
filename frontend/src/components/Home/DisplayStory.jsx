@@ -55,7 +55,7 @@ const Display = ({ story }) => {
       </svg>
     </div>
     {copy && <div className='message'>Link Copied!</div>}
-    <div onClick={() => setClick(true)}>
+    <div >
       <ResponseCount storyId={story.id} clicked={click} setClick={setClick}/>
     </div>
     {Array.isArray(story.content) && story.content.length > 0 && <Content content={story.content} />}

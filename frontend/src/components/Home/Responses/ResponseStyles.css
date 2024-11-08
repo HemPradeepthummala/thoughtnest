@@ -5,27 +5,25 @@
   margin-left: 15px;
 }
 
-.responsesContainer{
+.responsesContainer {
   position: fixed;
   right: 0;
   top: 0;
   right: 0;
   height: 100vh;
-  overflow: auto;
+  overflow-y: auto;
   width: 25vw;
   padding-left: 10px;
   background-color: white;
   z-index: 10;
 }
 
-
-
-.response img{
+.response img {
   height: 45px;
   border-radius: 50%;
 }
 
-.responseBackground{
+.responseBackground {
   position: fixed;
   top: 0;
   bottom: 0;
@@ -33,4 +31,50 @@
   left: 0;
   background-color: black;
   opacity: 0.2;
+}
+
+.response {
+  border-bottom: 2px solid rgb(237, 233, 233);
+  margin-bottom: 20px;
+}
+
+.wrongButton {
+  border: none;
+  color: grey;
+  background-color: white;
+}
+
+.wrongButton:hover {
+  color: black;
+  transition: all 1s;
+}
+
+.responderData {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.responderInfo {
+  margin-left: 10px;
+}
+
+.date {
+  font-size: 0.8em;
+  color: grey;
+}
+
+.responsesHeading{
+  font-family: sans-serif;
+}
+
+.responseHeader{
+  margin: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.username{
+  font-size: 15px;
+  font-family: sohne, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
