@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-// import { Outlet, Link } from "react-router-dom";
 import './profilePage.css'
+import {Outlet, NavLink } from "react-router-dom";
 
 const Profile = () => {
   const [userData, setUserData] = useState(null);
@@ -45,10 +45,10 @@ const Profile = () => {
       <div className="profileContainer">
         <div className="options">
           <div className="followingAndFollower">
-            <p className="noOfFollowing">{userProfileData.following.length} Following</p>
-            <p className="noOfFollower">{userProfileData.followers.length} Followers</p>
+            <NavLink to={'following'} className="noOfFollowing">{userProfileData.following.length} Following</NavLink>
+            <NavLink to={'followers'} className="noOfFollower">{userProfileData.followers.length} Followers</NavLink>
           </div>
-          {/* <Outlet context={{ userProfileData }} /> */}
+       <Outlet context={{ userProfileData }} /> 
         </div>
         <div className="userProfileBio">
           <h2>User Profile</h2>

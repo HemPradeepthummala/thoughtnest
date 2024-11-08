@@ -13,6 +13,8 @@ import ProfileImage from './customHooks/useProfile';
 import DisplayDraftStories from './components/DraftAPost/stories/Drafts';
 import PublishedStories from './components/DraftAPost/stories/Published';
 import LogoutPopUp from './components/DraftAPost/LogoutpopUp';
+import Followers from './profile/followers';
+import Following from'./profile/following';
 
 export const Data = createContext();
 
@@ -41,7 +43,10 @@ function App() {
               <Route index  element={<DisplayDraftStories />} />
               <Route path="published" element={<PublishedStories />} />
             </Route>
-            <Route path="profile" element={<Profile />} />
+            <Route path="profile/" element={<Profile />} >
+              <Route path='followers' element={<Followers/>}/>
+              <Route path='following' element={<Following/>}/>
+            </Route>
             <Route path ='logout' element={<LogoutPopUp/>}/>
           </Route>
         </Routes>
