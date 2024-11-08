@@ -5,7 +5,7 @@ const Follower = () => {
   const { userProfileData } = useOutletContext();
   return (
     <div className="follower">
-      {userProfileData.followers !== null ?  <p style={{color:'red'}}>No Followers!</p> :
+      {(userProfileData.followers !== null )? ( <p style={{color:'red'}}>No Followers!</p> ):(
       <ul>
         {userProfileData.followers.map((follower, index) => (
           <li key={index}>
@@ -13,7 +13,7 @@ const Follower = () => {
             <p>{follower.username}</p>
           </li>
         ))}
-      </ul>  }
+      </ul> ) }
     </div>
   )
 };
