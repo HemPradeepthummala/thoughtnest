@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import moment from 'moment';
 import DOMParserReact from 'dom-parser-react'
 import ResponseCount from "./Responses/ResponseCount";
@@ -16,7 +16,7 @@ const DashBoardStory = ({ story }) => {
 
 
   return (
-    <div className='Story' onClick={() => { handleOnClick(story) }}>
+    <div className='Story' onClick={() => { handleOnClick(story) }} >
       <AuthorData data={story} />
       <h2 className="storyTitle">{story.title}</h2>
       {Array.isArray(story.content) && story.content.length > 0 ? (
@@ -38,7 +38,7 @@ export const AuthorData = ({ data }) => {
   return (
     <div className='authorData'>
       <div className="authorDetails">
-      <img src={data.avatar_url || url} alt='' className="profilePi" />
+     <NavLink to={`/userProfile/${data.id}`}><img src={data.avatar_url || url} alt='' className="profilePi" /></NavLink>
         <h3 className="author">{data.author}</h3>
       </div>
     </div>
