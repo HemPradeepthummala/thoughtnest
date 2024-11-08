@@ -42,7 +42,7 @@ export const AuthorData = ({ data }) => {
   return (
     <div className='authorData authorflex'>
       <div className="authorDetails">
-     <NavLink to={`/userProfile/${data.id}`}><img src={data.avatar_url || url} alt='' className="profilePi" /></NavLink>
+     <NavLink to={`/userProfile/${data.authorId}`}><img src={data.avatar_url || url} alt='' className="profilePi" /></NavLink>
         <h3 className="author">{data.author}</h3>
       </div>
     </div>
