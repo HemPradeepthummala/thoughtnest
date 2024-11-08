@@ -19,7 +19,6 @@ import UserProfile from './components/Home/userProfile';
 
 export const Data = createContext();
 
-// Layout with NavBar
 const LayoutWithNavBar = () => (
   <>
     <NavBar />
