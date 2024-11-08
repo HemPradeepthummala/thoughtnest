@@ -1,0 +1,6 @@
+.responses {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: 15px;
+}

@@ -31,8 +31,6 @@
   font-size: 1.em;
 }
 
-
-
 .Story {
   cursor: pointer;
   user-select: none;
@@ -119,4 +117,10 @@
 
 .clapSection{
   display: flex;
+}
+
+.storyFooter{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
