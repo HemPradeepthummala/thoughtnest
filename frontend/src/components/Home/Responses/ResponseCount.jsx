@@ -29,6 +29,7 @@ const ResponseCount = ({ storyId, clicked, setClick }) => {
         </ViewResponses>
         <div className='responseBackground' onClick={() => setClick(false)}></div>
       </>}
+      
     </>
   )
 }
