@@ -37,7 +37,7 @@ function App() {
         <Routes>
           <Route path="/" element={isLoggedIn ? <Home /> : <WellcomePage />} />
           <Route path='/WellcomePage' element={<WellcomePage/>}/>
-          <Route path="userProfile/:storyId" element={<UserProfile />} />
+          <Route path="userProfile/:storyId" element={<><NavBar/><UserProfile /></>} />
           <Route path="write" element={<NewStoryPage />} />
           <Route element={<LayoutWithNavBar />}>
             <Route path="displayStory/:storyId" element={<DisplayStory />} />
