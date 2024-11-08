@@ -117,6 +117,7 @@
 
 .clapSection{
   display: flex;
+  align-items: center;
 }
 
 .storyFooter{
