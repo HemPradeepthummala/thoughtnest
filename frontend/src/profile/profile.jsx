@@ -52,7 +52,7 @@ const Profile = () => {
         </div>
         <div className="userProfileBio">
           <h2>User Profile</h2>
-          <img src={userProfileData.avatar_url} alt="Avatar" className="profileImage" />
+          <img src={userProfileData.avatar_url} alt="Avatar" className="userProfileImage" />
           <h3>{userProfileData.username}</h3>
         </div>
       </div >
