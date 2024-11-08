@@ -1,32 +1,35 @@
 import { getDate } from '../DashBoardStory';
+import { useState,useEffect } from 'react';
 
 const DisplayResponse = ({ response }) => {
-  console.log(response);
   return (
-    <div className='response'>
-      <div className='responderData'>
-        <img src={response.avatar_url} alt="user_image" />
-        <div className='responderInfo'>
-          <h3 className='username'>{response.username}</h3>
-          <h3 className='date'>{getDate(response.responded_at)}</h3>
+    <>
+      <div className='response'>
+        <div className='responderData'>
+          <img src={response.avatar_url} alt="user_image" />
+          <div className='responderInfo'>
+            <h3 className='username'>{response.username}</h3>
+            <h3 className='date'>{getDate(response.responded_at)}</h3>
+          </div>
         </div>
+        <p>{response.response}</p>
       </div>
-      <p>{response.response}</p>
-    </div>
+    </>
   )
 };
 
-const ViewResponses = ({ responses, setClick, responseCount }) => {
+const ViewResponses = ({ responses, setClick, responseCount, children }) => {
 
   return (
     <>
       <div className='responsesContainer'>
         <div className='responseHeader'>
-        <h2 className='responsesHeading'>Responses ({responseCount})</h2>
-        <button onClick={() => {setClick(false)}} className='wrongButton'>
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" strokeLinecap="round" d="m5 5 7 7m7 7-7-7m0 0 7-7m-7 7-7 7"></path></svg>
-        </button>
+          <h2 className='responsesHeading'>Responses ({responseCount})</h2>
+          <button onClick={() => { setClick(false) }} className='wrongButton'>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" strokeLinecap="round" d="m5 5 7 7m7 7-7-7m0 0 7-7m-7 7-7 7"></path></svg>
+          </button>
         </div>
+        {children}
         {
           responses.map((response, index) => {
             return (
@@ -39,6 +42,43 @@ const ViewResponses = ({ responses, setClick, responseCount }) => {
   )
 }
 
+export const WriteResponse = ({ storyId }) => {
+  const [responseData,setResponseData] = useState('');
+  const [post,setPost] = useState();
+  useEffect(()=>{
+    const postData = async () => {
+      console.log('called api fetch')
+      if(responseData==='') {
+        return null;
+      }
+      const responseobject = {
+        response:responseData
+      };
+      console.log(responseobject);
+      const responseFetch = await fetch(`http://localhost:8000/story/${storyId}/response`,
+        {
+          credentials:'include',
+          method:'POST',
+          headers:{
+            'accept':'application/json',
+            'content-type':'application/json'
+          },
+          body:JSON.stringify(responseobject)
+        })
+       console.log(await (await(responseFetch).json()))
+    }
+    postData();
+  },[post])
+  return (
+    <div className='writeResponseContainer'>
+      <textarea placeholder='Share Your thoughts'  value={responseData} onInput={(e)=>setResponseData(e.target.value)} />
+      <div className='resonseButtons'>
+        <button onClick={()=>{setResponseData('')}}>Clear</button>
+        <button onClick={ ()=>{setPost(true)}}>Respond</button>
+      </div>
+    </div>
+  )
+}
 
 
 export default ViewResponses;
