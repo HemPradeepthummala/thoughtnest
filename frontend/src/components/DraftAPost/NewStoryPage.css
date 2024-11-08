@@ -152,22 +152,37 @@
   flex-direction: column;
   cursor: pointer;
 }
-.logoutDetails{
-  height: 200px;
-  width: 200px;
-  display: contents;
-  z-index: 2000;
+
+.logoutDetails {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
 }
-.logoutContainer{
+
+.logoutContainer {
   display: flex;
   justify-content: center;
   align-items: center;
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 678;
-  cursor: pointer;
-  height: 100%;
-  width: 100%;
-  background-color: rgba(0, 0, 0,0.6);
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.logoutButtons{
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.logoutButtons button{
+  border: 1px solid #007bff;
+  padding: 3px;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
 }
