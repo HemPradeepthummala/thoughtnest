@@ -1,7 +1,13 @@
 import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
-import '../../profile/profilePage.css';
+import './Home.css';
 
+const UserStories=()=>{
+  return(
+  <>
+  </>
+  );
+}
 const UserProfile = () => {
   const { storyId } = useParams();
   const [userData, setUserData] = useState(null);
@@ -29,19 +35,20 @@ const UserProfile = () => {
     return <p>Loading...</p>;
   }
 
+  console.log(userData)
   return (
-    <>
+    <div className="userProfileData">
       <h2 id="userName">{userData.author}</h2>
       <div className="profileContainer">
-        <div className="options">
+        <div className="userStories">
+          <UserStories authorId={userData.authorId}/>
         </div>
         <div className="userProfileBio">
-          <h2>User Profile</h2>
           <img src={userData.avatar_url} alt="Avatar" className="userProfileImage" />
           <h3>{userData.author}</h3>
         </div>
       </div>
-    </>
+    </div>
   );
 };
 
