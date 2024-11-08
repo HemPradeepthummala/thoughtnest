@@ -25,11 +25,11 @@ const ResponseCount = ({ storyId, clicked, setClick }) => {
       </div>
       {clicked && <>
         <ViewResponses responseCount={responseCount} responses={response} setClick={setClick} >
-          <WriteResponse storyId={storyId} />
+          <WriteResponse storyId={storyId} setClicked={setClick}/>
         </ViewResponses>
         <div className='responseBackground' onClick={() => setClick(false)}></div>
       </>}
-      
+
     </>
   )
 }
