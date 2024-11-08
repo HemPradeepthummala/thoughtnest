@@ -26,7 +26,7 @@ const Display = ({ story }) => {
   const [clap, setClap] = useState({ isClapped: story.isClapped, clapsCount: story.clapsCount });
   const [emoji, setEmoji] = useState(clap.isClapped ? clapEmoji : unClapEmoji);
   const [click, setClick] = useState(false);
-  
+
   const handleClap = async() => {
     const response = await fetch(`http://localhost:8000/story/${story.id}/clap`, {
       method: 'PUT',
