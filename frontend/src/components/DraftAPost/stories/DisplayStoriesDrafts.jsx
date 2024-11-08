@@ -3,11 +3,11 @@ import { getDate } from "../../Home/DashBoardStory"
 import DOMParserReact from "dom-parser-react";
 
   export const DisplayEmpty = ({message}) => {
-    return (<h1>{message}</h1>)
+    return (<p className="noDrafts">{message}</p>)
   }
-  
+
   export const DisplayDrafts = ({stories,message}) => {
-    
+
     return (
       stories.map(story => {
         return (
@@ -25,7 +25,7 @@ import DOMParserReact from "dom-parser-react";
 
 export const DisplayPublishedStories = ({stories,message}) => {
   const navigate = useNavigate();
-  
+
   return (
     stories.map(story => {
       return (

@@ -120,7 +120,7 @@
   font-weight: 570;
 }
 .grey{
-  color: grey;
+  color: red;
 }
 
 .storiesHeading{
@@ -170,4 +170,10 @@
   height: 100%;
   width: 100%;
   background-color: rgba(0, 0, 0,0.6);
+}
+
+.noDrafts {
+  font-size: 1em;
+  margin-left: 88px;
+  margin-top: 30px;
 }

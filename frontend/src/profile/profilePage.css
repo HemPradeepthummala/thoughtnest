@@ -16,9 +16,16 @@ padding-left: 70px;
 padding-top: 5px;
 }
 
+.userProfileBio h3 {
+  padding: 20px;
+}
+
 .userProfileBio h2 {
+  margin-top: -45px;
+  margin-left: 5px;
   padding: 10px;
 }
+
 
 .userProfileBio p{
   padding: 10px;
