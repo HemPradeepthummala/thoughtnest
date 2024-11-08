@@ -1,6 +1,21 @@
-.responses {
+.responsesCount {
   display: flex;
   align-items: center;
   gap: 3px;
   margin-left: 15px;
+}
+
+.responsesContainer{
+  position: fixed;
+  right: 0;
+  top: 0;
+  height: 80vh;
+  width: 15vw;
+  padding-left: 10px;
+  background-color: white;
+}
+
+.response img{
+  height: 45px;
+  border-radius: 50%;
 }
