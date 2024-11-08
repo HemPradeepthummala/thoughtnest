@@ -5,7 +5,7 @@ import {  useNavigate } from 'react-router-dom';
 import Publish from './publish.jsx'
 
 const Header = () => {
-  const { isSaved } = useContext(PublishStory);
+  const { isSaved, saveDraft} = useContext(PublishStory);
   const [click,setClick] = useState(false);
   const navigate=useNavigate();
   return (
@@ -15,7 +15,7 @@ const Header = () => {
         <p className='draftStatus'>Draft {isSaved}</p>
       </div>
       <div className='rightNavBar'>
-        <button className="publish" onClick={()=>{console.log('called'); setClick(true)}}>Publish</button>
+        <button className="publish" onClick={()=>{saveDraft(true); setTimeout(()=>setClick(true),0)}}>Publish</button>
         {click && <Publish />}
         {/* <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p> */}

@@ -29,8 +29,8 @@ export const AuthorData = ({ data }) => {
   const url = `https://avatars.githubusercontent.com/u/${data.authorId}?v=4`;
   return (
     <div className='authorData'>
-      <img src={data.avatar_url || url} alt='' className="profilePi" />
       <div className="authorDetails">
+      <img src={data.avatar_url || url} alt='' className="profilePi" />
         <h3 className="author">{data.author}</h3>
       </div>
     </div>

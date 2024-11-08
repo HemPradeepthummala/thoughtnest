@@ -18,6 +18,7 @@ const DashBoard = () => {
 
     return (
         <div className="dashBoard">
+            <h4 className="forYou">For You</h4>
             {stories.map(story => {
                 return <DashBoardStory story={story} key={story.id} />;
             }

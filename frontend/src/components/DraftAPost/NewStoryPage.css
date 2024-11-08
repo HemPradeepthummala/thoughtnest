@@ -120,7 +120,7 @@
   font-weight: 570;
 }
 .grey{
-  color: grey;
+  color: red;
 }
 
 .storiesHeading{
@@ -185,4 +185,10 @@
   border-radius: 6px;
   background-color: #007bff;
   color: white;
+}
+
+.noDrafts {
+  font-size: 1em;
+  margin-left: 88px;
+  margin-top: 30px;
 }
