@@ -8,7 +8,7 @@ import { PublishStory } from './NewStoryPage';
 import { useLocation } from 'react-router-dom';
 
 const Editor = () => {
-  const { setStoryData, setIsSaved } = useContext(PublishStory);
+  const { setStoryData, setIsSaved, draft } = useContext(PublishStory);
   const location = useLocation();
   const data = {
     title: "",
@@ -97,9 +97,10 @@ const Editor = () => {
           },
           body: JSON.stringify(dataRef.current)
         });
+        dataRef.current='';
       }
     };
-  }, [setIsSaved]);
+  }, [draft]);
 
   return (
     <div id="editorjs" />

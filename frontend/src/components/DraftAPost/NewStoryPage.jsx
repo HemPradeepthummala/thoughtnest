@@ -8,10 +8,11 @@ export const PublishStory = createContext();
 const NewStoryPage = () => {
   const [isSaved, setIsSaved] = useState('');
   const [storyData, setStoryData] = useState();
+  const [draft,saveDraft] = useState();
 
   return (
     <>
-      <PublishStory.Provider value={{ storyData, setStoryData, isSaved, setIsSaved }} >
+      <PublishStory.Provider value={{ storyData, setStoryData, isSaved, setIsSaved, draft,saveDraft}} >
         <Header />
         <Editor />
       </PublishStory.Provider>

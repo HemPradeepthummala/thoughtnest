@@ -4,15 +4,13 @@ import { AuthorData } from "./DashBoardStory";
 import DOMParserReact from 'dom-parser-react';
 
 const Content = ({ content }) => {
-  console.log(content)
    return content.map(contentData => <div key={content.index} className={`storycontent ${contentData.type}`}>
     <DOMParserReact source={contentData.data.text||(contentData.type==='delimiter'&&'***')||(contentData.type==='code'&&`<pre><code class='code'>${contentData.data.code}</code></pre>`)}/>
     </div>)
 }
 
 const handleCopy = (setCopy,storyId) => {
-  console.log('called');
-  const url = `${window.location.origin}/displayStory/${storyId}/false`;
+  const url = `${window.location.origin}/displayStory/${storyId}`;
   navigator.clipboard.writeText(url)
   .then(()=>setCopy(true))
   .then(()=>setTimeout(() => {
