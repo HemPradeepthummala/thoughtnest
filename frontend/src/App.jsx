@@ -8,7 +8,7 @@ import Home from './components/Home/Home';
 import NavBar from './components/Home/NavBar';
 import DisplayStory from './components/Home/DisplayStory';
 import WellcomePage from './components/WelcomePage/WelcomePage';
-import Profile from './components/Home/Profile';
+import Profile from './components/profile/profile';
 import ProfileImage from './customHooks/useProfile';
 import DisplayDraftStories from './components/DraftAPost/stories/Drafts';
 import PublishedStories from './components/DraftAPost/stories/Published';
