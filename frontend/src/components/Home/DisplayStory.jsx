@@ -48,10 +48,6 @@ const Display = ({ story }) => {
       {copy && <div className='message'>Link Copied!</div>}
     </div>
     {Array.isArray(story.content) && story.content.length > 0 && <Content content={story.content} />}
-    {/* <div className="positionOfStory">
-      <ClapCount story={story} />
-      <ResponseCount storyId={story.id} clicked={click} setClick={setClick} />
-    </div> */}
   </div>
 }
 
