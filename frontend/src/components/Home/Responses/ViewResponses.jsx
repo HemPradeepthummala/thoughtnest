@@ -12,7 +12,7 @@ const DisplayResponse = ({ response }) => {
             <h3 className='date'>{getDate(response.responded_at)}</h3>
           </div>
         </div>
-        <p>{response.response}</p>
+        <p className='responseContent'>{response.response}</p>
       </div>
     </>
   )
@@ -74,10 +74,10 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
 
   return (
     <div className='writeResponseContainer'>
-      <textarea placeholder='Share Your thoughts' value={responseData} onInput={(e) => setResponseData(e.target.value)} />
-      <div className='resonseButtons'>
-        <button onClick={() => { setResponseData('') }}>Clear</button>
-        <button onClick={() => {
+      <textarea className='responseInput' placeholder='Share Your thoughts' value={responseData} onInput={(e) => setResponseData(e.target.value)} />
+      <div className='responseButtons'>
+        <button className='cancelButton' onClick={() => { setResponseData('') }}>Clear</button>
+        <button className='respondButton' onClick={() => {
           setPost(true)
           setClick(true)
         }}>Respond</button>
