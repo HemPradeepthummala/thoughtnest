@@ -7,10 +7,10 @@ import ResponseCount from "./Responses/ResponseCount";
 
 const Content = ({ content }) => {
   return content.map(contentData =>
-    // <div className="storyData">
-      <div key={content.index} className={`storycontent ${contentData.type}`}>
+    <div className="storyData" key={content.id}>
+      <div className={`storycontent ${contentData.type}`}>
         <DOMParserReact source={contentData.data.text || (contentData.type === 'delimiter' && '***') || (contentData.type === 'code' && `<pre><code class='code'>${contentData.data.code}</code></pre>`)} />
-      {/* </div> */}
+      </div>
     </div>
   )
 }
@@ -27,11 +27,11 @@ const handleCopy = (setCopy, storyId) => {
 const Display = ({ story }) => {
   const [copy, setCopy] = useState(false);
   const [click, setClick] = useState(false);
-
   return <div className="displaystory">
     <AuthorData data={story} />
     <h1 className="storyTitle">{story.title}</h1>
-    <div className='flexDataLink'>
+    {copy && <div className='message'>Link Copied!</div>}
+    <div >
       <div className="positionOfStory" >
         <ClapCount story={story} />
         <ResponseCount storyId={story.id} clicked={click} setClick={setClick} />

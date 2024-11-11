@@ -11,13 +11,15 @@ const ResponseCount = ({ storyId, clicked, setClick }) => {
     const fetchAPI = async () => {
       const response = await fetch(`http://localhost:8000/story/${storyId}/responses`);
       const data = await response.json();
-      // console.log(data.story);
+      console.log(data);
       setResponse(data.responses);
       setResponseCount(data.story.responsesCount);
       // setClapsCount(data.story.clapsCount)
     }
     fetchAPI();
-  }, []);
+    console.log(responseCount);
+    console.log(response);
+  }, [clicked]);
 
 
   return (
@@ -28,7 +30,7 @@ const ResponseCount = ({ storyId, clicked, setClick }) => {
       </div>
       {clicked && <>
         <ViewResponses responseCount={responseCount} responses={response} setClick={setClick} >
-          <WriteResponse storyId={storyId} setClicked={setClick} />
+          <WriteResponse storyId={storyId} setClick={setClick} clicked={clicked} />
         </ViewResponses>
         <div className='responseBackground' onClick={() => setClick(false)}></div>
       </>}
