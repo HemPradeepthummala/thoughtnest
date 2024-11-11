@@ -43,8 +43,8 @@ const UserProfile = () => {
         <div className="storiesList">
           {userData.stories.map((story) => (
            <div key={story.id} onClick={() => { handleOnClick(story) }} className="storyItem">
-           <h3 className="storyTitle">{story.title}</h3>
-              <div className="storyBody">
+           <h3 className="userStoryTitle">{story.title}</h3>
+              <div className="userStoryBody">
                 {story.content.map((contentBlock) => (
                   <p key={contentBlock.id} dangerouslySetInnerHTML={{ __html: contentBlock.data.text }}></p>
                 ))}
