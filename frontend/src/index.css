@@ -1,3 +1,6 @@
+*{
+  font-family:'Times-New-Roman';
+}
 .container {
   display: inline;
   margin: 0;
@@ -5,5 +8,6 @@
 }
 
 body{
-  font-family: sans-serif;
+  background-color: white;
 }
+

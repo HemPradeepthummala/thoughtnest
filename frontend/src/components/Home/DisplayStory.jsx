@@ -6,15 +6,16 @@ import ClapCount from "./clapFeature/clapCount";
 import ResponseCount from "./Responses/ResponseCount";
 
 const Content = ({ content }) => {
+  // console.log(content)
   return content.map(contentData =>
     <div className="storyData" key={content.id}>
       <div className={`storycontent ${contentData.type}`}>
         <DOMParserReact source={
           (contentData.type === 'header' && `<h${contentData.data.level}>${contentData.data.text}</h${contentData.data.level}>`) ||
-          (contentData.type === 'delimiter' && '***') || 
-          (contentData.type === 'code' && `<pre><code class='code'>${contentData.data.code}</code></pre>`) ||
+          (contentData.type === 'delimiter' && `<p class=delimiter>***</p>`) || 
+          (contentData.type === 'code' && `<pre class=codeBlock><code>${contentData.data.code}</code></pre>`) ||
           contentData.data.text 
-          } />
+        } />
       </div>
     </div>
   )
@@ -48,10 +49,6 @@ const Display = ({ story }) => {
       {copy && <div className='message'>Link Copied!</div>}
     </div>
     {Array.isArray(story.content) && story.content.length > 0 && <Content content={story.content} />}
-    <div className="positionOfStory">
-      <ClapCount story={story} />
-      <ResponseCount storyId={story.id} clicked={click} setClick={setClick} />
-    </div>
   </div>
 }
 

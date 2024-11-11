@@ -2,10 +2,11 @@
   display: grid;
   grid-template-columns: 1.5fr 1fr;
   margin: 0px;
+  color: black;
 }
 
 .userProfileImage {
-  height: 160px;
+  height: 30vh;
   aspect-ratio: 1px;
   border-radius: 50%;
 }
@@ -20,10 +21,13 @@ padding-top: 5px;
   padding: 20px;
 }
 
-.userProfileBio h2 {
-  margin-top: -30px;
-  margin-left: 5px;
+
+#profile {
   padding: 10px;
+  position: absolute;
+  top: 130px;
+  right: 370px;
+  font-size:2em;
 }
 .profileImage{
   height: 40px;
@@ -34,6 +38,11 @@ padding-top: 5px;
 
 .userProfileBio p{
   padding: 10px;
+}
+
+.userProfileBio img{
+  padding: 10px;
+  margin-top: 5px;
 }
 
 .options{
@@ -83,8 +92,11 @@ li p {
 }
 
 #userName {
-  margin-left: 90px;
-  margin-top: 40px;
+  padding: 20px;
+  position: relative;
+  top: 30px;
+  left: 70px;
+  color: black;
 }
 
 
