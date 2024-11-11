@@ -6,7 +6,7 @@
 }
 
 .userProfileImage {
-  height: 160px;
+  height: 30vh;
   aspect-ratio: 1px;
   border-radius: 50%;
 }
@@ -26,7 +26,8 @@ padding-top: 5px;
   padding: 10px;
   position: absolute;
   top: 130px;
-  right: 410px;
+  right: 370px;
+  font-size:2em;
 }
 .profileImage{
   height: 40px;
