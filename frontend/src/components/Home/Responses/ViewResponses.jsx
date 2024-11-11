@@ -55,7 +55,7 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
       const responseobject = {
         response: responseData
       };
-      const responseFetch = await fetch(`http://localhost:8000/story/${storyId}/response`,
+      await fetch(`http://localhost:8000/story/${storyId}/response`,
         {
           credentials: 'include',
           method: 'POST',
@@ -65,7 +65,6 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
           },
           body: JSON.stringify(responseobject)
         })
-      console.log(responseFetch);
       setResponseData('');
       setClick(1);
     }

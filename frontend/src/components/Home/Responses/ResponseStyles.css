@@ -11,7 +11,8 @@
   top: 0;
   right: 0;
   height: 100vh;
-  overflow-y: auto;
+  overflow-y: scroll;
+  scroll-behavior: smooth;
   width: 25vw;
   padding-left: 10px;
   background-color: white;
@@ -87,7 +88,7 @@
 .noResponsesFound {
   display: flex;
   width: 100%;
-  height: 100%;
+  height: 50%;
   justify-content: center;
   align-items: center;
   color: grey;

@@ -135,13 +135,14 @@ body {
 
 .storyItem {
   padding: 10px;
-  background-color: #fff;
-  border-bottom: 1px solid rgb(143, 139, 139);
+  /* background-color: ; */
+  /* border-bottom: 1px solid rgb(143, 139, 139); */
 }
 
 .userStoryTitle {
   font-size: 1.4em;
-  color: rgb(94, 94, 254);
+  /* color: rgb(94, 94, 254); */
+  
   margin-bottom: 10px;
 }
 
