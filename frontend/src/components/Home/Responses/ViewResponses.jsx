@@ -12,7 +12,7 @@ const DisplayResponse = ({ response }) => {
             <h3 className='date'>{getDate(response.responded_at)}</h3>
           </div>
         </div>
-        <p>{response.response}</p>
+        <p className='responseContent'>{response.response}</p>
       </div>
     </>
   )
@@ -55,7 +55,7 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
       const responseobject = {
         response: responseData
       };
-      const responseFetch = await fetch(`http://localhost:8000/story/${storyId}/response`,
+      await fetch(`http://localhost:8000/story/${storyId}/response`,
         {
           credentials: 'include',
           method: 'POST',
@@ -65,7 +65,6 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
           },
           body: JSON.stringify(responseobject)
         })
-      console.log(responseFetch);
       setResponseData('');
       setClick(1);
     }
@@ -74,10 +73,10 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
 
   return (
     <div className='writeResponseContainer'>
-      <textarea placeholder='Share Your thoughts' value={responseData} onInput={(e) => setResponseData(e.target.value)} />
-      <div className='resonseButtons'>
-        <button onClick={() => { setResponseData('') }}>Clear</button>
-        <button onClick={() => {
+      <textarea className='responseInput' placeholder='Share Your thoughts' value={responseData} onInput={(e) => setResponseData(e.target.value)} />
+      <div className='responseButtons'>
+        <button className='cancelButton' onClick={() => { setResponseData('') }}>Clear</button>
+        <button className='respondButton' onClick={() => {
           setPost(true)
           setClick(true)
         }}>Respond</button>

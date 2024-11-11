@@ -135,8 +135,8 @@ body {
 
 .storyItem {
   padding: 10px;
-  background-color: #fff;
-  border-bottom: 1px solid rgb(143, 139, 139);
+  /* background-color: ; */
+  /* border-bottom: 1px solid rgb(143, 139, 139); */
 }
 
 .userStoryTitle {

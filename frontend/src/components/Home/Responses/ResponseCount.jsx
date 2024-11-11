@@ -11,14 +11,11 @@ const ResponseCount = ({ storyId, clicked, setClick }) => {
     const fetchAPI = async () => {
       const response = await fetch(`http://localhost:8000/story/${storyId}/responses`);
       const data = await response.json();
-      console.log(data);
       setResponse(data.responses);
       setResponseCount(data.story.responsesCount);
       // setClapsCount(data.story.clapsCount)
     }
     fetchAPI();
-    console.log(responseCount);
-    console.log(response);
   }, [clicked]);
 
 

@@ -9,7 +9,12 @@ const Content = ({ content }) => {
   return content.map(contentData =>
     <div className="storyData" key={content.id}>
       <div className={`storycontent ${contentData.type}`}>
-        <DOMParserReact source={contentData.data.text || (contentData.type === 'delimiter' && '***') || (contentData.type === 'code' && `<pre><code class='code'>${contentData.data.code}</code></pre>`)} />
+        <DOMParserReact source={
+          (contentData.type === 'header' && `<h${contentData.data.level}>${contentData.data.text}</h${contentData.data.level}>`) ||
+          (contentData.type === 'delimiter' && '***') || 
+          (contentData.type === 'code' && `<pre><code class='code'>${contentData.data.code}</code></pre>`) ||
+          contentData.data.text 
+          } />
       </div>
     </div>
   )

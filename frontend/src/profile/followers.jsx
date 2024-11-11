@@ -6,7 +6,7 @@ const Follower = () => {
   const { userProfileData } = useOutletContext();
   return (
     <div className="follower">
-      {(userProfileData.followers.length === 0 )? ( <p style={{color:'red'}}>No Followers!</p> ):(
+      {(userProfileData.followers.length === 0 )? ( <p style={{color:'red'}}>0 Followers!</p> ):(
       <ul>
         {userProfileData.followers.map((follower, index) => (
           <NavLink to={`/userProfile/${follower.id}` } key={index}><li>
