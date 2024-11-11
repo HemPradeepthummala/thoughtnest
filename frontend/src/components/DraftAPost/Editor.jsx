@@ -45,6 +45,7 @@ const Editor = () => {
         };
         dataRef.current = updatedData;
       });
+      
     };
     const newEditor = new EditorJS({
       holder: 'editorjs',
@@ -88,6 +89,10 @@ const Editor = () => {
 
     return async () => {
       if (dataRef.current.title !== '' || dataRef.current.content.length > 0) {
+        if (dataRef.current.title === '') {
+          dataRef.current.title = 'untitled'
+        }
+        
         await fetch('http://localhost:8000/story', {
           method: 'PUT',
           credentials: 'include',

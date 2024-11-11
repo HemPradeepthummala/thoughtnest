@@ -8,13 +8,13 @@ import Home from './components/Home/Home';
 import NavBar from './components/Home/NavBar';
 import DisplayStory from './components/Home/DisplayStory';
 import WellcomePage from './components/WelcomePage/WelcomePage';
-import Profile from './profile/profile';
+import Profile from './components/profile/profile';
 import ProfileImage from './customHooks/useProfile';
 import DisplayDraftStories from './components/DraftAPost/stories/Drafts';
 import PublishedStories from './components/DraftAPost/stories/Published';
 import LogoutPopUp from './components/DraftAPost/LogoutpopUp';
-import Followers from './profile/followers';
-import Following from'./profile/following';
+import Follower from './components/profile/followers';
+import Following from './components/profile/following';
 import UserProfile from './components/Home/userProfile';
 
 export const Data = createContext();
@@ -45,7 +45,7 @@ function App() {
               <Route path="published" element={<PublishedStories />} />
             </Route>
             <Route path="profile/" element={<Profile />} >
-              <Route path='followers' element={<Followers/>}/>
+              <Route path='followers' element={<Follower/>}/>
               <Route path='following' element={<Following/>}/>
             </Route>
             <Route path ='logout' element={<LogoutPopUp/>}/>
