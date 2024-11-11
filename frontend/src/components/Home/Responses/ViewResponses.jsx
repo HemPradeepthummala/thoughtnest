@@ -42,12 +42,11 @@ const ViewResponses = ({ responses, setClick, responseCount, children }) => {
   )
 }
 
-export const WriteResponse = ({ storyId }) => {
+export const WriteResponse = ({ storyId, setClick }) => {
   const [responseData,setResponseData] = useState('');
   const [post,setPost] = useState();
   useEffect(()=>{
     const postData = async () => {
-      console.log('called api fetch')
       if(responseData==='') {
         return null;
       }
@@ -65,7 +64,8 @@ export const WriteResponse = ({ storyId }) => {
           },
           body:JSON.stringify(responseobject)
         })
-       console.log(await (await(responseFetch).json()))
+        console.log(responseFetch);
+        setClick(false);
     }
     postData();
   },[post])

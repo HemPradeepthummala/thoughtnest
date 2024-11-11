@@ -7,10 +7,10 @@ import ResponseCount from "./Responses/ResponseCount";
 
 const Content = ({ content }) => {
   return content.map(contentData =>
-    <div className="storyData">
+    // <div className="storyData">
       <div key={content.index} className={`storycontent ${contentData.type}`}>
         <DOMParserReact source={contentData.data.text || (contentData.type === 'delimiter' && '***') || (contentData.type === 'code' && `<pre><code class='code'>${contentData.data.code}</code></pre>`)} />
-      </div>
+      {/* </div> */}
     </div>
   )
 }
