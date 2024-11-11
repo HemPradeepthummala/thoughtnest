@@ -41,11 +41,11 @@ export const AuthorData = ({ data }) => {
   const url = `https://avatars.githubusercontent.com/u/${data.authorId}?v=4`;
   return (
     <div className='authorData authorflex'>
-      <div className="authorDetails">
-     <NavLink to={`/userProfile/${data.authorId}`}><img src={data.avatar_url || url} alt='' className="profilePi" /></NavLink>
+      <NavLink to={`/userProfile/${data.authorId}`} className="authorDetails">
+        <img src={data.avatar_url || url} alt='' className="profilePi" />
         <h3 className="author">{data.author}</h3>
+      </NavLink>
       </div>
-    </div>
   );
 };
 
