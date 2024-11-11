@@ -20,6 +20,7 @@
   margin: 10px 15px ;
   /* margin-left: 15px; */
   font-weight: 400;
+  /* margin-left: -8px; */
 }
 
 .intro {
@@ -52,7 +53,7 @@
   justify-content: center;
   width: 60%;
   padding: 5px;
-  line-height: 25px;
+  line-height: 23px;
   gap: 4px;
   cursor: pointer;
   border-bottom: 0.2px solid rgba(0, 0, 0, 0.2);
@@ -104,11 +105,13 @@
   border-radius: 50%;
 }
 
-.storyContent {
-  margin-left:1.7%;
-  margin-top: 1%;
+.storyData {
+  margin-left:2%;
+   /* margin-top: 1%; */
   font-size: 1em;
+  user-select: none;
 }
+
 
 .authorDetails {
   display: flex;
@@ -118,10 +121,37 @@
 .clapSection{
   display: flex;
   align-items: center;
+  margin-top:6px ;
+}
+
+.clapSection h3 {
+  margin-top: -5px;
 }
 
 .storyFooter{
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+
+.positionOfStory {
+  display: flex;
+  justify-content: start;
+  gap: 20px;
+  margin-left: 15px;
+}
+
+.svgCopyLink {
+  margin-top: 8px;
+}
+
+.clap:hover{
+  transform: scale(1.1);
+}
+
+.storyFooter{
+  display: flex;
+  justify-content: start;
+  align-items: center;
 }
