@@ -45,9 +45,9 @@ const UserProfile = () => {
            <div key={index} onClick={() => { handleOnClick(story) }} className="storyItem">
            <h3 className="userStoryTitle">{story.title}</h3>
               <div className="userStoryBody">
-                {/* {story.content.map((contentBlock, index) => ( */}
-                  <p dangerouslySetInnerHTML={{ __html: story.content[0].data.text }}></p>
-                {/* ))} */}
+              {story.content.map((contentBlock, index) => (
+                  <p key={index} dangerouslySetInnerHTML={{ __html: contentBlock.data.text }}></p>
+               ))}
               </div>
               <p className="storyTimestamp">Published on: {moment(story.published_at).format('MMMM Do YYYY, h:mm:ss a')}</p>
             </div>
