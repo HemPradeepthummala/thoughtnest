@@ -13,20 +13,6 @@
 
 }
 
-/* .searchBox {
-  border-radius: 30px;
-  padding: 5px;
-  display: flex;
-  margin-left: 30px;
-  background-color: #f8f8f8;
-} */
-
-/* #searchBoxInput{
-  background-color: #f8f8f8;
-  outline: none;
-  border: none;
-} */
-
 .profilePic {
   height: 50px;
   aspect-ratio: 1;
@@ -108,3 +94,69 @@
   font-size: 2.5em;
   margin-top: 6px;
 }
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+.profileWrapper {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.profileHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profileAvatar {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  margin-right: 20px;
+  border: 2px solid #4a90e2;
+}
+
+.profileUsername {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #333;
+}
+
+.storiesList {
+  display: grid;
+  gap: 20px;
+}
+
+.storyItem {
+  padding: 10px;
+  background-color: #fff;
+  border-bottom: 1px solid rgb(143, 139, 139);
+}
+
+.userStoryTitle {
+  font-size: 1.4em;
+  color: rgb(94, 94, 254);
+  margin-bottom: 10px;
+}
+
+.userStoryBody p {
+  padding-left: 20px;
+  line-height: 1.6;
+  color: #555;
+  height: 30px;
+  overflow: hidden;
+}
+
+.storyTimestamp {
+  font-size: 0.9em;
+  color: #888;
+  margin-top: 15px;
+  text-align: right;
+}
+

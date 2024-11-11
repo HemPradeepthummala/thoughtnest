@@ -1,4 +1,5 @@
 import { useOutletContext } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 
 
@@ -10,10 +11,11 @@ const Following = () => {
       {(userProfileData.following.length === 0) ?(<p style={{color:'red'}}>0 Following!</p> ):
       (<ul>
         {userProfileData.following.map((follow, index) => (
-          <li key={index}>
+          <NavLink to={`/userProfile/${follow.id}`} key={index}><li>
             <img src={follow.avatar_url} alt={follow.username} className="profileImage" />
             <p>{follow.username}</p>
           </li>
+          </NavLink>
         ))}
       </ul> ) }
     </div>
