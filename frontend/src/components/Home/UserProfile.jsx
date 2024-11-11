@@ -41,12 +41,12 @@ const UserProfile = () => {
       </div>
       <div className="profileContent">
         <div className="storiesList">
-          {userData.stories.map((story) => (
-           <div key={story.id} onClick={() => { handleOnClick(story) }} className="storyItem">
+          {userData.stories.map((story, index) => (
+           <div key={index} onClick={() => { handleOnClick(story) }} className="storyItem">
            <h3 className="userStoryTitle">{story.title}</h3>
               <div className="userStoryBody">
-                {story.content.map((contentBlock) => (
-                  <p key={contentBlock.id} dangerouslySetInnerHTML={{ __html: contentBlock.data.text }}></p>
+                {story.content.map((contentBlock, index) => (
+                  <p key={index} dangerouslySetInnerHTML={{ __html: contentBlock.data.text }}></p>
                 ))}
               </div>
               <p className="storyTimestamp">Published on: {moment(story.published_at).format('MMMM Do YYYY, h:mm:ss a')}</p>
