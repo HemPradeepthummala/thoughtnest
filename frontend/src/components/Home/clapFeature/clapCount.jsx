@@ -22,7 +22,7 @@ const ClapCount = ({ story }) => {
   };
   const [message, setMessage] = useState(null);
   const displayMessage = () => {
-    setMessage(<div className="message">you can't clap on your own story</div>);
+    setMessage(<div className="message">you can&apos; t clap on your own story</div>);
     setTimeout(() => {
       setMessage(null);
     }, 3000)
