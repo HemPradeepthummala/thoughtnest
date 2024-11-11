@@ -27,7 +27,7 @@ const Display = ({ story }) => {
   const [emoji, setEmoji] = useState(clap.isClapped ? clapEmoji : unClapEmoji);
   const [click, setClick] = useState(false);
 
-  const handleClap = async() => {
+  const handleClap = async () => {
     const response = await fetch(`http://localhost:8000/story/${story.id}/clap`, {
       method: 'PUT',
       credentials: 'include',
@@ -39,7 +39,7 @@ const Display = ({ story }) => {
       const clapData = await (response).json();
       setClap(clapData);
     }
-    setEmoji(clap.isClapped ? unClapEmoji : clapEmoji );
+    setEmoji(clap.isClapped ? unClapEmoji : clapEmoji);
   }
 
   return <div className="displaystory">
@@ -53,7 +53,7 @@ const Display = ({ story }) => {
     </div>
     {copy && <div className='message'>Link Copied!</div>}
     <div >
-      <ResponseCount storyId={story.id} clicked={click} setClick={setClick}/>
+      <ResponseCount storyId={story.id} clicked={click} setClick={setClick} />
     </div>
     {Array.isArray(story.content) && story.content.length > 0 && <Content content={story.content} />}
     <div className="clapSection">

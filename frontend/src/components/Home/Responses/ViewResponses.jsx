@@ -1,5 +1,5 @@
 import { getDate } from '../DashBoardStory';
-import { useState,useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 const DisplayResponse = ({ response }) => {
   return (
@@ -42,39 +42,42 @@ const ViewResponses = ({ responses, setClick, responseCount, children }) => {
   )
 }
 
-export const WriteResponse = ({ storyId, setClick }) => {
-  const [responseData,setResponseData] = useState('');
-  const [post,setPost] = useState();
-  useEffect(()=>{
+export const WriteResponse = ({ storyId, setClick, clicked }) => {
+  const [responseData, setResponseData] = useState('');
+  const [post, setPost] = useState();
+  useEffect(() => {
     const postData = async () => {
-      if(responseData==='') {
+      if (responseData === '') {
         return null;
       }
       const responseobject = {
-        response:responseData
+        response: responseData
       };
-      console.log(responseobject);
       const responseFetch = await fetch(`http://localhost:8000/story/${storyId}/response`,
         {
-          credentials:'include',
-          method:'POST',
-          headers:{
-            'accept':'application/json',
-            'content-type':'application/json'
+          credentials: 'include',
+          method: 'POST',
+          headers: {
+            'accept': 'application/json',
+            'content-type': 'application/json'
           },
-          body:JSON.stringify(responseobject)
+          body: JSON.stringify(responseobject)
         })
-        console.log(responseFetch);
-        setClick(false);
+      console.log(responseFetch);
+      setResponseData('');
+      setClick(1);
     }
     postData();
-  },[post])
+  }, [post, clicked])
   return (
     <div className='writeResponseContainer'>
-      <textarea placeholder='Share Your thoughts'  value={responseData} onInput={(e)=>setResponseData(e.target.value)} />
+      <textarea placeholder='Share Your thoughts' value={responseData} onInput={(e) => setResponseData(e.target.value)} />
       <div className='resonseButtons'>
-        <button onClick={()=>{setResponseData('')}}>Clear</button>
-        <button onClick={ ()=>{setPost(true)}}>Respond</button>
+        <button onClick={() => { setResponseData('') }}>Clear</button>
+        <button onClick={() => {
+          setPost(true)
+          setClick(true)
+        }}>Respond</button>
       </div>
     </div>
   )
