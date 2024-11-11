@@ -15,7 +15,8 @@
   padding: 10px 15px;
   background-color: black;
   color: white;
-  border-radius: 5px;
+  border-radius: 25px;
+  border: 1px solid white;
 }
 
 #welcomePageBody{
@@ -55,4 +56,18 @@ button{
   font-weight: 100px;
   padding: 30px;
   /* margin-bottom: 20px; */
+}
+
+.loginUsingGithub{
+  margin-right: 40px;
+  padding: 10px 15px;
+  background-color: black;
+  color: white;
+  border-radius: 40px;
+  font-size: 25px;
+  border: 2px solid black;
+}
+
+.loginUsingGithub button , #loginUsingGithub button{
+  border:none;
 }

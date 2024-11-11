@@ -5,7 +5,7 @@ const Authentication = () => {
   return (
     <>
       <div id="authentication">
-        <a href={`https://github.com/login/oauth/authorize?client_id=${clientId}`}><button id="loginUsingGithub">Login using Github</button></a>
+        <a href={`https://github.com/login/oauth/authorize?client_id=${clientId}`}><button className="loginUsingGithub">Login using Github</button></a>
       </div>
     </>
   )
