@@ -48,7 +48,7 @@ const Profile = () => {
             <NavLink to={'following'} className="noOfFollowing">{userProfileData.following.length} Following</NavLink>
             <NavLink to={'followers'} className="noOfFollower">{userProfileData.followers.length} Followers</NavLink>
           </div>
-       <Outlet context={{ userProfileData }} /> 
+       <Outlet context={{ userProfileData }} />
         </div>
         <div className="userProfileBio">
           <h2>User Profile</h2>
