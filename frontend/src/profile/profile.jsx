@@ -51,7 +51,7 @@ const Profile = () => {
        <Outlet context={{ userProfileData }} />
         </div>
         <div className="userProfileBio">
-          <h2>User Profile</h2>
+          <h2 id="profile">Profile</h2>
           <img src={userProfileData.avatar_url} alt="Avatar" className="userProfileImage" />
           <h3>{userProfileData.username}</h3>
         </div>

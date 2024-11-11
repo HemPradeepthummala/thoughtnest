@@ -11,9 +11,9 @@ const Content = ({ content }) => {
       <div className={`storycontent ${contentData.type}`}>
         <DOMParserReact source={
           (contentData.type === 'header' && `<h${contentData.data.level}>${contentData.data.text}</h${contentData.data.level}>`) ||
-          (contentData.type === 'delimiter' && '***') || 
+          (contentData.type === 'delimiter' && '***') ||
           (contentData.type === 'code' && `<pre><code class='code'>${contentData.data.code}</code></pre>`) ||
-          contentData.data.text 
+          contentData.data.text
           } />
       </div>
     </div>
@@ -48,10 +48,10 @@ const Display = ({ story }) => {
       {copy && <div className='message'>Link Copied!</div>}
     </div>
     {Array.isArray(story.content) && story.content.length > 0 && <Content content={story.content} />}
-    <div className="positionOfStory">
+    {/* <div className="positionOfStory">
       <ClapCount story={story} />
       <ResponseCount storyId={story.id} clicked={click} setClick={setClick} />
-    </div>
+    </div> */}
   </div>
 }
 
