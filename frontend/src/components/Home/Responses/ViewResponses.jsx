@@ -31,11 +31,13 @@ const ViewResponses = ({ responses, setClick, responseCount, children }) => {
         </div>
         {children}
         {
-          responses.map((response, index) => {
-            return (
-              <DisplayResponse response={response} key={index} />
-            )
-          })
+          responses.length < 1 ?
+            <h2 className='noResponsesFound'>Be the first to respond :)</h2> :
+            responses.map((response, index) => {
+              return (
+                <DisplayResponse response={response} key={index} />
+              )
+            })
         }
       </div>
     </>
@@ -69,6 +71,7 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
     }
     postData();
   }, [post, clicked])
+
   return (
     <div className='writeResponseContainer'>
       <textarea placeholder='Share Your thoughts' value={responseData} onInput={(e) => setResponseData(e.target.value)} />
