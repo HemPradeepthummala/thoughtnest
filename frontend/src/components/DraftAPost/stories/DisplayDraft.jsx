@@ -2,9 +2,11 @@ import { useState } from "react";
 import DOMParserReact from "dom-parser-react";
 import { getDate } from "../../Home/DashBoardStory"
 import { Link } from "react-router-dom";
+import DeletePopUp from "./DeletePopUp";
 
 const DisplayDraft = ({ story, message }) => {
   const [displayPopUp, setDisplayPopUp] = useState(false);
+  const [deleteButton, setDeleteButton] = useState(false);
   return (
     <div className="story" >
       <h3 className="storyTitle">{story.title || 'No Title'}</h3>
@@ -19,12 +21,14 @@ const DisplayDraft = ({ story, message }) => {
               <Link to={'/write'} state={story} >
                 <p>Edit Draft</p>
               </Link>
-              <p className="deleteButton">Delete Draft</p>
+              <p className="deleteButton" onClick={()=>setDeleteButton(true)}>Delete Draft</p>
             </div>
           }
         </div>
       </div>
+      { deleteButton && <DeletePopUp storyId={story.id} setDeleteButton={setDeleteButton}/>}
     </div>
+
   )
 };
 
