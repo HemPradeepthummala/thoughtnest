@@ -1,9 +1,11 @@
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 const DeletePopUp = ({ storyId, setDeleteButton }) => {
+  const [deleteMessage, setDeleteMessage] = useState();
   const navigate = useNavigate();
   const draft = {
     draftId: storyId
-  }
+  };
   const handleDelete = async () => {
     const response = await fetch('http://localhost:8000/draft', {
       method: 'DELETE',
@@ -15,13 +17,17 @@ const DeletePopUp = ({ storyId, setDeleteButton }) => {
       body: JSON.stringify(draft)
     });
     if (response.ok) {
-      navigate(0)
+      setDeleteMessage(true);
+      setTimeout(() =>
+        navigate(0)
+        , 1000)
     }
-    setDeleteButton(false);
     console.log(response);
-  }
+  };
+
   return (
     <>
+      {deleteMessage && <div className="message">Deleting Draft!</div>}
       <div className="responseBackground" onClick={() => setDeleteButton(false)}></div>
       <div className="deletePopUp">
         <button className="wrongButton" onClick={() => setDeleteButton(false)}>
