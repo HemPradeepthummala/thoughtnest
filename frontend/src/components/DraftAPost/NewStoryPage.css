@@ -204,3 +204,69 @@
 .HeaderOfNewStoryPage{
   height: 90px;
 }
+
+.editorOptions {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.cg {
+  color: grey;
+  margin: 15px 0 0 15px;
+}
+
+.deleteOption {
+  color: rgb(142, 21, 21);
+  margin: 5px 0 0;
+  padding: 5px 0 0;
+  border-top: 1px solid #ccc;
+}
+
+.draftsPopUp {
+  position: absolute;
+  width: fit-content;
+  background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  border: 1px solid grey;
+  padding: 10px;
+  border-radius: 8%;
+}
+
+.deletePopUp {
+  position: fixed;
+  width: 300px;
+  height: fit-content;
+  padding: 0.5em 2em;
+  border: 1px solid #ccc;
+  background-color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.deletePopUpButtons button {
+  border-radius: 30px;
+  font-size: 1rem;
+  margin: 10px;
+}
+
+.cancelButton {
+  padding: 6px 15px 10px;
+  background-color: white;
+}
+
+.deleteButton {
+  padding: 6px 15px ;
+  background-color: rgb(150, 41, 41);
+  color: white;
+  border: 1px solid rgb(150, 41, 41);
+}
+
+.wrongButton {
+  position: relative;
+  right: -55%;
+}

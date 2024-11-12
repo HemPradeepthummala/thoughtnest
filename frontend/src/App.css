@@ -27,3 +27,37 @@ a {
   margin-top: 10px;
   color: grey;
 }
+
+.responseBackground {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: white;
+  opacity: 0.9;
+  z-index: 1;
+}
+
+.wrongButton {
+  border: none;
+  color: grey;
+  background-color: white;
+}
+
+.wrongButton:hover {
+  color: black;
+  transition: all 1s;
+}
+
+.message {
+  position: fixed;
+  top: 20%;
+  left: 45%;
+  background-color: black;
+  color: white;
+  padding: 0.3rem 1rem;
+  opacity: 0.8;
+  border-radius: 10px;
+  z-index: 2;
+}
