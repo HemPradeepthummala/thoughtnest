@@ -21,8 +21,7 @@ const Search = () => {
       return true;
     }
     return story.content.some(aContentType => {
-      console.log(Object.keys(aContentType.data).length > 0 && aContentType.data.text.includes(inputValue));
-      return Object.keys(aContentType.data).length > 0 && aContentType.data.text.includes(inputValue);
+      return Object.keys(aContentType.data).length > 0 && aContentType.data.text.toLowerCase().includes(inputValue.toLowerCase());
     })
   };
 
