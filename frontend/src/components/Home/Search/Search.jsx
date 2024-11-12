@@ -5,24 +5,22 @@ import DashBoardStory from "../DashBoardStory";
 import "./SearchPageStyles.css";
 
 const Search = () => {
-  const [isEnterTyped, setOnEnter] = useState(0);
+  // const [isEnterTyped, setOnEnter] = useState(0);
   const [searchBoxInputValue, setInputValue] = useState('');
   const allStories = useGetStories();
 
   const handleOnEnter = (event) => {
     if (event.key === 'Enter') {
-      setOnEnter(isEnterTyped + 1);
+      // setOnEnter(isEnterTyped + 1);
       setInputValue(event.target.value);
     }
   }
 
-  const searchFunctionality = (story, inputValue) => {
+  const isStoryFound = (story, inputValue) => {
     if (story.title.toLowerCase().includes(inputValue.toLowerCase())) {
       return true;
     }
-    return story.content.some(aContentType => {
-      return Object.keys(aContentType.data).length > 0 && aContentType.data.text.toLowerCase().includes(inputValue.toLowerCase());
-    })
+    return story.content.some(aContentType => Object.keys(aContentType.data).length > 0 && aContentType.data.text.toLowerCase().includes(inputValue.toLowerCase()));
   };
 
   return (
@@ -36,10 +34,10 @@ const Search = () => {
       </div>
       <div className="results">
         {
-          isEnterTyped ?
-            allStories.stories.map(story => {
-              return searchFunctionality(story, searchBoxInputValue) && <DashBoardStory story={story} key={story.id} />;
-            }) : <></>
+          Array.isArray(allStories.stories) &&
+          allStories.stories.map(story => {
+            return isStoryFound(story, searchBoxInputValue) && <DashBoardStory story={story} key={story.id} />
+          })
         }
       </div>
     </div>
