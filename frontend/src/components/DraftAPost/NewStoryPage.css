@@ -131,6 +131,7 @@
   margin-left:66px;
   padding: 12px;
   border-bottom: 0.2px solid rgba(0, 0, 0, 0.1);
+  position: relative;
 }
 
 .stories {
@@ -203,4 +204,14 @@
 
 .HeaderOfNewStoryPage{
   height: 90px;
+}
+
+.editorOptions {
+  display: flex;
+  align-items: center;
+}
+
+.cg {
+  color: grey;
+  margin: 15px 0 0 15px;
 }
