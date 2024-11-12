@@ -12,7 +12,6 @@ const NavBar = () => {
       <div className="leftNavBar">
         <h1 className="mainHeading" onClick={handleOnClick}>Medium</h1>
         <button className="searchBox">Search</button>
-                    {/* <input type="search" id="searchBoxInputId" className="searchBoxInput" placeholder="search" /> */}
       </div>
       <div className="rightNavBar">
         <Link
