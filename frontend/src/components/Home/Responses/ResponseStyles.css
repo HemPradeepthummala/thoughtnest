@@ -41,7 +41,7 @@
   margin-bottom: 20px;
 }
 
-.wrongButton {
+/* .wrongButton {
   border: none;
   color: grey;
   background-color: white;
@@ -50,7 +50,7 @@
 .wrongButton:hover {
   color: black;
   transition: all 1s;
-}
+} */
 
 .responderData {
   font-size: auto;

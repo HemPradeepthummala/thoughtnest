@@ -38,3 +38,14 @@ a {
   opacity: 0.9;
   z-index: 1;
 }
+
+.wrongButton {
+  border: none;
+  color: grey;
+  background-color: white;
+}
+
+.wrongButton:hover {
+  color: black;
+  transition: all 1s;
+}

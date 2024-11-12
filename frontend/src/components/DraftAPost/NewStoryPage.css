@@ -216,7 +216,7 @@
   margin: 15px 0 0 15px;
 }
 
-.deleteButton {
+.deleteOption {
   color: rgb(142, 21, 21);
   margin: 5px 0 0;
   padding: 5px 0 0;
@@ -237,13 +237,36 @@
   position: fixed;
   width: 300px;
   height: fit-content;
-  padding: 2rem;
+  padding: 0.5em 2em;
   border: 1px solid #ccc;
   background-color: white;
-  top: 45%;
-  left: 45%;
+  top: 50%;
+  left: 50%;
   transform: translate(-50%, -50%);
   z-index: 1;
+  text-align: center;
+  border-radius: 10px;
 }
 
-/* .deletePopUpButtons */
+.deletePopUpButtons button {
+  border-radius: 30px;
+  font-size: 1rem;
+  margin: 10px;
+}
+
+.cancelButton {
+  padding: 6px 15px 10px;
+  background-color: white;
+}
+
+.deleteButton {
+  padding: 6px 15px ;
+  background-color: rgb(150, 41, 41);
+  color: white;
+  border: 1px solid rgb(150, 41, 41);
+}
+
+.wrongButton {
+  position: relative;
+  right: -55%;
+}

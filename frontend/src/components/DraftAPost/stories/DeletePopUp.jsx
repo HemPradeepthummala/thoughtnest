@@ -18,12 +18,14 @@ const DeletePopUp = ({ storyId, setDeleteButton }) => {
     <>
       <div className="responseBackground" onClick={() => setDeleteButton(false)}></div>
       <div className="deletePopUp">
-        <button className="close" onClick={() => setDeleteButton(false)}>X</button>
+        <button className="wrongButton" onClick={() => setDeleteButton(false)}>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" strokeLinecap="round" d="m5 5 7 7m7 7-7-7m0 0 7-7m-7 7-7 7"></path></svg>
+        </button>
         <h2>Delete Story</h2>
         <p>Deletion is not reversible, and the story will be completely deleted.</p>
         <div className="deletePopUpButtons">
-          <button onClick={() => setDeleteButton(false)}>Cancel</button>
-          <button onClick={handleDelete}>Delete</button>
+          <button onClick={() => setDeleteButton(false)} className="cancelButton">Cancel</button>
+          <button onClick={handleDelete} className="deleteButton">Delete</button>
         </div>
       </div>
 

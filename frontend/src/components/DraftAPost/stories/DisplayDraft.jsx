@@ -21,7 +21,7 @@ const DisplayDraft = ({ story, message }) => {
               <Link to={'/write'} state={story} >
                 <p>Edit Draft</p>
               </Link>
-              <p className="deleteButton" onClick={()=>setDeleteButton(true)}>Delete Draft</p>
+              <p className="deleteOption" onClick={()=>setDeleteButton(true)}>Delete Draft</p>
             </div>
           }
         </div>
