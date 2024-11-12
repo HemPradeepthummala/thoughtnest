@@ -22,9 +22,7 @@
   margin-right: 22px;
 }
 
-
-
-.locationCopy{
+.locationCopy {
   position: fixed;
   background-color: white;
   display: flex;
@@ -34,14 +32,14 @@
   z-index: 20;
   top: 50%;
   left: 50%;
-  transform: translate(-50%,-50%);
+  transform: translate(-50%, -50%);
   padding: 30px;
   gap: 15px;
   box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 12px;
   border-radius: 2px;
 }
 
-.locationCopyBackground{
+.locationCopyBackground {
   position: fixed;
   top: 0;
   left: 0;
@@ -53,7 +51,7 @@
   align-items: center;
 }
 
-.copyLinkButton{
+.copyLinkButton {
   margin-top: 30px;
   display: flex;
   justify-content: space-around;
@@ -65,12 +63,12 @@
   border-radius: 30px;
 }
 
-.locationCopyHeading{
+.locationCopyHeading {
   padding: 10px;
   border-bottom: 1px solid grey;
 }
 
-.closeButton{
+.closeButton {
   background: #fff;
   border: none;
   position: fixed;
@@ -84,8 +82,8 @@
   font-size: 1.2em;
   margin-right: 35px;
   padding: 7px 25px;
-  border-radius:19px;
-  background-color:white;
+  border-radius: 19px;
+  background-color: white;
   cursor: pointer;
   margin-top: 3px;
 }
@@ -94,6 +92,7 @@
   font-size: 2.5em;
   margin-top: 6px;
 }
+
 body {
   font-family: 'Arial', sans-serif;
   background-color: #f4f4f9;
@@ -149,7 +148,8 @@ body {
   line-height: 1.6;
   color: #555;
 }
-.userStoryBody{
+
+.userStoryBody {
   height: 23px;
   overflow: hidden;
   margin: 0;
@@ -161,5 +161,28 @@ body {
   color: #888;
   margin-top: 5px;
   text-align: right;
+}
+
+.searchBox{
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  background-color: white;
+  color: grey;
+  border-radius: 30px;
+  margin: 10px;
+  margin-top: 20px;
+}
+
+.searchBoxInput {
+  border-radius: 30px;
+  height: 20px;
+  width: 150px;
+  padding: 0px 3px;
+  font-size: large;
+  color: black;
+  outline: none;
+  border: none;
+  margin-bottom: 4px;
 }
 
