@@ -1,0 +1,28 @@
+.searchContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+  font-size: 35px;
+}
+
+.searchBox{
+  display: flex;
+  align-items: center;
+  background-color: #F9F9F9;
+  margin-top: 30px;
+  border-radius: 45px;
+  height: 50px;
+  width: 400px;
+  padding: 0px 10px;
+}
+
+.searchBoxInput {
+  align-self: center;
+  border-radius: 30px;
+  padding: 0px 3px;
+  font-size: large;
+  outline: none;
+  border: none;
+  background-color: transparent;
+}

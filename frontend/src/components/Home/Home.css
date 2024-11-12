@@ -163,7 +163,7 @@ body {
   text-align: right;
 }
 
-.searchBox {
+.search {
   display: flex;
   align-items: center;
   font-size: 1.2em;
@@ -173,16 +173,4 @@ body {
   background-color: white;
   cursor: pointer;
   margin-top: 10px;
-}
-
-.searchBoxInput {
-  border-radius: 30px;
-  height: 20px;
-  width: 150px;
-  padding: 0px 3px;
-  margin-left: 10px;
-  font-size: large;
-  outline: none;
-  border: none;
-  margin-bottom: 4px;
 }

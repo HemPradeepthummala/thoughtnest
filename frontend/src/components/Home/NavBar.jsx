@@ -11,7 +11,7 @@ const NavBar = () => {
     <div className="navBar">
       <div className="leftNavBar">
         <h1 className="mainHeading" onClick={handleOnClick}>Medium</h1>
-        <NavLink className="searchBox" to={'search'}>Search</NavLink>
+        <NavLink className="search" to={'search'}>Search</NavLink>
       </div>
       <div className="rightNavBar">
         <Link
