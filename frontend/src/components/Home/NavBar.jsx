@@ -1,5 +1,5 @@
 import Profile from "./Profile";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 
 const NavBar = () => {
   const navigate = useNavigate()
@@ -11,7 +11,7 @@ const NavBar = () => {
     <div className="navBar">
       <div className="leftNavBar">
         <h1 className="mainHeading" onClick={handleOnClick}>Medium</h1>
-        <button className="searchBox">Search</button>
+        <NavLink className="searchBox" to={'search'}>Search</NavLink>
       </div>
       <div className="rightNavBar">
         <Link
