@@ -13,17 +13,17 @@ const DisplayDraft = ({ story, message }) => {
         <p className="Date">{message}{getDate(story.published_at || story.last_modified)}</p>
         <div onClick={() => setDisplayPopUp(!displayPopUp)}>
           <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" className="cg"><path fillRule="evenodd" d="m4 7.331 6.032 6.67.495.547.495-.547 5.973-6.603-.989-.895-5.974 6.603h.99l-6.033-6.67z"></path></svg>
+          {
+            displayPopUp &&
+            <div className="draftsPopUp">
+              <Link to={'/write'} state={story} >
+                <p>Edit Draft</p>
+              </Link>
+              <p className="deleteButton">Delete Draft</p>
+            </div>
+          }
         </div>
       </div>
-      {
-        displayPopUp &&
-        <div className="draftsPopUp">
-          <Link to={'/write'} state={story} >
-            <p>Edit Draft</p>
-          </Link>
-          <p className="deleteButton">Delete Draft</p>
-        </div>
-      }
     </div>
   )
 };
