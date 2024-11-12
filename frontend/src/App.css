@@ -27,3 +27,14 @@ a {
   margin-top: 10px;
   color: grey;
 }
+
+.responseBackground {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: white;
+  opacity: 0.9;
+  z-index: 1;
+}
