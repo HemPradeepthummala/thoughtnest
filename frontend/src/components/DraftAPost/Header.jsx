@@ -15,7 +15,7 @@ const Header = () => {
         <p className='draftStatus'>Draft {isSaved}</p>
       </div>
       <div className='rightNavBar'>
-        <button className="publish" onClick={()=>{saveDraft(true); setTimeout(()=>setClick(true),0)}}>Publish</button>
+        <button className="writeOption" onClick={()=>{saveDraft(true); setTimeout(()=>setClick(true),0)}}>Publish</button>
         {click && <Publish />}
         {/* <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p> */}
