@@ -10,17 +10,20 @@ const Search = () => {
   const allStories = useGetStories();
 
   const handleOnEnter = (event) => {
-    if(event.key === 'Enter'){
+    if (event.key === 'Enter') {
       setOnEnter(isEnterTyped + 1);
       setInputValue(event.target.value);
-    } 
+    }
   }
 
   const searchFunctionality = (story, inputValue) => {
     if (story.title.toLowerCase().includes(inputValue.toLowerCase())) {
       return true;
     }
-    return false;
+    return story.content.some(aContentType => {
+      console.log(Object.keys(aContentType.data).length > 0 && aContentType.data.text.includes(inputValue));
+      return Object.keys(aContentType.data).length > 0 && aContentType.data.text.includes(inputValue);
+    })
   };
 
   return (
