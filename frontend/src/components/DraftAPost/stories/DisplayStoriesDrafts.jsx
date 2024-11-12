@@ -13,6 +13,7 @@ export const DisplayDrafts = ({ stories, message }) => {
     stories.map(story => {
       return (
         <DisplayDraft story={story} message= {message} key={story.id}/>
+
       )
     })
   )

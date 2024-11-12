@@ -1,4 +1,6 @@
+import { useNavigate } from "react-router-dom";
 const DeletePopUp = ({ storyId, setDeleteButton }) => {
+  const navigate = useNavigate();
   const draft = {
     draftId: storyId
   }
@@ -12,6 +14,10 @@ const DeletePopUp = ({ storyId, setDeleteButton }) => {
       },
       body: JSON.stringify(draft)
     });
+    if (response.ok) {
+      navigate(0)
+    }
+    setDeleteButton(false);
     console.log(response);
   }
   return (
