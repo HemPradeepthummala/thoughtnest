@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 
 const useGetStories = () => {
-  const [allStories, setStories]  = useState();
+  const [allStories, setStories]  = useState([]);
 
   useEffect(() => {
     const fetchStories = async () => {
-      const response = await fetch('http://localhost:8000/user/stories', {
+      const response = await fetch('http://localhost:8000/user/dashboard', {
         method: 'GET',
         credentials: 'include'
       });
@@ -14,7 +14,7 @@ const useGetStories = () => {
     };
     fetchStories();
 
-  });
+  },[]);
 
   return allStories;
 };

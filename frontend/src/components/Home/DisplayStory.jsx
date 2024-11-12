@@ -12,9 +12,9 @@ const Content = ({ content }) => {
       <div className={`storycontent ${contentData.type}`}>
         <DOMParserReact source={
           (contentData.type === 'header' && `<h${contentData.data.level}>${contentData.data.text}</h${contentData.data.level}>`) ||
-          (contentData.type === 'delimiter' && `<p class=delimiter>***</p>`) || 
+          (contentData.type === 'delimiter' && `<p class=delimiter>***</p>`) ||
           (contentData.type === 'code' && `<pre class=codeBlock><code>${contentData.data.code}</code></pre>`) ||
-          contentData.data.text 
+          contentData.data.text
         } />
       </div>
     </div>
