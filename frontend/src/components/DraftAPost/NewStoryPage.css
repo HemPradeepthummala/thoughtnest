@@ -266,7 +266,7 @@
   border: 1px solid rgb(150, 41, 41);
 }
 
-.wrongButton {
+.cross {
   position: relative;
   right: -55%;
 }
