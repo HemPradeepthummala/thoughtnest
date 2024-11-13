@@ -3,10 +3,16 @@ import { useNavigate } from "react-router-dom";
 
 const Publish = () => {
   const [tagsArray, setTags] = useState([]);
+  const [message, setMessage] = useState(false);
   const navigate = useNavigate();
 
   const handleTagChange = (e) => {
-    setTags(e.target.value.split(',').map(tag => tag.trim()));
+    if (tagsArray.length <= 5) {
+      setTags(e.target.value.split(',').map(tag => tag.trim()));
+      setMessage(false)
+    } else {
+      setMessage(true)
+    }
   };
 
   const handlePublish = async () => {
@@ -22,7 +28,7 @@ const Publish = () => {
       const responseData = await fetch(`http://localhost:8000/story/${data.drafts[0].id}/publish`, {
         method: 'POST',
         credentials: 'include',
-        body:form,
+        body: form,
       });
       if (responseData.ok) {
         navigate(`/displayStory/${data.drafts[0].id}`, { state: { text: true } });
@@ -36,6 +42,7 @@ const Publish = () => {
     <>
       <div className="publishModal">
         <div className="modalContent">
+        {message && <div style={{color :'black'}}>Enter maximum 5  tags</div>}
           <h2>Add Tags to Your Story</h2>
           <textarea
             placeholder="Add tags (separate tags with commas)"
