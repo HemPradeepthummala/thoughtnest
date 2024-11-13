@@ -3,17 +3,21 @@ import { useNavigate } from "react-router-dom";
 
 const Publish = () => {
   const [tagsArray, setTags] = useState([]);
-  const [message, setMessage] = useState(false);
+   const [showTagLimitMessage, setShowTagLimitMessage] = useState(false);
   const navigate = useNavigate();
 
   const handleTagChange = (e) => {
-    if (tagsArray.length <= 5) {
-      setTags(e.target.value.split(',').map(tag => tag.trim()));
-      setMessage(false)
+    const tags = e.target.value.split(',').map(tag => tag.trim());
+
+    if (tags.length > 5) {
+      setShowTagLimitMessage(true);
     } else {
-      setMessage(true)
+      setShowTagLimitMessage(false);
     }
+
+    setTags(tags);
   };
+
 
   const handlePublish = async () => {
     try {
@@ -42,8 +46,12 @@ const Publish = () => {
     <>
       <div className="publishModal">
         <div className="modalContent">
-        {message && <div style={{color :'black'}}>Enter maximum 5  tags</div>}
-          <h2>Add Tags to Your Story</h2>
+        {showTagLimitMessage && (
+          <h5 className="tagLimitMessage" >
+            You can only add up to 5 tags.
+          </h5>
+        )}
+          <h3 style={{padding:'12px'}}>Add Tags to Your Story</h3>
           <textarea
             placeholder="Add tags (separate tags with commas)"
             onChange={handleTagChange}
