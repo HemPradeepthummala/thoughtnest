@@ -7,7 +7,7 @@ import Stories from './components/DraftAPost/stories';
 import Home from './components/Home/Home';
 import NavBar from './components/Home/NavBar';
 import DisplayStory from './components/Home/DisplayStory';
-import WellcomePage from './components/WelcomePage/WelcomePage';
+import WelcomePage from './components/WelcomePage/WelcomePage';
 import Profile from './components/profile/profile';
 import ProfileImage from './customHooks/useProfile';
 import DisplayDraftStories from './components/DraftAPost/stories/Drafts';
@@ -35,23 +35,23 @@ function App() {
     <Data.Provider value={{ responseImage, setResponse }}>
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={isLoggedIn ? <Home /> : <WellcomePage />} />
-          <Route path='/WellcomePage' element={<WellcomePage />} />
+          <Route path="/" element={isLoggedIn ? <Home /> : <WelcomePage />} />
+          <Route path='/WelcomePage' element={<WelcomePage />} />
           <Route path="write" element={<NewStoryPage />} />
           <Route element={<LayoutWithNavBar />}>
             <Route path="userProfile/:storyId" element={<UserProfile />} />
             <Route path='search' element={<Search />} ></Route>
             <Route path="displayStory/:storyId" element={<DisplayStory />} />
             <Route path="stories" element={<Stories />}>
-              <Route index element={<DisplayDraftStories />} />
+              <Route path="drafts" element={<DisplayDraftStories />} />
               <Route path="published" element={<PublishedStories />} />
             </Route>
             <Route path="profile/" element={<Profile />} >
               <Route path='followers' element={<Follower />} />
               <Route path='following' element={<Following />} />
             </Route>
-            <Route path='logout' element={<LogoutPopUp />} />
           </Route>
+          <Route path='logout' element={<LogoutPopUp />} />
         </Routes>
       </BrowserRouter>
       <ProfileImage />

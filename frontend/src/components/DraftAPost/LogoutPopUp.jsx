@@ -13,7 +13,7 @@ const LogoutPopUp = () => {
       });
 
       if (response.ok) {
-        navigate('/Wellcomepage');
+        navigate('/Welcomepage');
       } 
       else {
         console.error('Logout failed');

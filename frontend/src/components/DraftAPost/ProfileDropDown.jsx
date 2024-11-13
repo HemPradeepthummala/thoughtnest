@@ -7,7 +7,7 @@ const ProfileDropDown = () => {
     <>
       <div className="profile-dropdown">
         <NavLink to={'/profile'} className={isActiveFunction}>Profile </NavLink>
-        <NavLink to={'/stories'} className={isActiveFunction}> Stories </NavLink>
+        <NavLink to={'/stories/drafts'} className={isActiveFunction}> Stories </NavLink>
         <NavLink to={'/logout'} className={isActiveFunction} > Logout</NavLink>
       </div>
     </>

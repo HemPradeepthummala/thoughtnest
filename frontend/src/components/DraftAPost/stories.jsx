@@ -52,7 +52,7 @@ const Draftstories = () => {
     <div className="stories">
       <Header />
       <nav className="DraftStorynav">
-        <Link to='' id='draftsHeading' element={<DisplayDraftStories />} >
+        <Link to='drafts' id='draftsHeading' element={<DisplayDraftStories />} >
           <div className={draftsClass} onClick={handleState}>
             Drafts
           </div>
