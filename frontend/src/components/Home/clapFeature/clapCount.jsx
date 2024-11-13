@@ -34,7 +34,7 @@ const ClapCount = ({ story }) => {
         <div onClick={!story.isAuthor ? handleClap : displayMessage} className="clap" >
           {emoji}
         </div>
-        <h3>{clap.clapsCount}</h3>
+        <h3>{clap.clapsCount > 0 && clap.clapsCount}</h3>
       </div>
     </>
   )

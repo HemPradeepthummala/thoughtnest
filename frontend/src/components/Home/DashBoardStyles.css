@@ -181,12 +181,8 @@
   padding: 1rem;
 }
 
-.header h2{
-  margin:10px;
-}
-
 .delimiter {
   font-size: 2.5rem;
   text-align: center;
-  margin: 1.5rem 0;
+  height: 20px;
 }
