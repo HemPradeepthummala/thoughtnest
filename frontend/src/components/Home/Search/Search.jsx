@@ -1,15 +1,25 @@
 import { useEffect, useState } from "react";
-import useGetStories from "../../../customHooks/allStories";
 import DashBoardStory from "../DashBoardStory";
 
 import "./SearchPageStyles.css";
 
 const Search = () => {
   // const [isEnterTyped, setOnEnter] = useState(0);
-  const allStories = useGetStories();
   const [searchBoxInputValue, setInputValue] = useState('');
   const [matchedStories, setMatchedStories] = useState([]);
   const [SearchInitiatedPopup, setSearchPopup] = useState(false);
+
+  useEffect(() => {
+    const fetchResults = async () => {
+      const response = await fetch(`http://localhost:8000/search?keyword=${searchBoxInputValue}`, {
+        method: 'GET',
+        credentials: 'include'
+      });
+      const data = await response.json();
+      setMatchedStories(data.contentBased);
+    };
+    fetchResults();
+  },[searchBoxInputValue]);
 
   const handleOnEnter = (event) => {
     if (event.key === 'Enter' && event.target.value !== '') {
@@ -20,23 +30,6 @@ const Search = () => {
       setInputValue(event.target.value);
     }
   }
-
-  const isStoryFound = (story, inputValue) => {
-    if (story.title.toLowerCase().replace(/\s+/g,'').includes(inputValue.toLowerCase().replace(/\s+/g,''))) {
-      return true;
-    }
-    return story.content.some(aContentType => Object.keys(aContentType.data).length > 0 && aContentType.data.text.toLowerCase().replace(/\s+/g,'').includes(inputValue.toLowerCase().replace(/\s+/g,'')));
-  };
-
-  useEffect(() => {
-    const arrayOfMatchedStories = [];
-    allStories.stories.map(story => {
-      if (isStoryFound(story, searchBoxInputValue)) {
-        arrayOfMatchedStories.push(story);
-      }
-    })
-    setMatchedStories(arrayOfMatchedStories);
-  },[searchBoxInputValue]);
 
   return (
     <div className='searchContainer'>
