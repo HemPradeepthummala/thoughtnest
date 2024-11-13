@@ -7,6 +7,7 @@ import DeletePopUp from "./DeletePopUp";
 const DisplayDraft = ({ story, message }) => {
   const [displayPopUp, setDisplayPopUp] = useState(false);
   const [deleteButton, setDeleteButton] = useState(false);
+
   return (
     <div className="story" >
       <h3 className="storyTitle">{story.title || 'No Title'}</h3>

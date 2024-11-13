@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+
 const DeletePopUp = ({ storyId, setDeleteButton }) => {
   const [deleteMessage, setDeleteMessage] = useState();
   const navigate = useNavigate();

@@ -8,12 +8,11 @@ export const DisplayEmpty = ({ message }) => {
 }
 
 export const DisplayDrafts = ({ stories, message }) => {
-  // const [] = useState()
+
   return (
     stories.map(story => {
       return (
         <DisplayDraft story={story} message= {message} key={story.id}/>
-
       )
     })
   )
