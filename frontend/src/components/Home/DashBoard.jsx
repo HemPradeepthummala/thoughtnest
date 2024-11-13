@@ -3,7 +3,7 @@ import './DashBoardStyles.css'
 import DashBoardStory from "./DashBoardStory";
 
 const DashBoard = () => {
-    const [stories, setStories] = useState([{ id: 2 }]);
+    const [stories, setStories] = useState([{ id: 1 }]);
     useEffect(() => {
         const fetchuser = async () => {
             const response = await fetch('http://localhost:8000/user/dashboard', {

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 const useGetStories = () => {
-  const [allStories, setStories]  = useState([]);
+  const [allStories, setStories]  = useState({stories:[]});
 
   useEffect(() => {
     const fetchStories = async () => {
