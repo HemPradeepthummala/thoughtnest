@@ -11,6 +11,8 @@ const Publish = () => {
 
   const handlePublish = async () => {
     try {
+      const form = new FormData();
+      form.append("tags", tagsArray);
       const response = await fetch('http://localhost:8000/user/stories', {
         method: 'GET',
         credentials: 'include',
@@ -19,16 +21,12 @@ const Publish = () => {
 
       const responseData = await fetch(`http://localhost:8000/story/${data.drafts[0].id}/publish`, {
         method: 'POST',
-        headers: {
-          'accept':'application/json',
-          'content-type': 'multipart/form-data'
-        },
         credentials: 'include',
-        body: JSON.stringify({ tags: tagsArray }),
+        body:form,
       });
       if (responseData.ok) {
         navigate(`/displayStory/${data.drafts[0].id}`, { state: { text: true } });
-      } 
+      }
     } catch (error) {
       console.error("Error fetching or publishing story:", error);
     }
