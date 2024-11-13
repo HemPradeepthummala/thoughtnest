@@ -8,7 +8,7 @@ const Search = () => {
   // const [isEnterTyped, setOnEnter] = useState(0);
   const allStories = useGetStories();
   const [searchBoxInputValue, setInputValue] = useState('');
-  const [matchedStories, setMatchedStories] = useState();
+  const [matchedStories, setMatchedStories] = useState([]);
 
   const handleOnEnter = (event) => {
     if (event.key === 'Enter') {
@@ -32,7 +32,7 @@ const Search = () => {
         arrayOfMatchedStories.push(story);
       }
     })
-    setMatchedStories([...arrayOfMatchedStories]);
+    setMatchedStories(arrayOfMatchedStories);
   },[searchBoxInputValue]);
 
   return (
@@ -46,10 +46,11 @@ const Search = () => {
       </div>
       <div className="results">
         {
-          Array.isArray(matchedStories) &&
+          matchedStories.length > 0 ? 
           matchedStories.map(matchedStory => {
             return <DashBoardStory story={matchedStory} key={matchedStory.id} />
-          })
+          }) : 
+          <><h2 className="noResultsFound">No Results Found</h2></>
         }
       </div>
     </div>
