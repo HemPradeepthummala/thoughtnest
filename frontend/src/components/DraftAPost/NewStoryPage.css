@@ -371,3 +371,7 @@ font-size: 1rem;
 .inActive {
   margin: 5px;
 }
+
+.deletePopUp h2, .deletePopUp p {
+  margin: 0px 0 15px;
+}
