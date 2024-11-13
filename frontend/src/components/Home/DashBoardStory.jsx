@@ -16,7 +16,6 @@ const DashBoardStory = ({ story }) => {
     navigate(`/displayStory/${story.id}`);
   };
 
-
   return (
     <>
       <div className='Story' >
@@ -38,10 +37,10 @@ const DashBoardStory = ({ story }) => {
 };
 
 export const AuthorData = ({ data }) => {
-  const url = `https://avatars.githubusercontent.com/u/${data.authorId}?v=4`;
+  const url = `https://avatars.githubusercontent.com/u/${data.authorId || data.author_id}?v=4`;
   return (
     <div className='authorData authorflex'>
-      <NavLink to={`/userProfile/${data.authorId}`} className="authorDetails">
+      <NavLink to={`/userProfile/${data.authorId || data.author_id}`} className="authorDetails">
         <img src={data.avatar_url || url} alt='' className="profilePi" />
         <h3 className="author">{data.author}</h3>
       </NavLink>

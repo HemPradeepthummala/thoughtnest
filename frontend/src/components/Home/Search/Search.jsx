@@ -2,12 +2,15 @@ import { useEffect, useState } from "react";
 import DashBoardStory from "../DashBoardStory";
 
 import "./SearchPageStyles.css";
+import useGetStories from "../../../customHooks/allStories";
 
 const Search = () => {
   // const [isEnterTyped, setOnEnter] = useState(0);
   const [searchBoxInputValue, setInputValue] = useState('');
   const [matchedStories, setMatchedStories] = useState([]);
   const [SearchInitiatedPopup, setSearchPopup] = useState(false);
+  const allStories = useGetStories();
+  console.log(allStories.stories);
 
   useEffect(() => {
     const fetchResults = async () => {
@@ -16,6 +19,7 @@ const Search = () => {
         credentials: 'include'
       });
       const data = await response.json();
+      console.log(data.contentBased);
       setMatchedStories(data.contentBased);
     };
     fetchResults();
