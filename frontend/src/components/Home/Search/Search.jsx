@@ -22,7 +22,7 @@ const Search = () => {
   }, [searchBoxInputValue]);
 
   const handleOnEnter = (event) => {
-    if (event.key === 'Enter' && event.target.value !== '') {
+    if (event.key === 'Enter') {
       setSearchPopup(true);
       setTimeout(() => {
         setSearchPopup(false);
