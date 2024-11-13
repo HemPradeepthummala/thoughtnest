@@ -1,8 +1,8 @@
 import { NavLink, useNavigate } from "react-router-dom";
 import moment from 'moment';
 import DOMParserReact from 'dom-parser-react'
-import ResponseCount from "./Responses/ResponseCount";
-import Claps from "./clapFeature/claps";
+// import ResponseCount from "./Responses/ResponseCount";
+// import Claps from "./clapFeature/claps";
 
 export const getDate = (date) => {
   return moment(date).fromNow();
@@ -26,10 +26,10 @@ const DashBoardStory = ({ story }) => {
           {Array.isArray(story.content) && story.content.length > 0 ? (
             <p className='intro'><DOMParserReact source={story.content[0].data.text} /></p>
           ) : null}
-          <div className="storyFooter">
+          {/* <div className="storyFooter">
             <ResponseCount storyId={story.id} />
             <Claps storyId = {story.id} />
-          </div>
+          </div> */}
           <h3 className="Date">{getDate(story.published_at)}</h3>
         </div>
       </div>
