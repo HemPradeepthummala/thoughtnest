@@ -68,7 +68,7 @@
 
 .DraftStoryheader {
   display: flex;
-  margin: 30px 80px;
+  margin: 15px 80px;
   justify-content: space-between;
   align-content: center;
 }
@@ -96,7 +96,7 @@
 .DraftStorynav {
   display: flex;
   gap: 50px;
-  margin: 10px 0 1px 90px;
+  margin: 10px 0 10px 90px;
   font-size: 15px;
   color: grey;
 }
@@ -113,6 +113,16 @@
 .writePageHeading {
   text-decoration: none;
   color: black;
+}
+
+.white{
+  color: white;
+  font-weight: 570;
+}
+
+.grey{
+  color: grey;
+  font-weight: 570;
 }
 
 .storiesHeading{
@@ -344,4 +354,16 @@ font-size: 1rem;
   color: white;
   border-radius: 5px;
   border: black;
+}
+
+.active {
+  border: 2px solid #ccc;
+  padding: 5px;
+  border-radius: 5px;
+  transition: ease all;
+  box-shadow: rgba(0, 0, 0, 0.1) 5px 5px 4px;
+}
+
+.inActive {
+  margin: 5px;
 }

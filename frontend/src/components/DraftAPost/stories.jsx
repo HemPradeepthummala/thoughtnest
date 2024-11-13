@@ -42,17 +42,29 @@ const Draftstories = () => {
   //     navigate('drafts');
   //   }, 1000);
   // },[])
-  
+  const [publishedClass, setPublishedClass] = useState('inActive')
+  const [draftsClass, setDraftsClass] = useState('active')
+  const handleState = () => {
+    setPublishedClass(publishedClass === 'active' ? 'inActive' : 'active')
+    setDraftsClass(draftsClass === 'active' ? 'inActive' : 'active')
+  }
   return (
     <div className="stories">
-      
       <Header />
       <nav className="DraftStorynav">
-        <Link to='' id='draftsHeading' element={<DisplayDraftStories/>} >Drafts</Link>
-        <Link to='published' element={<PublishedStories/>} > Published</Link>
+        <Link to='' id='draftsHeading' element={<DisplayDraftStories />} >
+          <div className={draftsClass} onClick={handleState}>
+            Drafts
+          </div>
+        </Link>
+        <Link to='published' element={<PublishedStories />} >
+          <div className={publishedClass} onClick={handleState}>
+            Published
+          </div>
+        </Link>
       </nav>
       <hr />
-      <Outlet context={{storiesData}} className='stories'><DisplayDraftStories/></Outlet>
+      <Outlet context={{ storiesData }} className='stories'><DisplayDraftStories /></Outlet>
     </div>
   );
 };
