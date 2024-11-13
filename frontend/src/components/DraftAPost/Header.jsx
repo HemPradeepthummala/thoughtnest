@@ -1,16 +1,16 @@
 import Profile from '../Home/Profile';
-import {  useContext,useState } from 'react';
+import { useContext, useState } from 'react';
 import { PublishStory } from './NewStoryPage';
-import {  useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import Publish from './publish.jsx'
 
 const Header = () => {
-  const { isSaved, saveDraft} = useContext(PublishStory);
-  const [click,setClick] = useState(false);
-  const navigate=useNavigate();
+  const { isSaved, saveDraft } = useContext(PublishStory);
+  const [click, setClick] = useState(false);
+  const navigate = useNavigate();
   const handlePublishClick = () => {
     saveDraft(true);
-     setTimeout(()=>setClick(true),0)
+    setTimeout(() => setClick(true), 0)
     setClick(true);
   };
   return (
@@ -24,7 +24,7 @@ const Header = () => {
         {click && <Publish />}
         {/* <p className="dots"><img src="./src/assects/images/more.png" className="threeDots" alt="More Options" /></p>
         <p><img src="./src/assects/images/bell.png" className="bellIcon" alt="Notification Bell" /></p> */}
-        <Profile></Profile>
+        <Profile />
       </div>
     </div>
   );

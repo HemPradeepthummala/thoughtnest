@@ -36,21 +36,21 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={isLoggedIn ? <Home /> : <WellcomePage />} />
-          <Route path='/WellcomePage' element={<WellcomePage/>}/>
-          <Route path="userProfile/:storyId" element={<><NavBar/><UserProfile /></>} />
+          <Route path='/WellcomePage' element={<WellcomePage />} />
           <Route path="write" element={<NewStoryPage />} />
           <Route element={<LayoutWithNavBar />}>
+            <Route path="userProfile/:storyId" element={<UserProfile />} />
             <Route path='search' element={<Search />} ></Route>
             <Route path="displayStory/:storyId" element={<DisplayStory />} />
             <Route path="stories" element={<Stories />}>
-              <Route index  element={<DisplayDraftStories />} />
+              <Route index element={<DisplayDraftStories />} />
               <Route path="published" element={<PublishedStories />} />
             </Route>
             <Route path="profile/" element={<Profile />} >
-              <Route path='followers' element={<Follower/>}/>
-              <Route path='following' element={<Following/>}/>
+              <Route path='followers' element={<Follower />} />
+              <Route path='following' element={<Following />} />
             </Route>
-            <Route path ='logout' element={<LogoutPopUp/>}/>
+            <Route path='logout' element={<LogoutPopUp />} />
           </Route>
         </Routes>
       </BrowserRouter>

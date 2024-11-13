@@ -21,20 +21,17 @@ padding-top: 5px;
   padding: 20px;
 }
 
-
 #profile {
+  margin-left: 30px;
   padding: 10px;
-  position: absolute;
-  top: 130px;
-  right: 370px;
   font-size:2em;
 }
+
 .profileImage{
   height: 40px;
   aspect-ratio: 1;
   border-radius: 50%;
 }
-
 
 .userProfileBio p{
   padding: 10px;
@@ -56,14 +53,14 @@ padding-top: 5px;
 
 .options  h2 {
   margin-bottom: 30px;
-
-
 }
+
 .followingFollower{
   display: flex;
   justify-content: space-between;
   width: 300px;
 }
+
 .followingAndFollower {
   display: flex;
   gap: 60px;
@@ -96,7 +93,6 @@ li p {
   position: relative;
   top: 30px;
   left: 70px;
+  z-index: -1;
   color: black;
 }
-
-

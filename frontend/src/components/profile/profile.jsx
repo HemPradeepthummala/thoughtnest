@@ -32,7 +32,6 @@ const Profile = () => {
           setUserProfileData(data);
         }
       };
-
       fetchProfileData();
     }
   }, [userData]);
