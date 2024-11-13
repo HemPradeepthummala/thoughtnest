@@ -65,3 +65,12 @@ a {
   z-index: 2;
   font-size: 1rem;
 }
+
+.white{
+  color: white;
+  font-weight: bolder;
+}
+
+.grey{
+  color: rgb(205, 201, 201);
+}

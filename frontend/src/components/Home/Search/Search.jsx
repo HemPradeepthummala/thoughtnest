@@ -19,7 +19,7 @@ const Search = () => {
       setMatchedStories(data.contentBased);
     };
     fetchResults();
-  },[searchBoxInputValue]);
+  }, [searchBoxInputValue]);
 
   const handleOnEnter = (event) => {
     if (event.key === 'Enter' && event.target.value !== '') {
@@ -43,11 +43,11 @@ const Search = () => {
       </div>
       <div className="results">
         {
-          matchedStories.length > 0 ? 
-          matchedStories.map(matchedStory => {
-            return <DashBoardStory story={matchedStory} key={matchedStory.id} />
-          }) : 
-          <><h2 className="noResultsFound">No Results Found</h2></>
+          matchedStories.length > 0 ?
+            matchedStories.map(matchedStory => {
+              return <DashBoardStory story={matchedStory} key={matchedStory.id} />
+            }) :
+            <><h2 className="noResultsFound">No Results Found</h2></>
         }
       </div>
     </div>

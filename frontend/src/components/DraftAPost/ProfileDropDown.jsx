@@ -1,7 +1,7 @@
 import './NewStoryPage.css';
 import { NavLink } from 'react-router-dom';
 const ProfileDropDown = () => {
-  const isActiveFunction = (event) => (event.isActive ? 'grey' : 'black');
+  const isActiveFunction = (event) => (event.isActive ? 'white' : 'grey');
   
   return (
     <>
