@@ -1,8 +1,10 @@
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { PublishStory } from "./NewStoryPage";
 
 const Publish = () => {
   const [tagsArray, setTags] = useState([]);
+  const {setClick} = useContext(PublishStory)
    const [showTagLimitMessage, setShowTagLimitMessage] = useState(false);
   const navigate = useNavigate();
 
@@ -14,7 +16,6 @@ const Publish = () => {
     } else {
       setShowTagLimitMessage(false);
     }
-
     setTags(tags);
   };
 
@@ -46,8 +47,9 @@ const Publish = () => {
     <>
       <div className="publishModal">
         <div className="modalContent">
+        <button onClick = {()=>{setClick(false)}} className="cancelBtn">x</button>
         {showTagLimitMessage && (
-          <h5 className="tagLimitMessage" >
+          <h5 id="message" >
             You can only add up to 5 tags.
           </h5>
         )}
@@ -56,7 +58,7 @@ const Publish = () => {
             placeholder="Add tags (separate tags with commas)"
             onChange={handleTagChange}
             rows="4"
-            cols="50"
+            cols="40"
           />
           <div className="modalActions">
             <button onClick={handlePublish}>Publish</button>
