@@ -313,7 +313,7 @@ textarea {
   margin: 10px;
   border: none;
   background-color: black;
-  color: white;
+   color: white;
   cursor: pointer;
   border-radius: 5px;
 }
@@ -354,6 +354,10 @@ font-size: 1rem;
   color: white;
   border-radius: 5px;
   border: black;
+}
+
+.disabled{
+  color: red;
 }
 
 .active {

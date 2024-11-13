@@ -50,6 +50,8 @@ export const DisplayData = ({storyId, story}) => {
 
 
 const Display = ({ story }) => {
+  console.log(story);
+
   return <div className="displaystory">
     <AuthorData data={story} />
     <h1 className="storyTitle">{story.title}</h1>

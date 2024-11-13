@@ -61,7 +61,7 @@ const Publish = () => {
             cols="40"
           />
           <div className="modalActions">
-            <button onClick={handlePublish}>Publish</button>
+            <button onClick={handlePublish} disabled={tagsArray.length>5} >Publish</button>
           </div>
         </div>
       </div>
