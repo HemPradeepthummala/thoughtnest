@@ -15,7 +15,7 @@ const useGetStories = () => {
     fetchStories();
 
   },[]);
-
+  
   return allStories;
 };
 

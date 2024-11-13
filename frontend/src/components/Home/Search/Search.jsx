@@ -18,13 +18,12 @@ const Search = () => {
   }
 
   const isStoryFound = (story, inputValue) => {
-    if (story.title.toLowerCase().includes(inputValue.toLowerCase())) {
+    if (story.title.toLowerCase().replace(/\s+/g,'').includes(inputValue.toLowerCase().replace(/\s+/g,''))) {
       return true;
     }
-    return story.content.some(aContentType => Object.keys(aContentType.data).length > 0 && aContentType.data.text.toLowerCase().includes(inputValue.toLowerCase()));
+    return story.content.some(aContentType => Object.keys(aContentType.data).length > 0 && aContentType.data.text.toLowerCase().replace(/\s+/g,'').includes(inputValue.toLowerCase().replace(/\s+/g,'')));
   };
 
-  console.log(matchedStories);
   useEffect(() => {
     const arrayOfMatchedStories = [];
     allStories.stories.map(story => {
