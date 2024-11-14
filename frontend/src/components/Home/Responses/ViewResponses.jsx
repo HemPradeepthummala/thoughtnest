@@ -69,7 +69,7 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
       setClick(1);
     }
     postData();
-  }, [post, clicked])
+  }, [post, clicked]);
 
   return (
     <div className='writeResponseContainer'>
@@ -77,8 +77,8 @@ export const WriteResponse = ({ storyId, setClick, clicked }) => {
       <div className='responseButtons'>
         <button className='cancelButton' onClick={() => { setResponseData('') }}>Clear</button>
         <button className='respondButton' onClick={() => {
-          setPost(true)
-          setClick(true)
+          setPost(true);
+          setClick(true);
         }}>Respond</button>
       </div>
     </div>

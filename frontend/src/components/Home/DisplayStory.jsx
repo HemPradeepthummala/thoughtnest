@@ -18,7 +18,7 @@ const Content = ({ content }) => {
       </div>
     </div>
   )
-}
+};
 
 const handleCopy = (setCopy, storyId) => {
   const url = `${window.location.origin}/displayStory/${storyId}`;
@@ -27,7 +27,7 @@ const handleCopy = (setCopy, storyId) => {
     .then(() => setTimeout(() => {
       setCopy(false);
     }, 1000))
-}
+};
 
 export const DisplayData = ({storyId, story}) => {
   const [copy, setCopy] = useState(false);
@@ -47,8 +47,7 @@ export const DisplayData = ({storyId, story}) => {
     {copy && <div className='message'>Link Copied!</div>}
   </div>
   )
-}
-
+};
 
 const Display = ({ story }) => {
   console.log(story);
@@ -59,7 +58,7 @@ const Display = ({ story }) => {
     <DisplayData storyId = {story.id} story = {story} />
     {Array.isArray(story.content) && story.content.length > 0 && <Content content={story.content} />}
   </div>
-}
+};
 
 const DisplayStory = () => {
   const { storyId } = useParams();
@@ -86,5 +85,6 @@ const DisplayStory = () => {
       </>
     );
   }
-}
+};
+
 export default DisplayStory;
