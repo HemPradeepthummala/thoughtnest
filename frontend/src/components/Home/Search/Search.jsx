@@ -15,7 +15,6 @@ const Search = () => {
         credentials: 'include'
       });
       const data = await response.json();
-      console.log(data);
       setMatchedStories(data.contentBased);
     };
     fetchResults();
