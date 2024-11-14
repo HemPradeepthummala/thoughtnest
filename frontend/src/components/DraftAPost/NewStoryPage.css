@@ -184,17 +184,6 @@
   justify-content: space-around;
 }
 
-.logoutButtons button{
-  text-align: center;
-  color: white;
-  font-size: 1.2em;
-  padding: 5px 12px;
-  border-radius:6px;
-  background-color:black;
-  border: 0.2px solid white;
-  cursor: pointer;
-  margin-top: 3px;
-}
 
 .noDrafts {
   font-size: 1em;
@@ -373,4 +362,27 @@ font-size: 1rem;
 
 .deletePopUp h2, .deletePopUp p {
   margin: 0px 0 15px;
+}
+.closeLogoutButton{
+  text-align: center;
+  color: black;
+  font-size: 1.2em;
+  padding: 3px 10px;
+  border-radius:10px;
+  background-color:white;
+  border: 1px solid black;
+  cursor: pointer;
+  margin-top: 3px;
+}
+
+.LogoutButton{
+  text-align: center;
+  color: white;
+  font-size: 1.2em;
+  padding: 3px 10px;
+  border-radius:10px;
+  background-color:black;
+  border: 0.2px solid black;
+  cursor: pointer;
+  margin-top: 3px;
 }
