@@ -3,10 +3,8 @@ import DashBoardStory from "../DashBoardStory";
 import "./SearchPageStyles.css";
 
 const Search = () => {
-  // const [isEnterTyped, setOnEnter] = useState(0);
   const [searchBoxInputValue, setInputValue] = useState('');
   const [matchedStories, setMatchedStories] = useState([]);
-  const [SearchInitiatedPopup, setSearchPopup] = useState(false);
 
   useEffect(() => {
     const fetchResults = async () => {
@@ -22,17 +20,12 @@ const Search = () => {
 
   const handleOnEnter = (event) => {
     if (event.key === 'Enter') {
-      setSearchPopup(true);
-      setTimeout(() => {
-        setSearchPopup(false);
-      }, 2000);
       setInputValue(event.target.value);
     }
   }
 
   return (
     <div className='searchContainer'>
-      {SearchInitiatedPopup && <div className="message">Search Initiaited!</div>}
       <h2>Explore The Stories Here</h2>
       <div className="searchBox">
         <label htmlFor="searchBoxInputId">
