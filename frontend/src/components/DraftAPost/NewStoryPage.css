@@ -339,10 +339,10 @@ font-size: 1rem;
   left: 170px;
   height: 28px;
   aspect-ratio: 1;
-  background-color: black;
-  color: white;
+  background-color: white;
+  /* color: white; */
   border-radius: 5px;
-  border: black;
+  border: none;
 }
 
 .disabled{
