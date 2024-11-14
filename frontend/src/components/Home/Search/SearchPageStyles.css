@@ -8,20 +8,20 @@
 }
 
 .searchBox{
+  width: 500px;
   display: flex;
   align-items: center;
-  background-color: #F9F9F9;
+  background-color: #eeeeee;
   margin-top: 30px;
   border-radius: 45px;
   height: 50px;
-  /* width: 400px; */
   padding: 0px 10px;
 }
 
 .searchBoxInput {
   align-self: center;
   border-radius: 30px;
-  padding: 0px 3px;
+  padding: 0px 10px;
   font-size: large;
   outline: none;
   border: none;
