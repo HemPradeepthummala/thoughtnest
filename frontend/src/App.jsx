@@ -35,10 +35,10 @@ function App() {
     <Data.Provider value={{ responseImage, setResponse }}>
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={isLoggedIn ? <Home /> : <WelcomePage />} />
           <Route path='/WelcomePage' element={<WelcomePage />} />
-          <Route path="write" element={<NewStoryPage />} />
-          <Route element={<LayoutWithNavBar />}>
+          <Route path="write" element={isLoggedIn ? <NewStoryPage /> : <WelcomePage />} />
+          <Route path='/' element={isLoggedIn ? <LayoutWithNavBar /> : <WelcomePage />}>
+            <Route index element={<Home />} />
             <Route path="userProfile/:storyId" element={<UserProfile />} />
             <Route path='search' element={<Search />} ></Route>
             <Route path="displayStory/:storyId" element={<DisplayStory />} />
@@ -51,7 +51,7 @@ function App() {
               <Route path='following' element={<Following />} />
             </Route>
           </Route>
-          <Route path='logout' element={<LogoutPopUp />} />
+          <Route path='logout' element={isLoggedIn ? <LogoutPopUp /> : <WelcomePage />} />
         </Routes>
       </BrowserRouter>
       <ProfileImage />
