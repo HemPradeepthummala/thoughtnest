@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { getDate } from "./DashBoardStory";
+import { ViewsData } from "./DashBoardStory";
 import './Home.css';
 
 const UserProfile = () => {
@@ -49,7 +50,10 @@ const UserProfile = () => {
                   <p key={index} dangerouslySetInnerHTML={{ __html: contentBlock.data.text }}></p>
                ))}
               </div>
+              <div className="fast">
+                <ViewsData storyId={story.id}/>
               <p className="storyTimestamp">Published on: {getDate(story.published_at)}</p>
+              </div>
             </div>
           ))}
         </div>
