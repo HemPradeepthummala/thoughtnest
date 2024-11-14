@@ -184,17 +184,6 @@
   justify-content: space-around;
 }
 
-.logoutButtons button{
-  text-align: center;
-  color: white;
-  font-size: 1.2em;
-  padding: 5px 12px;
-  border-radius:6px;
-  background-color:black;
-  border: 0.2px solid white;
-  cursor: pointer;
-  margin-top: 3px;
-}
 
 .noDrafts {
   font-size: 1em;
@@ -308,13 +297,14 @@ textarea {
 }
 
 .modalActions button {
-  padding: 10px 20px;
+  padding: 7px 25px;
   margin: 10px;
   border: none;
   background-color: black;
    color: white;
   cursor: pointer;
-  border-radius: 5px;
+  border-radius: 19px;
+  font-size: 1.2em;
 }
 
 
@@ -349,10 +339,10 @@ font-size: 1rem;
   left: 170px;
   height: 28px;
   aspect-ratio: 1;
-  background-color: black;
-  color: white;
+  background-color: white;
+  /* color: white; */
   border-radius: 5px;
-  border: black;
+  border: none;
 }
 
 .disabled{
@@ -373,4 +363,27 @@ font-size: 1rem;
 
 .deletePopUp h2, .deletePopUp p {
   margin: 0px 0 15px;
+}
+.closeLogoutButton{
+  text-align: center;
+  color: black;
+  font-size: 1.2em;
+  padding: 3px 10px;
+  border-radius:10px;
+  background-color:white;
+  border: 1px solid black;
+  cursor: pointer;
+  margin-top: 3px;
+}
+
+.LogoutButton{
+  text-align: center;
+  color: white;
+  font-size: 1.2em;
+  padding: 3px 10px;
+  border-radius:10px;
+  background-color:black;
+  border: 0.2px solid black;
+  cursor: pointer;
+  margin-top: 3px;
 }

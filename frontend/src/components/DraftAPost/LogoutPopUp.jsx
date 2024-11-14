@@ -25,8 +25,8 @@ const LogoutPopUp = () => {
       <div className="logoutDetails">
         <h2>Are you sure, <br/> you want to log out?</h2>
         <div className="logoutButtons">
-          <button onClick={() => navigate(-1)}>Cancel</button>
-          <button onClick={handleLogout}>Logout</button>
+          <button onClick={() => navigate(-1)} className="closeLogoutButton">Cancel</button>
+          <button onClick={handleLogout}className="LogoutButton">Logout</button>
         </div>
       </div>
     </div>
