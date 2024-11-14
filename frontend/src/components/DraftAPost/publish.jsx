@@ -45,7 +45,7 @@ const Publish = () => {
 
   return (
     <>
-      <div className="publishModal">
+      <div className="publishModal" onClick = {()=>{setClick(false)}}>
         <div className="modalContent">
         <button onClick = {()=>{setClick(false)}} className="cancelBtn">x</button>
         {showTagLimitMessage && (
