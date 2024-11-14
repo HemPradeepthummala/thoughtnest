@@ -8,11 +8,16 @@
 
 #loginUsingGithub{
   margin-right: 40px;
-  padding: 10px 15px;
+  padding: 10px 10px;
   background-color: black;
   color: white;
-  border-radius: 25px;
+  border-radius: 10px;
+  font-size: 20px;
   border: 1px solid white;
+}
+
+.mainHeading{
+  font-size: 4em;
 }
 
 #welcomePageBody{
@@ -21,13 +26,17 @@
   align-items: center;
   justify-content: space-between;
   flex-direction: column;
-  gap: 10px;
+  margin: auto;
+  /* gap: 10px; */
+  position: fixed;
+  top: 30%;
+  left: 25%;
 }
 
 #contentHeading{
   font-family: serif;
-  font-size: 7em;
-  padding: 50px;
+  font-size: 5em;
+  /* padding: 40px; */
 }
 
 button{
@@ -48,9 +57,9 @@ button{
 }
 
 #content {
-  font-size: 2em;
+  font-size: 1.5em;
   font-weight: 100px;
-  padding: 30px;
+  padding: 20px;
   /* margin-bottom: 20px; */
 }
 
@@ -58,8 +67,8 @@ button{
   padding: 10px 15px;
   background-color: black;
   color: white;
-  border-radius: 40px;
-  font-size: 25px;
+  border-radius: 10px;
+  font-size: 20px;
   border: 2px solid black;
 }
 
