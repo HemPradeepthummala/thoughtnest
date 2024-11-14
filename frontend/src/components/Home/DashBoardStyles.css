@@ -186,3 +186,14 @@
   text-align: center;
   height: 20px;
 }
+
+.storyViewsDiv {
+display: flex;
+margin-left: 13px;
+}
+
+.viewsAndPublish{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
