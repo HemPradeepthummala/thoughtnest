@@ -45,11 +45,9 @@ const Publish = () => {
 
   return (
     <>
-      <div className="publishModal" onClick = {()=>{setClick(false)}}>
+      <div className="publishModal">
         <div className="modalContent">
-        <button onClick = {()=>{setClick(false)}} className="cancelBtn">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" strokeLinecap="round" d="m5 5 7 7m7 7-7-7m0 0 7-7m-7 7-7 7"></path></svg>
-        </button>
+        <button onClick = {()=>{setClick(false)}} className="cancelBtn">x</button>
         {showTagLimitMessage && (
           <h5 id="message" >
             You can only add up to 5 tags.

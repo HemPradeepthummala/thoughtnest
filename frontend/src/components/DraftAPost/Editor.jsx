@@ -8,7 +8,7 @@ import { PublishStory } from './NewStoryPage';
 import { useLocation } from 'react-router-dom';
 
 const Editor = () => {
-  const { setStoryData, setIsSaved, draft, setState } = useContext(PublishStory);
+  const { setStoryData, setIsSaved, draft } = useContext(PublishStory);
   const location = useLocation();
   const data = {
     title: "",
@@ -44,9 +44,6 @@ const Editor = () => {
           content: savedData.blocks.slice(1)
         };
         dataRef.current = updatedData;
-        if(!(updatedData.title&&updatedData.content)){
-          setState(false)
-        } else setState(true)
       });
 
     };
@@ -94,10 +91,12 @@ const Editor = () => {
       if (!dataRef.current.content) {
         return null;
       }
+      
       if (dataRef.current.title !== '' || dataRef.current.content.length > 0) {
         if (dataRef.current.title === '') {
           dataRef.current.title = 'untitled'
         }
+
         await fetch('http://localhost:8000/story', {
           method: 'PUT',
           credentials: 'include',
