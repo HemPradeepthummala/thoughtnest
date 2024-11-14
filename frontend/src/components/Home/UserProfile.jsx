@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import moment from "moment";
+import { getDate } from "./DashBoardStory";
 import './Home.css';
 
 const UserProfile = () => {
@@ -49,7 +49,7 @@ const UserProfile = () => {
                   <p key={index} dangerouslySetInnerHTML={{ __html: contentBlock.data.text }}></p>
                ))}
               </div>
-              <p className="storyTimestamp">Published on: {moment(story.published_at).format('MMMM Do YYYY, h:mm:ss a')}</p>
+              <p className="storyTimestamp">Published on: {getDate(story.published_at)}</p>
             </div>
           ))}
         </div>

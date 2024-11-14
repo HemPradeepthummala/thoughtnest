@@ -28,8 +28,8 @@ const DashBoardStory = ({ story }) => {
             <p className='intro'><DOMParserReact source={story.content[0].data.text} /></p>
           ) : null}
           {/* <DisplayData storyId ={story.id}  /> */}
-          <h3 className="Date">{getDate(story.published_at)}</h3>
-        </div>
+          <p className="Data">Published on: {getDate(story.published_at)}</p>
+              </div>
       </div>
     </>
   );
