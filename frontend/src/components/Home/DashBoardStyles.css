@@ -202,11 +202,11 @@ justify-content: center;
 }
 
 .userProfileOptions{
-  padding-left: 20px;
+  padding-left: 30px;
   border-bottom: 2px solid rgb(172, 171, 171);
   margin-bottom: 20px;
 }
 
 .userProfileOptions h2{
-
+  font-size: 25px;
 }
