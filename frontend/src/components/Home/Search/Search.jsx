@@ -4,7 +4,7 @@ import "./SearchPageStyles.css";
 
 const Search = () => {
   const [searchBoxInputValue, setInputValue] = useState('');
-  const [matchedStories, setMatchedStories] = useState([]);
+  const [matchedStories, setMatchedStories] = useState({ authorBased: [], tagBased: [], contentBased: [] });
 
   useEffect(() => {
     const fetchResults = async () => {
@@ -13,7 +13,8 @@ const Search = () => {
         credentials: 'include'
       });
       const data = await response.json();
-      setMatchedStories(data.contentBased);
+      console.log(data);
+      setMatchedStories(data);
     };
     fetchResults();
   }, [searchBoxInputValue]);
@@ -22,7 +23,7 @@ const Search = () => {
     if (event.key === 'Enter') {
       setInputValue(event.target.value);
     }
-  }
+  };
 
   return (
     <div className='searchContainer'>
@@ -35,8 +36,8 @@ const Search = () => {
       </div>
       <div className="results">
         {
-          matchedStories.length > 0 ?
-            matchedStories.map(matchedStory => {
+          matchedStories.authorBased.length > 0 || matchedStories.tagBased.length > 0 || matchedStories.contentBased.length > 0 ?
+            matchedStories.authorBased.map(matchedStory => {
               return <DashBoardStory story={matchedStory} key={matchedStory.id} />
             }) :
             <><h2 className="noResultsFound">No Results Found</h2></>
@@ -44,6 +45,6 @@ const Search = () => {
       </div>
     </div>
   )
-}
+};
 
 export default Search;
