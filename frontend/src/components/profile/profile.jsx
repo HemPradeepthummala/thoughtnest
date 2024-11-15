@@ -39,23 +39,21 @@ const Profile = () => {
   if (!userProfileData) return null;
 
   return (
-    <>
-      <h2 id="userName">{userProfileData.username}</h2>
+    <div className="profileWrapper">
+      <div className="profileHeader">
+      <img src={userProfileData.avatar_url} alt="Avatar" className="profileAvatar" />
+      <h2 className="profileUsername">{userProfileData.username}</h2>
+      </div>
       <div className="profileContainer">
         <div className="options">
           <div className="followingAndFollower">
             <NavLink to={'following'} className="noOfFollowing">{userProfileData.following.length} Following</NavLink>
             <NavLink to={'followers'} className="noOfFollower">{userProfileData.followers.length} Followers</NavLink>
           </div>
-       <Outlet context={{ userProfileData }} />
-        </div>
-        <div className="userProfileBio">
-          <h2 id="profile">Profile</h2>
-          <img src={userProfileData.avatar_url} alt="Avatar" className="userProfileImage" />
-          <h3>{userProfileData.username}</h3>
+           <Outlet context={{ userProfileData }} />
         </div>
       </div >
-    </>
+    </div>
   );
 };
 
