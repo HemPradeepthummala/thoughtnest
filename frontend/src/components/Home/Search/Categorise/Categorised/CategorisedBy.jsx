@@ -1,10 +1,14 @@
 import CategoriseByAuthor from '../CategoriseByAuthor';
+import CategorisedByContent from './CategorisedByContent';
+import CategorisedByTags from './CategorisedByTags';
 
-const CategorisedBy = () => {
+const CategorisedBy = ({ matchedStories }) => {
+  console.log(matchedStories);
   return (
     <>
-      <CategoriseByAuthor />
-
+      <CategoriseByAuthor authorBased={matchedStories.authorBased} />
+      <CategorisedByTags tagBased={matchedStories.tagBased} />
+      <CategorisedByContent contentBased={matchedStories.contentBased} />
     </>
   )
 }

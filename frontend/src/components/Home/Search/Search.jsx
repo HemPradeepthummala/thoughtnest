@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import DashBoardStory from "../DashBoardStory";
 import "./SearchPageStyles.css";
 import CategoriseButton from "./Categorise/SelectCategorise";
+import CategorisedBy from "./Categorise/Categorised/CategorisedBy";
 
 const Search = () => {
   const [searchBoxInputValue, setInputValue] = useState('');
@@ -41,9 +41,7 @@ const Search = () => {
       <div className="results">
         {
           matchedStories.authorBased.length > 0 || matchedStories.tagBased.length > 0 || matchedStories.contentBased.length > 0 ?
-            matchedStories.authorBased.map(matchedStory => {
-              return <DashBoardStory story={matchedStory} key={matchedStory.id} />
-            }) :
+            <CategorisedBy matchedStories={matchedStories} /> :
             <><h2 className="noResultsFound">No Results Found</h2></>
         }
       </div>
