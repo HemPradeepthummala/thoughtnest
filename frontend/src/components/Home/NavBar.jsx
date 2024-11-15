@@ -27,7 +27,7 @@ const NavBar = () => {
               }
             ]
           }}>
-          <p className="writeOption">write</p></Link>
+          <p className="writeOption">Write</p></Link>
         < Profile />
       </div>
     </div>
