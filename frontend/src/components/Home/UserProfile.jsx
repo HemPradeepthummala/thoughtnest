@@ -40,6 +40,9 @@ const UserProfile = () => {
         <img src={userData.avatar_url} alt="User Avatar" className="profileAvatar" />
         <h2 className="profileUsername">{userData.username}</h2>
       </div>
+      <div className="userProfileOptions">
+         <h2>stories</h2>
+      </div>
       <div className="profileContent">
         <div className="storiesList">
           {userData.stories.map((story, index) => (
