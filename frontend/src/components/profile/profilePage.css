@@ -1,6 +1,6 @@
 .profileContainer {
   display: grid;
-  grid-template-columns: 1.5fr 1fr;
+  grid-template-columns: 2fr 1fr;
   margin: 0px;
   color: black;
 }
@@ -12,17 +12,12 @@
 }
 
 .userProfileBio {
-height: auto;
-padding-left: 70px;
-padding-top: 5px;
-}
-
-.userProfileBio h3 {
-  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 #profile {
-  margin-left: 30px;
   padding: 10px;
   font-size:2em;
 }
