@@ -1,6 +1,6 @@
 import { useState, useEffect} from "react";
 
-const CoverImage = ({coverImage}) => {
+const CoverImage = ({coverImage, imageClass}) => {
 const [imageSrc,setImageSrc] = useState('');
   useEffect(
     () => {
@@ -15,7 +15,7 @@ const [imageSrc,setImageSrc] = useState('');
     }, [])
 
   return (
-    <img className='' alt='' src={imageSrc} />
+    <img className={imageClass} alt='' src={imageSrc} />
   );
 }
 
