@@ -1,12 +1,16 @@
-const CategoriseButton = () => {
+const SelectCategorise = ({setCategoriseBy}) => {
+  const doCategoriseOption=(event)=>{
+    setCategoriseBy(event.target.value);
+  }
+
   return (
-    <select name="" className="selectCategorise">
-    <option value="Default">Default</option>
-    <option value="categorise by author">Categorise By Author</option>
-    <option value="categorise by tags">Categorise By Tags</option>
-    <option value="caegorise by content">Categorise By Content</option>
+    <select name="" className="selectCategorise" onChange={doCategoriseOption}>
+      <option value="default">Default</option>
+      <option value="categoriseByAuthor">Categorise By Author</option>
+      <option value="categoriseByTags">Categorise By Tags</option>
+      <option value="categoriseByContent">Categorise By Content</option>
     </select>
   )
 }
 
-export default CategoriseButton;
+export default SelectCategorise;

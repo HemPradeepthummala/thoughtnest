@@ -1,4 +1,4 @@
-import DashBoardStory from "../../DashBoardStory";
+import DashBoardStory from "../../../DashBoardStory";
 
 const CategoriseByAuthor = ({authorBased}) => {
 

@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
 import "./SearchPageStyles.css";
-import CategoriseButton from "./Categorise/SelectCategorise";
 import CategorisedBy from "./Categorise/Categorised/CategorisedBy";
+import SelectCategorise from "./Categorise/SelectCategorise";
 
 const Search = () => {
   const [searchBoxInputValue, setInputValue] = useState('');
   const [matchedStories, setMatchedStories] = useState({ authorBased: [], tagBased: [], contentBased: [] });
+  const [categoriseBy, setCategoriseBy]= useState();
 
   useEffect(() => {
     const fetchResults = async () => {
@@ -14,7 +15,7 @@ const Search = () => {
         credentials: 'include'
       });
       const data = await response.json();
-      console.log(data);
+      console.log(data);    
       setMatchedStories(data);
     };
     fetchResults();
@@ -25,7 +26,8 @@ const Search = () => {
       setInputValue(event.target.value);
     }
   };
-
+  console.log(matchedStories);
+  console.log(categoriseBy);
   return (
     <div className='searchContainer'>
       <h2>Explore The Stories Here</h2>
@@ -36,12 +38,12 @@ const Search = () => {
         <input type="search" id="searchBoxInputId" className="searchBoxInput" onKeyDown={handleOnEnter} placeholder="Search here" />
       </div>
       <div>
-        <CategoriseButton />
+        <SelectCategorise setCategoriseBy={setCategoriseBy} />
       </div>
       <div className="results">
         {
           matchedStories.authorBased.length > 0 || matchedStories.tagBased.length > 0 || matchedStories.contentBased.length > 0 ?
-            <CategorisedBy matchedStories={matchedStories} /> :
+            <CategorisedBy categoriseBy={categoriseBy} matchedStories={matchedStories} /> :
             <><h2 className="noResultsFound">No Results Found</h2></>
         }
       </div>
