@@ -17,9 +17,9 @@ const CategorisedBy = ({ matchedStories, categoriseBy }) => {
   }, [categoriseBy]);
   // console.log(change);
   return (
-    <>
+    <div className='output'>
       {change}
-    </>
+    </div>
   )
 }
 
