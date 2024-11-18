@@ -25,7 +25,9 @@ const Publish = () => {
     try {
       const form = new FormData();
       form.append("tags", tagsArray);
-      form.append('coverImage', image, image.name);
+      if(image) {
+        form.append('coverImage', image, image.name);
+      }
       const response = await fetch('http://localhost:8000/user/stories', {
         method: 'GET',
         credentials: 'include',
