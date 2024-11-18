@@ -4,6 +4,7 @@ import { PublishStory } from "./NewStoryPage";
 
 const Publish = () => {
   const [tagsArray, setTags] = useState([]);
+  const [image,setImage] = useState();
   const {setClick} = useContext(PublishStory)
    const [showTagLimitMessage, setShowTagLimitMessage] = useState(false);
   const navigate = useNavigate();
@@ -24,6 +25,7 @@ const Publish = () => {
     try {
       const form = new FormData();
       form.append("tags", tagsArray);
+      form.append('coverImage',String(image));
       const response = await fetch('http://localhost:8000/user/stories', {
         method: 'GET',
         credentials: 'include',
@@ -35,13 +37,18 @@ const Publish = () => {
         credentials: 'include',
         body: form,
       });
+      console.log(responseData)
       if (responseData.ok) {
         navigate(`/displayStory/${data.drafts[0].id}`, { state: { text: true } });
       }
     } catch (error) {
       console.error("Error fetching or publishing story:", error);
     }
+    console.log(String(image))
   };
+  const handleImage = (e) => {
+    setImage(e.target.value);
+  }
 
   return (
     <>
@@ -62,6 +69,8 @@ const Publish = () => {
             rows="4"
             cols="40"
           />
+          <label htmlFor="image" className='coverImage'>CoverImage</label>
+          <input type="file" name="image" id="image" onInput={handleImage} value={image}  max={1}/>
           <div className="modalActions">
             <button onClick={handlePublish} disabled={tagsArray.length>5} >Publish</button>
           </div>

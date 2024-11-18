@@ -50,7 +50,7 @@ export const DisplayData = ({storyId, story}) => {
 };
 
 const Display = ({ story }) => {
-  // console.log(story);
+  console.log(story);
   const  tagsData =story.tags.map(item => item).join(", ");
   return <div className="displaystory">
     <AuthorData data={story} />
