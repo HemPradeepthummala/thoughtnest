@@ -15,8 +15,10 @@ import PublishedStories from './components/DraftAPost/stories/Published';
 import LogoutPopUp from './components/DraftAPost/LogoutpopUp';
 import Follower from './components/profile/followers';
 import Following from './components/profile/following';
-import UserProfile from './components/Home/userProfile';
+import UserProfile from './components/Home/AuthorProfile';
 import Search from './components/Home/Search/Search';
+import AuthorFollowing from './components/Home/AuthorFollowing';
+import AuthorFollowers from './components/Home/AuthorFollowers';
 
 export const Data = createContext();
 
@@ -39,7 +41,10 @@ function App() {
           <Route path="write" element={isLoggedIn ? <NewStoryPage /> : <WelcomePage />} />
           <Route path='/' element={isLoggedIn ? <LayoutWithNavBar /> : <WelcomePage />}>
             <Route index element={<Home />} />
-            <Route path="userProfile/:storyId" element={<UserProfile />} />
+            <Route path="userProfile/:storyId" element={<UserProfile />} >
+						<Route path='authorFollowing' element={<AuthorFollowing />} />
+						<Route path='authorFollowers' element={<AuthorFollowers />} />
+						</Route>
             <Route path='search' element={<Search />} ></Route>
             <Route path="displayStory/:storyId" element={<DisplayStory />} />
             <Route path="stories" element={<Stories />}>
