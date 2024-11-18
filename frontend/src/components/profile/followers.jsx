@@ -10,7 +10,7 @@ const Follower = () => {
       <ul>
         {userProfileData.followers.map((follower, index) => (
           <NavLink to={`/authorProfile/${follower.id}/authorStories` } key={index}><li>
-            <img src={follower.avatar_url} alt={follower.username} className="profileImage" />
+            <img src={follower.avatar_url} alt={follower.username} className="profilePi" />
             <p>{follower.username}</p>
           </li>
           </NavLink>

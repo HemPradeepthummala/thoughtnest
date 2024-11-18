@@ -14,7 +14,7 @@ const Header = () => {
   return (
     <div className="HeaderOfNewStoryPage">
       <div className='leftNavBar'>
-        <h1 className='mainHeading' onClick={() => navigate('/')}>Medium</h1>
+        <h1 className='mainHeading' onClick={() => navigate('/')}>ThoughtNest</h1>
         <p className='draftStatus'>Draft {isSaved}</p>
       </div>
       <div className='rightNavBar'>

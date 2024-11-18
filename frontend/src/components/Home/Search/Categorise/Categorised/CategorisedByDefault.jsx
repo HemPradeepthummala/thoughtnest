@@ -1,15 +1,14 @@
-// import DashBoardStory from "../../../DashBoardStory";
-
-const CategorisedByDefault = (matchedStories) => {
+import CategoriseByAuthor from "./CategoriseByAuthor";
+import CategorisedByContent from "./CategorisedByContent";
+import CategorisedByTags from "./CategorisedByTags";
+const CategorisedByDefault = ({ matchedStories }) => {
   console.log(matchedStories);
   return (
-   <div className='categorisedByDefault'>
-      {
-        // matchedStories.map(story => {
-        //   return <DashBoardStory story={story} key={story.id} />
-        // })
-      }
-    </div> 
+    <div className='categorisedByDefault'>
+      <CategorisedByTags tagBased={matchedStories.tagBased} />
+      <CategoriseByAuthor authorBased={matchedStories.authorBased} />
+      <CategorisedByContent contentBased={matchedStories.contentBased} />
+    </div>
   )
 }
 

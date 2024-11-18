@@ -10,7 +10,7 @@ const NavBar = () => {
   return (
     <div className="navBar">
       <div className="leftNavBar">
-        <h1 className="mainHeading" onClick={handleOnClick}>Medium</h1>
+        <h1 className="mainHeading" onClick={handleOnClick}>ThoughtNest</h1>
         <NavLink className="search" to={'search'}>Search</NavLink>
       </div>
       <div className="rightNavBar">
