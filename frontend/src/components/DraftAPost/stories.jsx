@@ -64,7 +64,7 @@ const Draftstories = () => {
         </Link>
       </nav>
       <hr />
-      <Outlet context={{ storiesData }} className='stories'><DisplayDraftStories /></Outlet>
+      <Outlet context={{ storiesData }} className='stories'></Outlet>
     </div>
   );
 };

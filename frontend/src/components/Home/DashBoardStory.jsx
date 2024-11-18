@@ -78,7 +78,7 @@ export const AuthorData = ({ data }) => {
   const url = `https://avatars.githubusercontent.com/u/${data.authorId || data.author_id}?v=4`;
   return (
     <div className='authorData authorflex'>
-      <NavLink to={`/userProfile/${data.authorId || data.author_id}`} className="authorDetails">
+      <NavLink to={`/authorProfile/${data.authorId || data.author_id}/authorStories`} className="authorDetails">
         <img src={data.avatar_url || url} alt='' className="profilePi" />
         <h3 className="author">{data.author}</h3>
       </NavLink>

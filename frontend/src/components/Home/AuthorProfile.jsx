@@ -1,16 +1,15 @@
 import { useState, useEffect } from "react";
-import { useNavigate, useParams, Outlet, NavLink } from "react-router-dom";
-import { getDate } from "./DashBoardStory";
-import { ViewsData } from "./DashBoardStory";
+import { useParams, Outlet, NavLink } from "react-router-dom";
+// import { getDate } from "./DashBoardStory";
+// import { ViewsData } from "./DashBoardStory";
 import './Home.css';
 
 const AuthorProfile = () => {
-	const navigate = useNavigate();
 	const { storyId } = useParams();
 	const [authorData, setauthorData] = useState(null);
-	const handleOnClick = (story) => {
-		navigate(`/displayStory/${story.id}`);
-	};
+	// const handleOnClick = (story) => {
+	// 	navigate(`/displayStory/${story.id}`);
+	// };
 	useEffect(() => {
 		const fetchProfileData = async () => {
 			if (storyId) {
@@ -43,12 +42,12 @@ const AuthorProfile = () => {
 				<h2 className="profileUsername">{authorData.username}</h2>
 			</div>
 			<div className="userProfileOptions">
-				<h2>stories</h2>
-				<NavLink to={"authorFollowing"}><h2>{authorData.following.length} Following</h2></NavLink>
-				<NavLink to={"authorFollowers"}><h2>{authorData.followers.length}Followers</h2></NavLink>
-				<Outlet context={{ authorData }} />
+				<NavLink to={"authorStories"} className="authorTabs"><h2 >Stories</h2></NavLink>
+				<NavLink to={"authorFollowing"} className="authorTabs"><h2 >{authorData.following.length}Following</h2></NavLink>
+				<NavLink to={"authorFollowers"} className="authorTabs"><h2>{authorData.followers.length}Followers</h2></NavLink>
 			</div>
-			<div className="profileContent">
+				<Outlet context={{ authorData }} />
+			{/* <div className="profileContent">
 				<div className="storiesList">
 					{authorData.stories.map((story, index) => (
 						<div key={index} onClick={() => { handleOnClick(story) }} className="storyItem">
@@ -65,7 +64,7 @@ const AuthorProfile = () => {
 						</div>
 					))}
 				</div>
-			</div>
+			</div> */}
 		</div>
 	);
 };
