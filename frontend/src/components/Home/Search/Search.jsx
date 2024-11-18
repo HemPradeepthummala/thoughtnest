@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import "./SearchPageStyles.css";
 import CategorisedBy from "./Categorise/Categorised/CategorisedBy";
 import SelectCategorise from "./Categorise/SelectCategorise";
+import DashBoard from "../DashBoard";
 
 const Search = () => {
   const [searchBoxInputValue, setInputValue] = useState('');
@@ -41,11 +42,11 @@ const Search = () => {
         <SelectCategorise setCategoriseBy={setCategoriseBy} />
       </div>
       <div className="results">
-        {
+       {searchBoxInputValue.length> 0 ?( 
           matchedStories.authorBased.length > 0 || matchedStories.tagBased.length > 0 || matchedStories.contentBased.length > 0 ?
             <CategorisedBy categoriseBy={categoriseBy} matchedStories={matchedStories} /> :
             <><h2 className="noResultsFound">No Results Found</h2></>
-        }
+        ):(<DashBoard/>)}
       </div>
     </div>
   )
