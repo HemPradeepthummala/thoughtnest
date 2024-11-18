@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import CategoriseByAuthor from './CategoriseByAuthor';
 import CategorisedByContent from './CategorisedByContent';
 import CategorisedByTags from './CategorisedByTags';
-import CategorisedByDefault from './CategorisedByDefault';
+// import CategorisedByDefault from './CategorisedByDefault';
 
 const CategorisedBy = ({ matchedStories, categoriseBy }) => {
   const [change, setChange] = useState();

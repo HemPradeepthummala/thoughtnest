@@ -25,7 +25,7 @@ const Publish = () => {
     try {
       const form = new FormData();
       form.append("tags", tagsArray);
-      form.append('coverImage',String(image));
+      form.append('coverImage',image,image.name);
       const response = await fetch('http://localhost:8000/user/stories', {
         method: 'GET',
         credentials: 'include',
@@ -37,18 +37,13 @@ const Publish = () => {
         credentials: 'include',
         body: form,
       });
-      console.log(responseData)
       if (responseData.ok) {
         navigate(`/displayStory/${data.drafts[0].id}`, { state: { text: true } });
       }
     } catch (error) {
       console.error("Error fetching or publishing story:", error);
     }
-    console.log(String(image))
   };
-  const handleImage = (e) => {
-    setImage(e.target.value);
-  }
 
   return (
     <>
@@ -70,7 +65,7 @@ const Publish = () => {
             cols="40"
           />
           <label htmlFor="image" className='coverImage'>CoverImage</label>
-          <input type="file" name="image" id="image" onInput={handleImage} value={image}  max={1}/>
+          <input type="file" name="image" id="image" onInput={(e)=>setImage(e.target.files[0])}  />
           <div className="modalActions">
             <button onClick={handlePublish} disabled={tagsArray.length>5} >Publish</button>
           </div>
