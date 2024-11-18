@@ -390,3 +390,19 @@ font-size: 1rem;
   cursor: pointer;
   margin-top: 3px;
 }
+
+.coverImage{
+  display:flex;
+  justify-content: space-around;
+  align-items: center;
+  width:85%;
+}
+
+.coverImage label{
+  font-weight:bold;
+}
+
+.coverImage input{
+  margin:5px 0px;
+  overflow: hidden;
+}
