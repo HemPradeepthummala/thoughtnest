@@ -4,6 +4,7 @@ import { AuthorData } from "./DashBoardStory";
 import DOMParserReact from 'dom-parser-react';
 import ClapCount from "./clapFeature/clapCount";
 import ResponseCount from "./Responses/ResponseCount";
+import CoverImage from "../DraftAPost/coverImage";
 
 const Content = ({ content }) => {
   return content.map((contentData, index) =>
@@ -50,12 +51,12 @@ export const DisplayData = ({storyId, story}) => {
 };
 
 const Display = ({ story }) => {
-  console.log(story);
   const  tagsData =story.tags.map(item => item).join(", ");
   return <div className="displaystory">
     <AuthorData data={story} />
     <h1 className="storyTitle">{story.title}</h1>
     <DisplayData storyId = {story.id} story = {story} />
+    <CoverImage coverImage={story.cover_image_name} />
     {Array.isArray(story.content) && story.content.length > 0 && <Content content={story.content} />}
     <h2 className="tags">{`Tags: ${tagsData}`}</h2>
   </div>
