@@ -6,13 +6,13 @@ import CategorisedByDefault from './CategorisedByDefault';
 
 const CategorisedBy = ({ matchedStories, categoriseBy }) => {
   const [change, setChange] = useState();
+
   useEffect(() => {
     switch (categoriseBy) {
       case 'categoriseByAuthor': setChange(<CategoriseByAuthor authorBased={matchedStories.authorBased} />); break;
       case 'categoriseByTags': setChange(<CategorisedByTags tagBased={matchedStories.tagBased} />); break;
       case 'categoriseByContent': setChange(<CategorisedByContent contentBased={matchedStories.contentBased} />); break;
-      // default: setChange(<CategorisedByDefault matchedStories={matchedStories} />);
-      default :' ';
+      default: setChange(<CategorisedByDefault matchedStories={matchedStories} />);
     }
   }, [categoriseBy]);
   // console.log(change);
