@@ -1,7 +1,7 @@
-const { request } = require('../util/request');
+const { request } = require('../util/request.js');
 const { StatusCodes } = require('http-status-codes');
-const { getDetailsOptions, getTokenOptions } = require('../util/options');
-const { handleFailureWithMessage } = require('./commonHandler');
+const { getDetailsOptions, getTokenOptions } = require('../util/options.js');
+const { handleFailureWithMessage } = require('./commonHandler.js');
 
 const fetchToken = (req, res) => {
   const { code } = req.query;

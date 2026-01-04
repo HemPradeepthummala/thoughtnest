@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
-const storyHandler = require('../handlers/storyHandler');
-const handler = require('../handlers/commonHandler');
+const storyHandler = require('../handlers/storyHandler.js');
+const handler = require('../handlers/commonHandler.js');
 
 router.get('/:storyId/responses', storyHandler.getStoryResponses);
 router.get('/:storyId', storyHandler.getStory);

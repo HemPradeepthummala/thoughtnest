@@ -1,6 +1,6 @@
 const swaggerUI = require('swagger-ui-express');
-const swaggerSpec = require('./swagger-config');
-const app = require('./src/app');
+const swaggerSpec = require('./swagger-config.js');
+const app = require('./src/app.js');
 
 //For API docs
 app.use('/api-docs', swaggerUI.serve, swaggerUI.setup(swaggerSpec));

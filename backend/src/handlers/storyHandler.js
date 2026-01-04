@@ -1,5 +1,5 @@
 const { StatusCodes } = require('http-status-codes');
-const { handleFailure } = require('./commonHandler');
+const { handleFailure } = require('./commonHandler.js');
 
 const getStory = (req, res) => {
   const { storyId } = req.params;

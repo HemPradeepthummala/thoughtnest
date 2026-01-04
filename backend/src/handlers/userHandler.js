@@ -1,6 +1,6 @@
-const { getDraft } = require('../db/queries');
+const { getDraft } = require('../db/queries.js');
 const { StatusCodes } = require('http-status-codes');
-const { handleFailure, parseStoriesContent } = require('./commonHandler');
+const { handleFailure, parseStoriesContent } = require('./commonHandler.js');
 
 const getDashboard = async (req, res) => {
   const { id, username, avatar_url } = req.session;
